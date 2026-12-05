@@ -1,0 +1,12 @@
+{
+  "berkas_total": 2570,
+  "citra_unik": 1244,
+  "duplikat_dibuang": 1326,
+  "kelompok_mirip": 1051,
+  "kelompok_mirip_beda_kelas": 1,
+  "latih": 871,
+  "validasi": 186,
+  "uji": 187,
+  "seed": 42,
+  "near_thr_bit": 6
+}

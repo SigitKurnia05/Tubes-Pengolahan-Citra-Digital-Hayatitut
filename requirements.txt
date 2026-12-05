@@ -1,0 +1,38 @@
+# ============================================================
+# Ketergantungan proyek Tugas Besar PCD (Hayatitut Citra Vision)
+# ============================================================
+# Versi dipatok PERSIS karena angka hasil sudah diverifikasi dapat
+# direproduksi dengan versi-versi ini (macro-F1 uji metode usulan
+# = 0.9872685185185...). Menaikkan versi scikit-learn atau OpenCV
+# bisa menggeser hasil, jadi lakukan dengan sadar dan jalankan ulang
+# seluruh notebook 01-08 bila ingin mengubahnya.
+#
+# Pasang dengan:
+#     python -m venv .venv
+#     .venv\Scripts\activate           (Windows)
+#     pip install -r requirements.txt
+
+# --- pemrosesan citra ------------------------------------------------------
+# PENTING: pakai opencv-python (bukan opencv-python-headless) karena
+# src/tools_buat_mask.py memerlukan jendela GUI (cv2.namedWindow/cv2.imshow)
+# untuk membuat mask manual. Notebook 01-08 sendiri tidak butuh GUI.
+opencv-python==5.1.0.95
+Pillow==13.0.0
+
+# --- hitung dan data ------------------------------------------------------
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.1
+scikit-learn==1.9.1
+joblib==1.6.0
+
+# --- gambar ---------------------------------------------------------------
+matplotlib==3.11.2
+
+# --- menjalankan notebook -------------------------------------------------
+# ipykernel : mesin notebook (kernel "Python (pipeline .venv)")
+# nbformat  : membaca/menulis berkas .ipynb
+# nbclient  : menjalankan notebook dari baris perintah
+ipykernel==7.4.0
+nbformat==5.11.1
+nbclient==0.11.0

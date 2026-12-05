@@ -1,0 +1,49 @@
+{
+  "paket_versi": "2.0.0",
+  "seed": 42,
+  "bounds": {
+    "b_hi": 24,
+    "y_hi": 34,
+    "g_hi": 90
+  },
+  "rf": {
+    "max_depth": 10,
+    "min_samples_leaf": 1,
+    "n_estimators": 200
+  },
+  "svm": {
+    "C": 100.0,
+    "gamma": 0.1
+  },
+  "jumlah_fitur": 26,
+  "fitur": [
+    "pct_green",
+    "pct_yellow",
+    "pct_brown",
+    "hue00",
+    "hue01",
+    "hue02",
+    "hue03",
+    "hue04",
+    "hue05",
+    "hue06",
+    "hue07",
+    "hue08",
+    "hue09",
+    "hue10",
+    "hue11",
+    "hue12",
+    "hue13",
+    "hue14",
+    "hue15",
+    "hue16",
+    "hue17",
+    "reg_n_leaf",
+    "reg_largest_leaf",
+    "reg_solidity",
+    "reg_n_abn",
+    "reg_largest_abn"
+  ],
+  "cv_macro_f1_rf": 0.9620727333693937,
+  "cv_macro_f1_svm": 0.9183420413871886
+}

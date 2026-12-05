@@ -1,0 +1,13 @@
+{
+  "jumlah_citra_dimask": 30,
+  "mask_tersedia": 0,
+  "iou_rata2": null,
+  "dice_rata2": null,
+  "target_iou": 0.85,
+  "iou_tercapai": null,
+  "ms_per_frame": 22.105255000024044,
+  "fps": 45.23811193306353,
+  "target_fps": 10,
+  "fps_tercapai": true,
+  "mesin": "12 inti CPU"
+}

@@ -1,0 +1,1245 @@
+kelas,path_rel,md5,grup,split
+menguning,Cholorosis\Cholorosis_1.png,c6c57b42380e66545d717733c514fa55,0,train
+menguning,Cholorosis\Cholorosis_10.png,90f4875760bae85ab95755a8a02410a6,1,train
+menguning,Cholorosis\Cholorosis_100.png,f6479c8ad80d439b8b4f5cf596e76369,2,test
+menguning,Cholorosis\Cholorosis_101.png,655d86e729817c260ffd64e600570623,3,test
+menguning,Cholorosis\Cholorosis_102.png,b998e092c533dde43d14518624cd99d6,4,train
+menguning,Cholorosis\Cholorosis_103.png,1be1c22b3550f234dce4a2cc7cbdcfb3,5,val
+menguning,Cholorosis\Cholorosis_104.png,8617430e32a84febe1e168493900bb5e,6,val
+menguning,Cholorosis\Cholorosis_105.png,73e33ca73b78dd5082398850bdbf23ae,7,val
+menguning,Cholorosis\Cholorosis_106.png,b330a2fa7902caca838891e00420a9b1,8,train
+menguning,Cholorosis\Cholorosis_107.png,11dd0ccee41c45b9fe91d26e894adabe,9,val
+menguning,Cholorosis\Cholorosis_108.png,474b12860fc7f60776a00c17b875c875,10,train
+menguning,Cholorosis\Cholorosis_109.png,2a5bf4837c5572a622dd02ef0e2ce745,11,train
+menguning,Cholorosis\Cholorosis_110.png,08fcb8c6aa164134da9ba6dc3d2d3927,12,val
+menguning,Cholorosis\Cholorosis_111.png,307495952f0e19c9fb00a0bd014cb123,13,train
+menguning,Cholorosis\Cholorosis_112.png,0f45fda41211413a590835dc782a80b6,14,train
+menguning,Cholorosis\Cholorosis_113.png,dc5fbb8f0bb1f5f2176084910ea7c58e,15,train
+menguning,Cholorosis\Cholorosis_114.png,91fc661ec359109c2e92f70a9b12989c,16,train
+menguning,Cholorosis\Cholorosis_115.png,615e1ce0b2a0d2cec400727cd10f8f6e,17,train
+menguning,Cholorosis\Cholorosis_116.png,6c31a2754abae649bbdeff7309e2af11,18,val
+menguning,Cholorosis\Cholorosis_117.png,1ca1e378e581be405dfa30682c2ae1e8,19,train
+menguning,Cholorosis\Cholorosis_118.png,a290eea7c7577087a039b834b1dd17f7,20,train
+menguning,Cholorosis\Cholorosis_119.png,910f9f7aecba602e7b64418782a37a72,21,test
+menguning,Cholorosis\Cholorosis_12.png,246617569d4a30047f1f3288b09b8ac0,20,train
+menguning,Cholorosis\Cholorosis_120.png,f21ca2b1cd84e12f0b96199a19927706,22,train
+menguning,Cholorosis\Cholorosis_121.png,54319f943c58b1b289e18206fcc2d6cd,23,train
+menguning,Cholorosis\Cholorosis_122.png,37b11a2dcf3dff7f2ebf038ca8bcaa62,24,train
+menguning,Cholorosis\Cholorosis_123.png,7d446baa05dd2e874797787585ba517d,25,train
+menguning,Cholorosis\Cholorosis_124.png,6098954b326af3c79584bd478dd493d7,19,train
+menguning,Cholorosis\Cholorosis_125.png,a75d8f6b75f6cf1d983b1298fe349e5e,26,val
+menguning,Cholorosis\Cholorosis_126.png,fe49681c6cb30e8f25fc1a4b770a4a66,27,val
+menguning,Cholorosis\Cholorosis_127.png,541ef13229168f420c9590745ac6283a,28,train
+menguning,Cholorosis\Cholorosis_128.png,9782c80d1c7e644d8d4f13e5f2046d04,29,val
+menguning,Cholorosis\Cholorosis_129.png,83bd1a8be6726525fa60d1dd4596c34c,20,train
+menguning,Cholorosis\Cholorosis_13.png,9f91afc5c0c999f183b180a44805f780,30,train
+menguning,Cholorosis\Cholorosis_131.png,7f0e1a935a45fa49a39a771cfdf13fb2,0,train
+menguning,Cholorosis\Cholorosis_132.png,09c422fb337579c0479cea45be7d1a47,17,train
+menguning,Cholorosis\Cholorosis_133.png,5c7cb233fbc665a49d875c109c335e13,31,train
+menguning,Cholorosis\Cholorosis_134.png,0a938a2c1178f9f090aa7441fb56c746,32,train
+menguning,Cholorosis\Cholorosis_136.png,a2aa42c2619d2aaed8e8ed7122889331,33,train
+menguning,Cholorosis\Cholorosis_137.png,e709a153a70e4d54a489c8e89abd1c37,34,train
+menguning,Cholorosis\Cholorosis_139.png,d36aeaff3044e1e01682ff396a73393c,27,val
+menguning,Cholorosis\Cholorosis_14.png,6b5c3db04d32ab0af01acb4a40e46e3c,32,train
+menguning,Cholorosis\Cholorosis_140.png,77806fa2d83ba2c7df0bba940a3fdf87,35,val
+menguning,Cholorosis\Cholorosis_141.png,a7498ebb3302d67adad11d986406b615,36,train
+menguning,Cholorosis\Cholorosis_142.png,c70fdfb18afbfd0113e7a2a65756a5bc,37,val
+menguning,Cholorosis\Cholorosis_143.png,748a4e6a534ec616cf79a122a2d2028b,38,train
+menguning,Cholorosis\Cholorosis_144.png,a27c2594aa273eb54b7794e3c1ff09f3,25,train
+menguning,Cholorosis\Cholorosis_145.png,312998b5408594795de480a888a68eec,39,train
+menguning,Cholorosis\Cholorosis_146.png,61db1421c47974227d55aa90098e70e8,40,val
+menguning,Cholorosis\Cholorosis_147.png,d55ddd676a15be98fffc07b6cd5f29a6,41,train
+menguning,Cholorosis\Cholorosis_148.png,5b4a88480e6896e7b55405862fa78f70,42,train
+menguning,Cholorosis\Cholorosis_15.png,956ed181e1728070d4621fe468d53173,43,train
+menguning,Cholorosis\Cholorosis_150.png,70b83781987811512832d1e0e645c381,44,val
+menguning,Cholorosis\Cholorosis_151.png,f8fbc089089a018098a2f980b85c9ad2,45,train
+menguning,Cholorosis\Cholorosis_152.png,aab8bc636dcd305cc8e8cecfd76b18fc,46,train
+menguning,Cholorosis\Cholorosis_153.png,d5782b43edd6b6e0bb33175859b1c631,47,train
+menguning,Cholorosis\Cholorosis_154.png,febfc18803b47570e21020020ae5ab20,48,train
+menguning,Cholorosis\Cholorosis_156.png,5ec4123e7eb1e83328ac59e4a082b1fc,49,train
+menguning,Cholorosis\Cholorosis_157.png,bb0cd11ac57e385187951b82bfc18617,6,val
+menguning,Cholorosis\Cholorosis_16.png,baca3adf48b7d5475e1416b4729efee4,6,val
+menguning,Cholorosis\Cholorosis_160.png,f8c939a493195ed688e9f602c051ceb0,16,train
+menguning,Cholorosis\Cholorosis_161.png,24eae617ef90f02ec9d8ed6297077c1e,50,train
+menguning,Cholorosis\Cholorosis_162.png,0f3769e20af05b983cd97e31c881f363,51,val
+menguning,Cholorosis\Cholorosis_163.png,799b7e0b4e25560a4d2ffae087b87a66,52,test
+menguning,Cholorosis\Cholorosis_164.png,89f51a2be494063d8f7ade5a2bafe87b,53,test
+menguning,Cholorosis\Cholorosis_165.png,669b90151c5e7bcf7dd156db300260de,54,train
+menguning,Cholorosis\Cholorosis_166.png,52d6450b7459d1953e90239808b6ff75,55,test
+menguning,Cholorosis\Cholorosis_167.png,41b23d41104642f6ade6bb37d716d521,56,train
+menguning,Cholorosis\Cholorosis_168.png,5e2d24542a8a7ba1071ff240ce8f12e7,57,train
+menguning,Cholorosis\Cholorosis_169.png,f70deebd24b0dc06ce1f24464048678a,58,val
+menguning,Cholorosis\Cholorosis_17.png,6db2d81835bf8b95bfbe8dcd9992002a,59,train
+menguning,Cholorosis\Cholorosis_170.png,0d23f4b6caf9fe57c39e1e259a326074,60,train
+menguning,Cholorosis\Cholorosis_171.png,e7dc4fbdaf846b03a581a07e69b9b7e1,61,train
+menguning,Cholorosis\Cholorosis_172.png,788d1e172d6c19c8a5ca3470a72eed5c,62,train
+menguning,Cholorosis\Cholorosis_173.png,3e88c8d65f5460b80df1c1933658af15,63,train
+menguning,Cholorosis\Cholorosis_174.png,f178fe7a8c21fae0d8603a0d284713a4,64,train
+menguning,Cholorosis\Cholorosis_175.png,6951787f4aa66d025c838c3358fc7081,65,train
+menguning,Cholorosis\Cholorosis_176.png,310139759316394d76543ff6c26f5bfa,20,train
+menguning,Cholorosis\Cholorosis_177.png,95cf26c055dbaf71b4c350230e62b3f7,66,val
+menguning,Cholorosis\Cholorosis_179.png,07ea2d045dad5ee0ac4f66dc33384828,67,test
+menguning,Cholorosis\Cholorosis_18.png,3cc6c54901ee124bcbbba39a2589321b,68,train
+menguning,Cholorosis\Cholorosis_180.png,b0009025129ce2da47af18a95813e48f,63,train
+menguning,Cholorosis\Cholorosis_181.png,e17b9c996238caea09ca036c36e0e4e3,69,train
+menguning,Cholorosis\Cholorosis_182.png,f556f11347be6956b66cd80e173d9475,70,test
+menguning,Cholorosis\Cholorosis_184.png,7e3b02ace68ea730811713f76e6043d1,71,train
+menguning,Cholorosis\Cholorosis_187.png,fad8bc465176291bbe13ebf8d7f3ea7e,72,val
+menguning,Cholorosis\Cholorosis_188.png,20ec7e0aa1cf963baffe4a67d596c327,73,test
+menguning,Cholorosis\Cholorosis_19.png,6e52925c791996d402d3625f8506a927,74,train
+menguning,Cholorosis\Cholorosis_190.png,78171e533d6e73fa19f7d0979f1c276c,75,train
+menguning,Cholorosis\Cholorosis_191.png,b3896d541e166863422fe1b491a76017,76,test
+menguning,Cholorosis\Cholorosis_192.png,ebc8f195f86c6a659b011d897a25ab4a,19,train
+menguning,Cholorosis\Cholorosis_193.png,b5ef0a232408db3eda3c23d4a99c1f8b,77,train
+menguning,Cholorosis\Cholorosis_196.png,f8985bf35d0122a61ce0f7de52dd10e2,78,train
+menguning,Cholorosis\Cholorosis_198.png,c194a97364cd81b6f09b26b7a0272f0a,79,train
+menguning,Cholorosis\Cholorosis_199.png,58ae39d5622c7dc3f7c4f93fa67bb513,80,val
+menguning,Cholorosis\Cholorosis_2.png,d29850c9c3d00a13b0e53bfb76fdb03b,63,train
+menguning,Cholorosis\Cholorosis_20.png,3d84a12122e904b604283fc8fc75ab6f,81,train
+menguning,Cholorosis\Cholorosis_200.png,a3f205806b8c1e1e24a673d74a460abc,22,train
+menguning,Cholorosis\Cholorosis_201.png,dc1feef3a914dcd9e846cc614e1f1704,82,val
+menguning,Cholorosis\Cholorosis_202.png,4f80385b143c0b698de4976de5b76613,63,train
+menguning,Cholorosis\Cholorosis_203.png,a033c5eeec9dbb33f8fd536c8a006bd9,83,test
+menguning,Cholorosis\Cholorosis_206.png,aff3e307468b2f76e2c08c6dbd1b6195,84,train
+menguning,Cholorosis\Cholorosis_208.png,0effc8f7d2fcbcf4de6b1db105d38e03,63,train
+menguning,Cholorosis\Cholorosis_21.png,2f264a0753551ba152916216dd768264,85,train
+menguning,Cholorosis\Cholorosis_210.png,ba8fb634e576528b80f53063501a79ba,86,test
+menguning,Cholorosis\Cholorosis_212.png,aac015492b64bcc4ae227361ffacf17f,87,val
+menguning,Cholorosis\Cholorosis_215.png,d138d555a399e5318320c4d98d2423a1,88,train
+menguning,Cholorosis\Cholorosis_216.png,4ab6b14567332d403e84443c1cc416da,19,train
+menguning,Cholorosis\Cholorosis_217.png,77dc912a491a5d0da08ac3da6733782c,89,train
+menguning,Cholorosis\Cholorosis_218.png,17b27c68557f49e8a4424bb3bc3ef5c8,90,train
+menguning,Cholorosis\Cholorosis_219.png,82b7619716569b61a08a584db477f5a3,91,train
+menguning,Cholorosis\Cholorosis_220.png,b11cabeded32d8b375e72e8e85f93394,92,train
+menguning,Cholorosis\Cholorosis_221.png,56b7e77ee244797a988f0237063ca5d7,93,val
+menguning,Cholorosis\Cholorosis_222.png,4d79d768dadc2d7f391dbf1ff8bdee72,94,train
+menguning,Cholorosis\Cholorosis_223.png,4d731d61a484a695f1d9d9b597c26a07,95,train
+menguning,Cholorosis\Cholorosis_228.png,8b8395308f9c5fc7d727f511b8c08e75,96,train
+menguning,Cholorosis\Cholorosis_229.png,5483efdfbc60343ac7d169a596310413,97,test
+menguning,Cholorosis\Cholorosis_23.png,59e559dd7ba3ffc6c361279924683209,15,train
+menguning,Cholorosis\Cholorosis_230.png,51a1d676cc14f370bd7187cb6422c988,98,train
+menguning,Cholorosis\Cholorosis_236.png,60d9d2a2d621bddcb1efd98db7709ecc,99,train
+menguning,Cholorosis\Cholorosis_24.png,1efbe40779468d1cfb2c042c1a636cba,100,train
+menguning,Cholorosis\Cholorosis_240.png,f1f8fd164b437c24aeed988294e88cb6,85,train
+menguning,Cholorosis\Cholorosis_242.png,3e322a3f2945222e7d08f8d4c7d4db74,101,train
+menguning,Cholorosis\Cholorosis_244.png,c68ce6e0a414a18e2999734b6dc07800,73,test
+menguning,Cholorosis\Cholorosis_247.png,6efa7c9d6c3b46a235623a73df772262,102,train
+menguning,Cholorosis\Cholorosis_25.png,48a5c7bfda2d9780a128c4e203404e35,103,train
+menguning,Cholorosis\Cholorosis_250.png,d98468f09e22e53e0fcc27be1f5a583b,104,train
+menguning,Cholorosis\Cholorosis_251.png,1c577dc94a16aa8620f5d95511a5569e,105,train
+menguning,Cholorosis\Cholorosis_252.png,dac05b8c34d469ef2f1aca50e67ac7a9,106,test
+menguning,Cholorosis\Cholorosis_253.png,9833ff9c1297269ff04661d238662937,107,test
+menguning,Cholorosis\Cholorosis_254.png,48cb47da40ddb522dec25f040ce50c96,20,train
+menguning,Cholorosis\Cholorosis_255.png,1db3ccac33cb553771f1f89523b0eef1,108,train
+menguning,Cholorosis\Cholorosis_256.png,d9e09e479943ca1d3be3f6428412e474,109,train
+menguning,Cholorosis\Cholorosis_257.png,b7cc258b158d49260903e2903ac0079f,110,train
+menguning,Cholorosis\Cholorosis_259.png,6744c0fcfa929c2ba73417b0b9152bf2,111,train
+menguning,Cholorosis\Cholorosis_260.png,5b73252d5ebca7dc5079d3d8f61692b3,112,train
+menguning,Cholorosis\Cholorosis_268.png,a5786db16a9ba6ab91188e5abac3e3fa,67,test
+menguning,Cholorosis\Cholorosis_270.png,9010931ae56bb9ce5b4b13fb38e2e088,113,train
+menguning,Cholorosis\Cholorosis_271.png,f8f75f60e13b2d73b204694d3c46a730,114,test
+menguning,Cholorosis\Cholorosis_275.png,cfc992bbfab482bcedaf80ccd4376359,115,train
+menguning,Cholorosis\Cholorosis_279.png,bba50f9b82708713a56a9d0bde8962c9,116,train
+menguning,Cholorosis\Cholorosis_28.png,07b7696866f522c4dc40a8f68a533395,117,train
+menguning,Cholorosis\Cholorosis_283.png,c7c7c2e421e43efacea89bcdf45b6d0b,67,test
+menguning,Cholorosis\Cholorosis_284.png,f9e9d4ca0c5e2d5fdcece5d96577259e,118,train
+menguning,Cholorosis\Cholorosis_285.png,1a31092ce804fae5066bdd262d415207,119,test
+menguning,Cholorosis\Cholorosis_286.png,99168efd2e98b1d6ce99a6031059eda3,120,train
+menguning,Cholorosis\Cholorosis_287.png,8a287e0695545ea8cdb4e424afcb24be,121,train
+menguning,Cholorosis\Cholorosis_29.png,7aec015d7640d8b75139fa7272e910c0,122,train
+menguning,Cholorosis\Cholorosis_293.png,982e2b14b5c04dc99894152ee08e3a55,123,train
+menguning,Cholorosis\Cholorosis_299.png,2dc132d1b65a798377d8421ad70ec9d2,124,train
+menguning,Cholorosis\Cholorosis_30.png,b0de1cceb0f89b09c469341679b62ae1,125,train
+menguning,Cholorosis\Cholorosis_300.png,cf03027bc62a0677e27d82af90be96dd,109,train
+menguning,Cholorosis\Cholorosis_301.png,873881c3fc60a4328d0549e8788fc077,104,train
+menguning,Cholorosis\Cholorosis_305.png,044d310ae60798ef05ed30b3fb9b7326,126,test
+menguning,Cholorosis\Cholorosis_313.png,ad5c09bab8d6a6c39cd2345ec2b099d8,127,train
+menguning,Cholorosis\Cholorosis_315.png,1449bb390e73db8c98abffc709e7fba6,15,train
+menguning,Cholorosis\Cholorosis_318.png,dd0d071d22cddbf86525ee17bd48aa6f,128,train
+menguning,Cholorosis\Cholorosis_319.png,53862eae5071c3f8d0ead78502d15dd2,129,train
+menguning,Cholorosis\Cholorosis_32.png,f184b7185b10fb1c5668759629dce16f,130,train
+menguning,Cholorosis\Cholorosis_320.png,779253b4caf7827835210e3da6711966,131,val
+menguning,Cholorosis\Cholorosis_323.png,d03b0e69186d9bdc79d0c9d0373112df,132,train
+menguning,Cholorosis\Cholorosis_326.png,d317b11334f3ca2db451f6e2a80c19ec,22,train
+menguning,Cholorosis\Cholorosis_328.png,8c9e03c34d3ac88d5c9fb22ec52fbf40,11,train
+menguning,Cholorosis\Cholorosis_33.png,624307247dca55d12904ed0560f6c4cf,133,train
+menguning,Cholorosis\Cholorosis_333.png,2cb78b4718d051fd27a3850dfe7943b5,134,train
+menguning,Cholorosis\Cholorosis_336.png,58c9349455bccdb58dec0973461526e9,135,train
+menguning,Cholorosis\Cholorosis_339.png,03f2ede2aa2e889537203f5378c6a946,82,val
+menguning,Cholorosis\Cholorosis_344.png,d01b2bd14d885d877acbeab4d3671cce,136,val
+menguning,Cholorosis\Cholorosis_35.png,6ec429aa4646cd349e451c5cff71f1ec,137,train
+menguning,Cholorosis\Cholorosis_352.png,c98589d6cc43ce053e6b5c839c997582,138,train
+menguning,Cholorosis\Cholorosis_353.png,049058bf71566bb8a55ba47989342f92,139,train
+menguning,Cholorosis\Cholorosis_354.png,747f9484028f0f033a7e25566b701030,140,val
+menguning,Cholorosis\Cholorosis_36.png,fb2ad473a37a8062741981c2e47f1ef7,141,val
+menguning,Cholorosis\Cholorosis_360.png,d7d5fefcf6d86d699413a293f83e7c0c,142,train
+menguning,Cholorosis\Cholorosis_363.png,96e7cf0d3ef6acd8e14dc4e4d78ab57b,143,train
+menguning,Cholorosis\Cholorosis_368.png,9ec25db84b48224975a2c57dffef290f,144,train
+menguning,Cholorosis\Cholorosis_385.png,af7c664fd3c265be63287475b22e923c,145,train
+menguning,Cholorosis\Cholorosis_387.png,d5a170d0715acf43114d3046c0e28acf,146,train
+menguning,Cholorosis\Cholorosis_390.png,15d65776241f3aa2cc2e2dd4d0fd2020,147,train
+menguning,Cholorosis\Cholorosis_4.png,0fcbf21d5369a881558845d2b40ea09b,148,train
+menguning,Cholorosis\Cholorosis_401.png,406d9c4adc75611dacd85ddfdfa599a8,149,test
+menguning,Cholorosis\Cholorosis_403.png,63988b1c5d4919557ce7842bef472395,150,test
+menguning,Cholorosis\Cholorosis_414.png,3a8b1dbd70767527a008cfc319c69917,151,train
+menguning,Cholorosis\Cholorosis_419.png,fa63fcb3d491fda12bd12c6800784d8c,15,train
+menguning,Cholorosis\Cholorosis_420.png,d4e551cc2807d2cdc162852e9e6b4573,152,train
+menguning,Cholorosis\Cholorosis_421.png,a31c85b73faf5180cf12ee841234d25c,153,val
+menguning,Cholorosis\Cholorosis_422.png,a98be071b44421b3a27928ad159888d0,154,val
+menguning,Cholorosis\Cholorosis_423.png,77a3356a24591bd6c0a9f3afde40bb6e,155,test
+menguning,Cholorosis\Cholorosis_425.png,6f13663414acff593af577be7e16c8ef,156,train
+menguning,Cholorosis\Cholorosis_428.png,58ae274f594fdeba499c8c568e6ccbae,157,train
+menguning,Cholorosis\Cholorosis_441.png,72741a00574bb3ccc5cfc39e03232943,158,val
+menguning,Cholorosis\Cholorosis_446.png,cd3ef2488b8774230917e9e4c394d5b3,159,val
+menguning,Cholorosis\Cholorosis_45.png,134535566050815e3f17a3af269eeb6b,160,test
+menguning,Cholorosis\Cholorosis_454.png,7a3d45e070749bff250d9dcca1e3f0d2,161,test
+menguning,Cholorosis\Cholorosis_457.png,f0f78a4e2289cc28b7e96b8d0b235776,162,test
+menguning,Cholorosis\Cholorosis_46.png,f25303aa30dd0eb337b1fbb023ad7635,163,train
+menguning,Cholorosis\Cholorosis_462.png,3c35f99ba5a38c458840e578c261fa30,164,train
+menguning,Cholorosis\Cholorosis_472.png,2314544f41acb3535a3b746aad28f22a,165,test
+menguning,Cholorosis\Cholorosis_478.png,b01d20546d762fe676590b41673b6ef6,166,train
+menguning,Cholorosis\Cholorosis_479.png,bc223e44e63ff803219304d91f326f24,11,train
+menguning,Cholorosis\Cholorosis_48.png,ca78ceac5a28a34f559924633df6e397,36,train
+menguning,Cholorosis\Cholorosis_482.png,be2e15946b8fa1d636873c32cb3a4b9f,167,train
+menguning,Cholorosis\Cholorosis_483.png,44896dd6efdf8ea398156392b0265dc9,168,train
+menguning,Cholorosis\Cholorosis_484.png,40a4bf15e0b60d947928baaa6d6311d9,169,train
+menguning,Cholorosis\Cholorosis_485.png,0ecfd1a2808953de5b10c0276117b154,170,train
+menguning,Cholorosis\Cholorosis_488.png,ff41fc11a73301128540d6a22f9d05fd,171,train
+menguning,Cholorosis\Cholorosis_490.png,4aaa6faa65707ae0a37a74e6aa4e9986,172,train
+menguning,Cholorosis\Cholorosis_491.png,14d1bc0268bab09e558074e475309cce,173,test
+menguning,Cholorosis\Cholorosis_492.png,03c8dcc4a1c91fe65451680808e00376,15,train
+menguning,Cholorosis\Cholorosis_5.png,fd07cfc30ba7f42b287000d52a80a642,95,train
+menguning,Cholorosis\Cholorosis_50.png,2e688394fa6f2fb6684cf59b6b64f6f7,174,train
+menguning,Cholorosis\Cholorosis_503.png,7538071a80678b73b8ccf2b5d637b2ef,175,train
+menguning,Cholorosis\Cholorosis_505.png,53556e9ffe2d560ee324a7229c839cd1,176,train
+menguning,Cholorosis\Cholorosis_51.png,b8c6b69f1f5b63dc67e77793b96d23b8,177,train
+menguning,Cholorosis\Cholorosis_511.png,a4c00e1a6d9a9908fb0f3519c4997b16,178,train
+menguning,Cholorosis\Cholorosis_514.png,22b1f37b368b51e98ae13818491b9aad,179,val
+menguning,Cholorosis\Cholorosis_52.png,60df9b5248ce1f25e901dedec22da932,180,train
+menguning,Cholorosis\Cholorosis_522.png,bf8eadd549ca875ecffee1a2bf43335d,181,train
+menguning,Cholorosis\Cholorosis_541.png,1fe24fc32ea2d6d31844a43f06fd2c78,182,test
+menguning,Cholorosis\Cholorosis_55.png,7f5540ecd0db81dd0a40ae86699861b1,183,val
+menguning,Cholorosis\Cholorosis_554.png,0b319dc25f960006e6a8845d0de3f10f,184,train
+menguning,Cholorosis\Cholorosis_558.png,4d0fc7644718161db3614eadd2396980,63,train
+menguning,Cholorosis\Cholorosis_572.png,002f72adfa1109b5aafd83da93ef47d3,185,test
+menguning,Cholorosis\Cholorosis_578.png,fc4f8b6f0f70215d0e69ff01d9926cfd,186,train
+menguning,Cholorosis\Cholorosis_584.png,ffcb7fe375cb011176faae20eb1d0113,187,test
+menguning,Cholorosis\Cholorosis_588.png,3814ce490648879de0fcc675a2b24c72,188,train
+menguning,Cholorosis\Cholorosis_591.png,b83de0fe3be29bae6ec9ad9ba11d01ee,107,test
+menguning,Cholorosis\Cholorosis_595.png,4cce9736a6a5a746e42c6cc02acd347e,189,train
+menguning,Cholorosis\Cholorosis_597.png,47fd42c0333c3274fb8c8c222fd4f4f5,190,train
+menguning,Cholorosis\Cholorosis_60.png,e0b73b5edb815c05ca834257d9418858,191,train
+menguning,Cholorosis\Cholorosis_607.png,403bf81e54ad4d03f4b4754535e7f64e,192,test
+menguning,Cholorosis\Cholorosis_614.png,27dc848540573fe30d36a1c5f6e8ad6a,193,train
+menguning,Cholorosis\Cholorosis_619.png,556c270ddc1eb34b6c4b8bc9561deba7,63,train
+menguning,Cholorosis\Cholorosis_622.png,f6619df47d18ef3458546ab9008cb9dd,20,train
+menguning,Cholorosis\Cholorosis_637.png,e967942e639882be937c188b7c761084,194,test
+menguning,Cholorosis\Cholorosis_640.png,88544349cc122ed685e956e0840c5347,19,train
+menguning,Cholorosis\Cholorosis_649.png,08200dae7de42a6be9faca7eb60ad609,195,train
+menguning,Cholorosis\Cholorosis_65.png,a60523d56532f5f402b7a936b6a73e61,196,test
+menguning,Cholorosis\Cholorosis_657.png,2ede86d810ad304c4dcbb5d7394bcf93,197,train
+menguning,Cholorosis\Cholorosis_659.png,19f1dc76921ab5908c268e8dcd8c8986,95,train
+menguning,Cholorosis\Cholorosis_668.png,dc27d97530bd838b313dcc0ae50001cb,198,train
+menguning,Cholorosis\Cholorosis_672.png,8d34084abfbabc2a671e25ed810908ee,75,train
+menguning,Cholorosis\Cholorosis_691.png,1e93c946b19ec8328e2014ce0a46c9dd,107,test
+menguning,Cholorosis\Cholorosis_694.png,3b0902df26ad735de23b435501764566,63,train
+menguning,Cholorosis\Cholorosis_77.png,29469c18ccc4965658e04d62d5c1d002,199,train
+menguning,Cholorosis\Cholorosis_86.png,180cb81797453892dffa6e56311a46e3,200,train
+menguning,Cholorosis\Cholorosis_87.png,8f9b25eba67aeaa8f329c046eb06c54d,19,train
+menguning,Cholorosis\Cholorosis_91.png,012ce9a073fb6d614dcd0589f698faee,72,val
+menguning,Cholorosis\Cholorosis_92.png,fafe895f9ada5e953d5f5d93fc1d6b3d,201,val
+kering,Dried Leaf\Dried Leaf_1.png,2474c6b41db7d968bd785141e76a32ba,202,train
+kering,Dried Leaf\Dried Leaf_10.png,19bb0c8ad84a882446b14e179900cd7c,203,train
+kering,Dried Leaf\Dried Leaf_100.png,3b31bc73e2c77a1f9d5a28e2de77e95f,204,test
+kering,Dried Leaf\Dried Leaf_101.png,6e82858cd01ca8666c10ad36399d8174,205,train
+kering,Dried Leaf\Dried Leaf_102.png,249ea0f3ec43467d1f677eb1a645dc63,206,train
+kering,Dried Leaf\Dried Leaf_103.png,462c6d6587b1f6d3c2423531c88f7248,207,train
+kering,Dried Leaf\Dried Leaf_104.png,f77b908ff4ac3dd78eaa243aa1021be7,208,test
+kering,Dried Leaf\Dried Leaf_105.png,73efeb988fdecf4bf270db5bf7c14b5b,209,train
+kering,Dried Leaf\Dried Leaf_106.png,de5e75239c092f61f8253085f50e4cfb,210,train
+kering,Dried Leaf\Dried Leaf_107.png,31b8d5bf43450e2379441d1139f636f9,211,train
+kering,Dried Leaf\Dried Leaf_108.png,fb39df8e1abe5cb0d1bf6c9cce64fe8f,212,train
+kering,Dried Leaf\Dried Leaf_109.png,cb0c0aebfc5240fc2704cc4671e3c2b6,213,val
+kering,Dried Leaf\Dried Leaf_11.png,ac8c370c6251d305f6169ea4a441a339,214,train
+kering,Dried Leaf\Dried Leaf_110.png,4c1052aa0de9c9cbe3d013990d036cb4,215,train
+kering,Dried Leaf\Dried Leaf_111.png,b910418d9b9dbcd6d364fe94433f8c08,216,train
+kering,Dried Leaf\Dried Leaf_112.png,ec22041e33164b5d47be69fcd27a7650,217,train
+kering,Dried Leaf\Dried Leaf_113.png,5fc50fe190c0c824a12efb275f6dbfea,218,train
+kering,Dried Leaf\Dried Leaf_114.png,61ea5b0072a1f1fb6ca932f5457adc3d,219,train
+kering,Dried Leaf\Dried Leaf_115.png,9adb815c23e0d69d092ab52829b19613,220,train
+kering,Dried Leaf\Dried Leaf_116.png,31f95f4ef9660a5c87c3ef41867fc9da,221,train
+kering,Dried Leaf\Dried Leaf_117.png,4add2c3f6d73121dbb4624163eb94a4e,222,test
+kering,Dried Leaf\Dried Leaf_118.png,56883578dab5497463ecc5ae5e985a4c,219,train
+kering,Dried Leaf\Dried Leaf_121.png,e8babd809b6efb752e8d0f79fd8e6b83,223,train
+kering,Dried Leaf\Dried Leaf_122.png,6a4ed718b415c2d0a7f8bc04bddbb181,224,train
+kering,Dried Leaf\Dried Leaf_123.png,6e1dde2748a87109a524d864b07dff1f,225,val
+kering,Dried Leaf\Dried Leaf_124.png,b65c9ca4ac0374925c4ba22aad2fca2e,226,train
+kering,Dried Leaf\Dried Leaf_125.png,84c7e9f691abe81702866494d263a750,227,test
+kering,Dried Leaf\Dried Leaf_126.png,1d348344ddc9d47f40a9d036e98c904a,228,test
+kering,Dried Leaf\Dried Leaf_127.png,df18b6030aa3d1a7ed3ca1130b23c972,229,train
+kering,Dried Leaf\Dried Leaf_128.png,acecaf647eb12c72629909d281ba8bc0,230,train
+kering,Dried Leaf\Dried Leaf_13.png,32fa2738edf13dc31ebbaa5576933842,231,train
+kering,Dried Leaf\Dried Leaf_130.png,f824de9efbde9e4f18641588980e99b7,232,train
+kering,Dried Leaf\Dried Leaf_131.png,f318a1d116ad98c2c0f422389b5ae8c1,233,train
+kering,Dried Leaf\Dried Leaf_132.png,5566adca6d8c5d33b2236d58f4140e54,234,train
+kering,Dried Leaf\Dried Leaf_133.png,bb26465fc625ef96fcb527fdba0ffdb0,235,train
+kering,Dried Leaf\Dried Leaf_134.png,7b6e8f15d6b6f7f3c88be5a2a948886c,236,train
+kering,Dried Leaf\Dried Leaf_135.png,28603a0591f73d6aeca2ec70a809296b,237,val
+kering,Dried Leaf\Dried Leaf_136.png,d334eac2c466e46d428f3b2361c829b2,238,train
+kering,Dried Leaf\Dried Leaf_137.png,b154eefe8d0798687b68675e8e18efa4,239,train
+kering,Dried Leaf\Dried Leaf_138.png,8d6cb6098ef454ec9f27c50e186e30ae,240,test
+kering,Dried Leaf\Dried Leaf_139.png,05ef296006478492fbd8f7530ffca413,241,train
+kering,Dried Leaf\Dried Leaf_14.png,6768e4fb8fbb98d263d4f29281416e26,242,train
+kering,Dried Leaf\Dried Leaf_140.png,1ecb428a60983c6195d86e8dbcf1fc6a,243,val
+kering,Dried Leaf\Dried Leaf_141.png,61a95f0552db86f1bdaaf59c2e549771,244,train
+kering,Dried Leaf\Dried Leaf_143.png,fc50e5b4cb908688f238fbf5f66c4d16,245,train
+kering,Dried Leaf\Dried Leaf_144.png,79ff42f9ffd3ce1f7fa92f36da98c646,246,train
+kering,Dried Leaf\Dried Leaf_146.png,a7d498dd13b7cd346b5252a2884f8c5c,247,test
+kering,Dried Leaf\Dried Leaf_147.png,d71b7e59256d08604558e318f37de1e3,248,val
+kering,Dried Leaf\Dried Leaf_148.png,e9f20b3b4077035ecf69a6e3b798c0bf,249,test
+kering,Dried Leaf\Dried Leaf_15.png,d382302312488f459c07713818245f0b,250,train
+kering,Dried Leaf\Dried Leaf_151.png,7f93d6b2eaaa52433b4322b6c240f109,251,train
+kering,Dried Leaf\Dried Leaf_152.png,d32b344d17036ca53a753839fab4d1e8,252,train
+kering,Dried Leaf\Dried Leaf_153.png,a3e3ee3ffdd00754e4219d4ddfd60d80,253,train
+kering,Dried Leaf\Dried Leaf_154.png,4f9710cec33c3e793002bfc64e00fd1c,254,train
+kering,Dried Leaf\Dried Leaf_155.png,b3b3f22c4043d90485f21476519e780b,255,val
+kering,Dried Leaf\Dried Leaf_156.png,f847c9350b9f839feb23767a637fb484,256,train
+kering,Dried Leaf\Dried Leaf_157.png,b3197ab1a009cb3737bd25445116fdce,257,val
+kering,Dried Leaf\Dried Leaf_158.png,66d9a584757476b7ca9fa3f60e8e5bd3,258,train
+kering,Dried Leaf\Dried Leaf_159.png,fb07803f859ce6093ae730cc7fb7acee,259,train
+kering,Dried Leaf\Dried Leaf_160.png,97022bd5c1a053bdd06f567556406d16,260,train
+kering,Dried Leaf\Dried Leaf_161.png,6ad944064be9ba9be1ba211be0f42dc3,214,train
+kering,Dried Leaf\Dried Leaf_162.png,de1601ce4e8cc1b1913a9aa1fc7f2bd5,261,test
+kering,Dried Leaf\Dried Leaf_164.png,6051f992c07257aae64cf1f5c23d8e13,262,train
+kering,Dried Leaf\Dried Leaf_165.png,edcbb1bf34919b0909fd2ff5de70d8fd,263,train
+kering,Dried Leaf\Dried Leaf_166.png,a9f6cc93fbf5d9801ee9da6392d48078,264,train
+kering,Dried Leaf\Dried Leaf_17.png,8982e89ead526e2821e3cbdfa96f582e,202,train
+kering,Dried Leaf\Dried Leaf_173.png,c999d6625bb3e06be397d66cafe116d7,265,val
+kering,Dried Leaf\Dried Leaf_174.png,1b0a43e8abe110c883078e1c0b0350bf,211,train
+kering,Dried Leaf\Dried Leaf_175.png,8845e81f94a1110ebd74960db8349001,266,train
+kering,Dried Leaf\Dried Leaf_176.png,e27b644d15a4049952746c397230fa99,214,train
+kering,Dried Leaf\Dried Leaf_177.png,6045362026af0940d81acec5a93e6330,267,val
+kering,Dried Leaf\Dried Leaf_178.png,934bbb8c5f1ba3000354039dde663a30,268,train
+kering,Dried Leaf\Dried Leaf_18.png,55b960f27f6bb54fae6c6624aca673cb,269,test
+kering,Dried Leaf\Dried Leaf_182.png,c457f432c6f30f965bb0a59f2aa6492c,270,test
+kering,Dried Leaf\Dried Leaf_183.png,b5c5d66e21df60a3d1e3b34a892d1fa6,271,train
+kering,Dried Leaf\Dried Leaf_184.png,bed9127c1e59f1092757b1ae2d7efba1,272,train
+kering,Dried Leaf\Dried Leaf_186.png,e8729a07ffc1ff138a22b81fa65271a6,273,train
+kering,Dried Leaf\Dried Leaf_187.png,945e5f90036af8df5f4bd5850d55f6ca,274,val
+kering,Dried Leaf\Dried Leaf_188.png,3b8bb39255456b38d12f56abf95e327b,275,train
+kering,Dried Leaf\Dried Leaf_19.png,198b4e20990d3e2b206037c16b9a0feb,276,test
+kering,Dried Leaf\Dried Leaf_190.png,afc2142f2af0069a3beec77aeb375d85,255,val
+kering,Dried Leaf\Dried Leaf_191.png,94330d807e1f46aacff9187ae57867b0,277,train
+kering,Dried Leaf\Dried Leaf_192.png,3ace139ecb275fbdbe07e85c6d4f132a,278,train
+kering,Dried Leaf\Dried Leaf_193.png,b6f9e413f84411d651c19a3fc7af2b4f,279,val
+kering,Dried Leaf\Dried Leaf_194.png,0055a2e2bf1f8f38926e9b38345222ad,280,train
+kering,Dried Leaf\Dried Leaf_196.png,fcd768760f005b9a662d783b5f954c77,281,train
+kering,Dried Leaf\Dried Leaf_197.png,e4f4b1d68e3139405bf1130e57b527d5,229,train
+kering,Dried Leaf\Dried Leaf_198.png,803269c900cf3425c2a4e578728d8e19,282,test
+kering,Dried Leaf\Dried Leaf_199.png,d6192d56d7150f28894dbab3519e73d6,283,val
+kering,Dried Leaf\Dried Leaf_2.png,7e8b16a54029b116bf01946b9af44853,284,train
+kering,Dried Leaf\Dried Leaf_20.png,3e7a9791cd14fe56daf43de1ce38ee5c,285,val
+kering,Dried Leaf\Dried Leaf_200.png,d84e2dd2e49136550b021d879d474119,286,train
+kering,Dried Leaf\Dried Leaf_201.png,a58504718712553f7411137975344853,257,val
+kering,Dried Leaf\Dried Leaf_202.png,d233f7251c970d75f907679ea37fae8a,287,train
+kering,Dried Leaf\Dried Leaf_203.png,58e9dc6896ae5ef67150039c94f6990e,288,val
+kering,Dried Leaf\Dried Leaf_204.png,ddda7a787fcf84e020b3683992d1f7e2,289,train
+kering,Dried Leaf\Dried Leaf_205.png,715a9141b753aa40bd9ecf126367717d,290,train
+kering,Dried Leaf\Dried Leaf_206.png,eaefcf0563365ed2bf38cd0b0c8c12af,219,train
+kering,Dried Leaf\Dried Leaf_207.png,b3522e8507c5eca1c9b7060103b5ebcf,291,val
+kering,Dried Leaf\Dried Leaf_208.png,6e7b583e23680b1cfb3442c3e540a7ed,227,test
+kering,Dried Leaf\Dried Leaf_209.png,87877c548bcefce92ab5b4b82ee933b3,292,train
+kering,Dried Leaf\Dried Leaf_21.png,24366054822c5bf10a32641283e41371,293,train
+kering,Dried Leaf\Dried Leaf_211.png,de0907c31db35135c55a66ab7c764fbf,294,train
+kering,Dried Leaf\Dried Leaf_212.png,b0d4d8d2b4069d7cb19db68ff505fb73,295,train
+kering,Dried Leaf\Dried Leaf_213.png,017c9d48fa883123338f1527db19ed8f,296,val
+kering,Dried Leaf\Dried Leaf_214.png,7508e0511d5640a48ae1c159cab83924,217,train
+kering,Dried Leaf\Dried Leaf_215.png,bf16d6af9959e71a681953d2623d6f80,209,train
+kering,Dried Leaf\Dried Leaf_219.png,1504e5ab718d4aa0786370c4aca01a68,297,train
+kering,Dried Leaf\Dried Leaf_22.png,ebdd13dda23632175003c9c94b159d67,298,train
+kering,Dried Leaf\Dried Leaf_220.png,ccfc0d1fff44f35de9e387c6f75a85fb,299,train
+kering,Dried Leaf\Dried Leaf_226.png,0e6069fe0495c3433e94f8610c1a07bc,294,train
+kering,Dried Leaf\Dried Leaf_227.png,23126f3ddcf8074237dfb62bc7019a19,300,test
+kering,Dried Leaf\Dried Leaf_228.png,4d8b6bc5d59486eddc8e4767d36e76f0,301,train
+kering,Dried Leaf\Dried Leaf_230.png,f85bf19a0942ae794a388f1145348f6a,302,test
+kering,Dried Leaf\Dried Leaf_231.png,553bc47e7091ce576602d9861aea9de1,279,val
+kering,Dried Leaf\Dried Leaf_232.png,9f122910afef0525845f1d12c6b3c598,303,train
+kering,Dried Leaf\Dried Leaf_234.png,cea1c9c402a65dd0b2b26002b881d9cc,304,val
+kering,Dried Leaf\Dried Leaf_236.png,be1f7425cdeba706cbc7c749f1dea503,305,val
+kering,Dried Leaf\Dried Leaf_237.png,e536b49486b5868df60e3628f82e3ea2,306,train
+kering,Dried Leaf\Dried Leaf_238.png,2b3356b1c2373460a86ef7f20c672820,307,train
+kering,Dried Leaf\Dried Leaf_239.png,71da6d6d88d8a3ac99d675158e26edb0,308,test
+kering,Dried Leaf\Dried Leaf_24.png,442577eaa5eafeaa67bc9d3aaf68f2b2,309,train
+kering,Dried Leaf\Dried Leaf_242.png,58e0d4d2c57641cf1fb143c1405a9198,217,train
+kering,Dried Leaf\Dried Leaf_243.png,0cbf853ebd2892c3eb62938cac93c66d,310,train
+kering,Dried Leaf\Dried Leaf_245.png,03e45998eed76252add9542a112fd8d1,311,train
+kering,Dried Leaf\Dried Leaf_246.png,d50380f714fcb72d95118ef67c9d86b8,312,val
+kering,Dried Leaf\Dried Leaf_247.png,9710c889080552424d73bbff263a873b,229,train
+kering,Dried Leaf\Dried Leaf_248.png,4a5754321e69dc45840f0631fd778144,313,test
+kering,Dried Leaf\Dried Leaf_249.png,4d1be3b83ee1df2a6c83ca66e9870a47,314,train
+kering,Dried Leaf\Dried Leaf_250.png,cff0c3e074f3a62d685e0be91bdd046c,315,test
+kering,Dried Leaf\Dried Leaf_253.png,ef8bab3a35b1d8056b1c1b205f2b8383,316,test
+kering,Dried Leaf\Dried Leaf_255.png,6d6ada5bb28a99cadad190ddde7eebb3,317,train
+kering,Dried Leaf\Dried Leaf_256.png,7162d56acae029702d5570407f8b7951,318,val
+kering,Dried Leaf\Dried Leaf_257.png,b346a19d03f4338c2d7e0744ce030ddb,319,train
+kering,Dried Leaf\Dried Leaf_259.png,63e01d8731ffe360bcea13eb895f20b5,320,test
+kering,Dried Leaf\Dried Leaf_26.png,5a52f9866482b5518e1ad23fccfde0c7,321,train
+kering,Dried Leaf\Dried Leaf_261.png,900ce749e29f290f8d722a5ddd6cad75,322,train
+kering,Dried Leaf\Dried Leaf_263.png,f1d804dc78b39beea756f6ed35f33b45,323,train
+kering,Dried Leaf\Dried Leaf_264.png,e79a29c72304c2613cc7181429d8f447,324,train
+kering,Dried Leaf\Dried Leaf_265.png,145296808de1295286022ad5bd20f47b,325,test
+kering,Dried Leaf\Dried Leaf_266.png,fe90e73ff78e22d93d82750f64e9d0aa,326,train
+kering,Dried Leaf\Dried Leaf_267.png,fc42fca2e3792d5b3ac3bc7a519c1ad3,327,test
+kering,Dried Leaf\Dried Leaf_27.png,def05b39c9b24ec6c333c304c0b5ba47,219,train
+kering,Dried Leaf\Dried Leaf_271.png,9cc55f57d58330896e5d7ed7d125cfbf,328,train
+kering,Dried Leaf\Dried Leaf_272.png,555010c3cba089fa78308c7d043203e0,329,val
+kering,Dried Leaf\Dried Leaf_273.png,a384dad2a5b3a64d9ea0178fc6d436a5,330,val
+kering,Dried Leaf\Dried Leaf_274.png,fc6690c07a94b840ba143bc5755a830a,331,val
+kering,Dried Leaf\Dried Leaf_275.png,308a33903eef948f42c3926a92ec71fa,209,train
+kering,Dried Leaf\Dried Leaf_277.png,9f64ca795babc56cb5cad50f3f9917c7,332,train
+kering,Dried Leaf\Dried Leaf_278.png,f2b2bb10facb7cb50fe1de31e8a02e3c,333,val
+kering,Dried Leaf\Dried Leaf_282.png,e0793f37185b45466bd5de532a3b8455,334,train
+kering,Dried Leaf\Dried Leaf_283.png,6475e86fbb52a78850b9f8e79bf093fa,335,train
+kering,Dried Leaf\Dried Leaf_286.png,7973cfc981ee8ae9cbf987717aaab551,336,test
+kering,Dried Leaf\Dried Leaf_287.png,71223bb4a5692e2e90ed69378feebebb,294,train
+kering,Dried Leaf\Dried Leaf_288.png,3ffed45810603ced32f2148dd6ddce85,337,train
+kering,Dried Leaf\Dried Leaf_292.png,3613423dfd53bafbd8c0b5ea15cd83fc,338,val
+kering,Dried Leaf\Dried Leaf_294.png,41ace1a57b99cc892f232de2bdafa46f,204,test
+kering,Dried Leaf\Dried Leaf_295.png,17f8ae60b69fe37f73875254f3ef1e49,339,train
+kering,Dried Leaf\Dried Leaf_298.png,a08bdc94bfdaad9d7b4df906512ce859,244,train
+kering,Dried Leaf\Dried Leaf_3.png,a1934cc72ebfd83f758c8a7f081434cb,340,train
+kering,Dried Leaf\Dried Leaf_300.png,27903467ff76c456f78ebc9569fd68b3,341,train
+kering,Dried Leaf\Dried Leaf_302.png,8222e677c1cf90d55499de19f4e0a001,342,train
+kering,Dried Leaf\Dried Leaf_303.png,dc0df4fc3372506eb3e465e7b2e51143,343,train
+kering,Dried Leaf\Dried Leaf_307.png,301388c4969357d9ed03db701b70f7e8,344,val
+kering,Dried Leaf\Dried Leaf_31.png,3570ea3d33adece6de6cdae2bf34c743,257,val
+kering,Dried Leaf\Dried Leaf_310.png,d49b74db79bff9f5d065b9ba2155670d,345,train
+kering,Dried Leaf\Dried Leaf_313.png,be231e0f6a046239e04b71baa33c47f6,255,val
+kering,Dried Leaf\Dried Leaf_314.png,900ef255bf010619d7b3a088d3d233d6,346,train
+kering,Dried Leaf\Dried Leaf_315.png,18ba49a3ffd20973dab05ee366f6807b,232,train
+kering,Dried Leaf\Dried Leaf_319.png,23355d2fa06b05b0def623b27f469788,324,train
+kering,Dried Leaf\Dried Leaf_325.png,8a976e2b94df7ddc059820caa1473192,347,train
+kering,Dried Leaf\Dried Leaf_327.png,66c7b0f6c00f9a223b37ca46574bbcad,348,val
+kering,Dried Leaf\Dried Leaf_330.png,574b7c6359078a13afc2263466ca4a09,349,train
+kering,Dried Leaf\Dried Leaf_332.png,854de0a1e1f51b24ce610008fc6e2e79,217,train
+kering,Dried Leaf\Dried Leaf_334.png,9e9edec589d095847cb7bcef795db482,350,train
+kering,Dried Leaf\Dried Leaf_336.png,e06cdeec7685eaabd1960bacd2286b6b,351,train
+kering,Dried Leaf\Dried Leaf_337.png,c0ece6e65066b485a3570f48afda7679,218,train
+kering,Dried Leaf\Dried Leaf_338.png,bb203b319803fa3d88c2134953e09e5d,352,train
+kering,Dried Leaf\Dried Leaf_339.png,1d7f5b03e2c9a22770678a18ee808a0d,209,train
+kering,Dried Leaf\Dried Leaf_342.png,ca5074227670872e68aa5ecf0c666354,353,train
+kering,Dried Leaf\Dried Leaf_343.png,df5d19383bfceb7a9b4dc6c44f981fc5,325,test
+kering,Dried Leaf\Dried Leaf_344.png,be111f2250c32acaf068f964c6f920e3,202,train
+kering,Dried Leaf\Dried Leaf_345.png,9de7c32103f7761c3bf6818d64f6bc12,354,test
+kering,Dried Leaf\Dried Leaf_347.png,c7292927308e1000355ca901bae2c98e,355,train
+kering,Dried Leaf\Dried Leaf_348.png,fb88694a9eb18e69b372562a406e394a,328,train
+kering,Dried Leaf\Dried Leaf_35.png,21db4b52ac1877402eeac2546bca586b,356,train
+kering,Dried Leaf\Dried Leaf_350.png,6bea816b725ec0b284ccea3b8f4cdd44,328,train
+kering,Dried Leaf\Dried Leaf_353.png,f250205f8988ee2abc964aa78761967f,357,test
+kering,Dried Leaf\Dried Leaf_354.png,9f8ba30fa5b848224a62db66e15daf64,358,train
+kering,Dried Leaf\Dried Leaf_356.png,0985af53c177fef20315289ca6fffd7e,359,train
+kering,Dried Leaf\Dried Leaf_358.png,b9af8b87bb1494cbe0921c2dcd19ee94,360,val
+kering,Dried Leaf\Dried Leaf_359.png,6c86d81c822a2759801549d93a4d41b5,272,train
+kering,Dried Leaf\Dried Leaf_36.png,24b0e35eb8d6dae313f4533b8b25ee70,361,train
+kering,Dried Leaf\Dried Leaf_363.png,816dcb3326a323630fa59f47e63aff02,294,train
+kering,Dried Leaf\Dried Leaf_367.png,4e6ea3145546f4857e41d939fa88140e,362,train
+kering,Dried Leaf\Dried Leaf_368.png,010c83ce7370e3a9c1da1faf155bb07a,363,train
+kering,Dried Leaf\Dried Leaf_37.png,fd15e5d7ea5199b03ff57996be006024,364,train
+kering,Dried Leaf\Dried Leaf_371.png,f2f30e6abfa71ac5c0758f6b8402adff,365,train
+kering,Dried Leaf\Dried Leaf_372.png,2b4d38448eabe8bd53056d6fd9ece574,298,train
+kering,Dried Leaf\Dried Leaf_377.png,636c5dcf920875b29bb8b541d6e851c4,366,test
+kering,Dried Leaf\Dried Leaf_378.png,2bea1728d36dbb602d5423ffd323097d,367,train
+kering,Dried Leaf\Dried Leaf_380.png,edadd70905ea51046a607ea6d3c35bca,259,train
+kering,Dried Leaf\Dried Leaf_383.png,827cf8a78b3a6f432ebb6d4114aa3840,368,train
+kering,Dried Leaf\Dried Leaf_385.png,c6770dbcd7006a46c5157685bb7cc9f8,369,test
+kering,Dried Leaf\Dried Leaf_39.png,94a978231c2f7bc5e95d673420eac4b1,272,train
+kering,Dried Leaf\Dried Leaf_392.png,ff82593c622170e68aeba9f01537dfbd,370,train
+kering,Dried Leaf\Dried Leaf_393.png,7902cf8ebba1db6e472aeb1e442db257,371,train
+kering,Dried Leaf\Dried Leaf_394.png,7c0ed8f2e304d2c156bfdbe31b40e535,225,val
+kering,Dried Leaf\Dried Leaf_397.png,cb4cca2c63c3e4e0b65488b056327816,372,train
+kering,Dried Leaf\Dried Leaf_398.png,058c9a886fc8f3ca05788208d5b6a8e4,214,train
+kering,Dried Leaf\Dried Leaf_4.png,f3e21931f118726b63ed677fca32cdd3,373,train
+kering,Dried Leaf\Dried Leaf_405.png,8f62a82b7982d77c288b19b6c4049f77,374,train
+kering,Dried Leaf\Dried Leaf_409.png,7c5a5ae834cdc9827dac4fb8937e787e,217,train
+kering,Dried Leaf\Dried Leaf_410.png,6c85ed9b1aefffc2347377371725a3a7,375,train
+kering,Dried Leaf\Dried Leaf_415.png,9b3effc2ae3e2ab7859247536196c4f9,376,train
+kering,Dried Leaf\Dried Leaf_422.png,1a32884e895e0254469c93f804665479,202,train
+kering,Dried Leaf\Dried Leaf_424.png,a7e82d75341e718c10cfc8d4cfb88b97,377,train
+kering,Dried Leaf\Dried Leaf_43.png,47ef6a5325b996e9b73313d90f6b4fd8,378,val
+kering,Dried Leaf\Dried Leaf_430.png,595d9f1ae08d19accf037c30fab6bb77,379,test
+kering,Dried Leaf\Dried Leaf_431.png,a45892b8e3ab7a1197b62d81e1137395,380,train
+kering,Dried Leaf\Dried Leaf_433.png,d2664ca285270294adb0c40211b7021f,216,train
+kering,Dried Leaf\Dried Leaf_434.png,9e33bb4b76e899041c706f1058485475,381,train
+kering,Dried Leaf\Dried Leaf_435.png,8e189a001b7ee72cb9fb2ba1ca6bb392,382,train
+kering,Dried Leaf\Dried Leaf_436.png,7343a29e9f2acec768e491adb0350a33,383,train
+kering,Dried Leaf\Dried Leaf_437.png,17c9fa1dbdbe34bb20a4da7e5e527f01,384,train
+kering,Dried Leaf\Dried Leaf_439.png,1fb4de7e995f7b0c9a1994f663b7434c,262,train
+kering,Dried Leaf\Dried Leaf_441.png,fd7557c76fe612d02e24a5d254ff2a62,385,train
+kering,Dried Leaf\Dried Leaf_444.png,e601679e5ab8b234d418984e3d9ae07a,386,train
+kering,Dried Leaf\Dried Leaf_445.png,ce28fab6a5655eca39de79e25bb4c127,359,train
+kering,Dried Leaf\Dried Leaf_446.png,f1d3c1ca706329050c9d974073fb6964,387,train
+kering,Dried Leaf\Dried Leaf_447.png,d598a64de135aa859fafb7bd2ee61544,388,train
+kering,Dried Leaf\Dried Leaf_45.png,d596f895b353e4a80a7b76be9eddd880,389,train
+kering,Dried Leaf\Dried Leaf_454.png,c7bd6a539b7b721419f3e3c214ed948a,216,train
+kering,Dried Leaf\Dried Leaf_456.png,50fa618008f6f5625ebf55c6bd00e604,390,train
+kering,Dried Leaf\Dried Leaf_458.png,a37fe99a988a3b1d559d3f0560113353,391,train
+kering,Dried Leaf\Dried Leaf_460.png,41d7acdf44d3904b4c2df666c9a6a8b5,392,train
+kering,Dried Leaf\Dried Leaf_463.png,dcda3991b84b8b29f6282989b3374187,393,val
+kering,Dried Leaf\Dried Leaf_465.png,7faeb74bea15e4286acebe82fd8380a8,219,train
+kering,Dried Leaf\Dried Leaf_466.png,0953ee14094705b3f0cd813bf4f29702,214,train
+kering,Dried Leaf\Dried Leaf_470.png,8ae5973b9a05437e2f990d1092564ff4,394,train
+kering,Dried Leaf\Dried Leaf_472.png,f6d72d081751e7142202eb215f7d8839,255,val
+kering,Dried Leaf\Dried Leaf_473.png,b5aa19fdfdc7d6ad81a98622be7b8ae2,395,train
+kering,Dried Leaf\Dried Leaf_475.png,16ea79a82e3064a32cf11521f73ce8e3,396,train
+kering,Dried Leaf\Dried Leaf_477.png,9c83cfc994736e0311be42436ff5f10e,397,train
+kering,Dried Leaf\Dried Leaf_479.png,5562187c30d1a92cde3155a9fdb54881,398,train
+kering,Dried Leaf\Dried Leaf_48.png,8a092fb9ec316c79e8fb4e71ba4203d9,399,train
+kering,Dried Leaf\Dried Leaf_481.png,47f15a0bc032b8da4c89dbc768688c7d,400,test
+kering,Dried Leaf\Dried Leaf_482.png,9264734a840df08126f2ae2da9a63c90,401,test
+kering,Dried Leaf\Dried Leaf_49.png,e84cc70e2e9e58394bce5f202601a42f,402,train
+kering,Dried Leaf\Dried Leaf_494.png,14f1f528251f9ddac2e54765ae7024ad,403,train
+kering,Dried Leaf\Dried Leaf_496.png,1de5ffb8ec0110bfa6f97b599d525a64,404,train
+kering,Dried Leaf\Dried Leaf_499.png,c37fa30340fc50ba3b24b0a4c34baa28,405,train
+kering,Dried Leaf\Dried Leaf_504.png,92bb388ab2e141d4f8a9760e7ce46bae,406,train
+kering,Dried Leaf\Dried Leaf_506.png,fa3ed6a7939c76c59d5ed5ae334420dd,407,train
+kering,Dried Leaf\Dried Leaf_507.png,332e287a1e2ddd3c1247f77c627b76a7,408,train
+kering,Dried Leaf\Dried Leaf_512.png,351adb6877cd04f173c4bad0fdff7a44,409,test
+kering,Dried Leaf\Dried Leaf_513.png,2ce892c9a092bde4a742101d77e0a122,410,val
+kering,Dried Leaf\Dried Leaf_516.png,8e084bac84c486de6f65b7acfe376631,411,train
+kering,Dried Leaf\Dried Leaf_520.png,0bf425675a14c5ede1669c3d9d6b12b7,269,test
+kering,Dried Leaf\Dried Leaf_521.png,9fedcd0cc4aca1eb73c24a53014af21c,279,val
+kering,Dried Leaf\Dried Leaf_523.png,2ff55d578c534da11bf147906ab53707,412,train
+kering,Dried Leaf\Dried Leaf_53.png,af226ea05831099443a8bc92b93a1560,413,train
+kering,Dried Leaf\Dried Leaf_534.png,90599ef96be84a91a28c77e36a99927e,414,train
+kering,Dried Leaf\Dried Leaf_536.png,753011cd0f41235fa968098d9ffc0412,415,train
+kering,Dried Leaf\Dried Leaf_538.png,087dddb42bdaff10d993875499cadbc8,416,train
+kering,Dried Leaf\Dried Leaf_541.png,f430fadae697402365a3a4f60f874cdf,417,train
+kering,Dried Leaf\Dried Leaf_542.png,a7c0d54f1d109621cf1ede1221da2864,284,train
+kering,Dried Leaf\Dried Leaf_543.png,873ffa093011943f33c50e3932866023,418,test
+kering,Dried Leaf\Dried Leaf_544.png,749be3da8f6bf478eb8eb4be07fa30c0,419,train
+kering,Dried Leaf\Dried Leaf_549.png,e5b476595e4d269842616f065181207a,357,test
+kering,Dried Leaf\Dried Leaf_550.png,e3fce4c8d1be2cd3418bdead71800e18,420,test
+kering,Dried Leaf\Dried Leaf_552.png,ad66753304662e2aa961814d636144c1,421,train
+kering,Dried Leaf\Dried Leaf_556.png,8b8c5b8e77772e7b10c5ca4ae3c2f383,422,test
+kering,Dried Leaf\Dried Leaf_56.png,a2dcfc22613b84d917b5c8952413f8f8,423,train
+kering,Dried Leaf\Dried Leaf_562.png,9b046fd175b18b79f53284c77039c50f,424,train
+kering,Dried Leaf\Dried Leaf_571.png,419e5a973ee4b5e2eb9f8e0915609c16,425,train
+kering,Dried Leaf\Dried Leaf_573.png,ce0e877f6f78c248aef25caea9caeb41,426,train
+kering,Dried Leaf\Dried Leaf_576.png,74bd1cb7d53e77fea3553cd2a4fa965f,427,val
+kering,Dried Leaf\Dried Leaf_580.png,ada2f6caf2bd982746efb9bf405c5cb1,428,train
+kering,Dried Leaf\Dried Leaf_583.png,20d6f35c0ec1a986fbef30ebfa40852b,429,val
+kering,Dried Leaf\Dried Leaf_585.png,62fb6426c284e1d80028cda923a1394d,216,train
+kering,Dried Leaf\Dried Leaf_59.png,811fd3fffc72e2ade46d5fa5f9337e40,294,train
+kering,Dried Leaf\Dried Leaf_594.png,5d7f6f67e706ffcb4af481d42b8b0021,420,test
+kering,Dried Leaf\Dried Leaf_595.png,af5f317b6aff5c3faff77904a868315e,216,train
+kering,Dried Leaf\Dried Leaf_597.png,0a6a89380429ae2b056ff2072883c17f,260,train
+kering,Dried Leaf\Dried Leaf_598.png,680cefc16ef28db764bd09ea6007e6ac,430,val
+kering,Dried Leaf\Dried Leaf_601.png,8df91a10df5b3d079d976e80ae78ab39,431,train
+kering,Dried Leaf\Dried Leaf_606.png,043738ca06a65bee6eb32c4a94adc4fb,270,test
+kering,Dried Leaf\Dried Leaf_607.png,69336b53dd5e2c0c66ae8a897d32bff1,202,train
+kering,Dried Leaf\Dried Leaf_612.png,f0baabada5d4cbcffc8d2065fceaf3ed,432,train
+kering,Dried Leaf\Dried Leaf_613.png,014b04ee0fe4479ce49f7437906dc05f,433,train
+kering,Dried Leaf\Dried Leaf_614.png,fc22b3e974ec0fa4aa398a7f6d4c45a9,315,test
+kering,Dried Leaf\Dried Leaf_615.png,511dac784eb7e6dcab3c28eb411e0fb7,434,test
+kering,Dried Leaf\Dried Leaf_625.png,3092292a111605f0061c842983adfb1f,435,train
+kering,Dried Leaf\Dried Leaf_626.png,9103bc6a61e68c52b98cd3a5221fed60,294,train
+kering,Dried Leaf\Dried Leaf_628.png,659fcbc169f5604048717e2d7e516882,279,val
+kering,Dried Leaf\Dried Leaf_63.png,01022670957222808b0ab61aef025804,436,train
+kering,Dried Leaf\Dried Leaf_647.png,b3f86b0d4e71e0168f32b6f0da319597,437,test
+kering,Dried Leaf\Dried Leaf_648.png,bcbb198fb1243929cc667f8f3b762617,438,test
+kering,Dried Leaf\Dried Leaf_651.png,565b6defa68cb5f46b64c54badfaf6e1,294,train
+kering,Dried Leaf\Dried Leaf_664.png,26d9ef4de475b8ab2c24d4416318da49,439,train
+kering,Dried Leaf\Dried Leaf_673.png,45ebfd5b13ae3abdf0c9c7e9e949cec1,440,test
+kering,Dried Leaf\Dried Leaf_674.png,bab1e5a1e74cbd11447ff02b6d959416,441,val
+kering,Dried Leaf\Dried Leaf_682.png,19d5eafc274229bfa7489e6e14ce0f9e,269,test
+kering,Dried Leaf\Dried Leaf_683.png,94d3eab4f37ab55fa8c7884f28b7abfb,442,train
+kering,Dried Leaf\Dried Leaf_684.png,3b455c83eebc519e44e61a504f720842,443,val
+kering,Dried Leaf\Dried Leaf_687.png,66e4fda238d021398d7630afec73249b,219,train
+kering,Dried Leaf\Dried Leaf_689.png,1e5dd95d3785e8be1b9fdee0a7323dac,444,train
+kering,Dried Leaf\Dried Leaf_694.png,495baa5c67d4ad51eeb00cf59e4f2cdb,315,test
+kering,Dried Leaf\Dried Leaf_695.png,5a0b1834696417b7adff68bbaf1a7e1a,445,train
+kering,Dried Leaf\Dried Leaf_7.png,7dae603c93075f1eca9fbadf19c6c1a2,446,val
+kering,Dried Leaf\Dried Leaf_706.png,7a1641941a08724c750f97714bbccea8,447,train
+kering,Dried Leaf\Dried Leaf_707.png,b1a01868aeb3a7a7788c05b059e60957,416,train
+kering,Dried Leaf\Dried Leaf_710.png,166820bbf3b44ce8010676a2ce2d7a89,448,test
+kering,Dried Leaf\Dried Leaf_713.png,6caa1564019593482f715ae8fd1e2a8e,449,train
+kering,Dried Leaf\Dried Leaf_715.png,ef07ecff4b20a33d305279d0fc74b52c,450,train
+kering,Dried Leaf\Dried Leaf_716.png,550946d20142eab34ae965a28610e37a,451,train
+kering,Dried Leaf\Dried Leaf_720.png,d784f9984768cb8714bc3878935b6487,452,val
+kering,Dried Leaf\Dried Leaf_728.png,2664b500fd7700b5523581e0f1f0f841,453,train
+kering,Dried Leaf\Dried Leaf_731.png,737b7580a612188a60055f254d245a0a,454,test
+kering,Dried Leaf\Dried Leaf_735.png,30e49cd9404efb5a5d07c9f5e050ce6b,452,val
+kering,Dried Leaf\Dried Leaf_74.png,9de13d0859f07982a4409c0d58c60cd2,416,train
+kering,Dried Leaf\Dried Leaf_746.png,7abdf5af6d2ee6b9cfe0de47d98742b9,455,train
+kering,Dried Leaf\Dried Leaf_758.png,771bb5c583f0cc09a0f649fed2f06b52,456,train
+kering,Dried Leaf\Dried Leaf_760.png,41538821a5ed07960dd0c8c31fa58b5d,457,train
+kering,Dried Leaf\Dried Leaf_761.png,741424f3177b0fe644a8d651f8ec6a9c,446,val
+kering,Dried Leaf\Dried Leaf_765.png,b367ed5c8fcf2d87c59fb6588b557cab,458,val
+kering,Dried Leaf\Dried Leaf_766.png,950e62f671496c69efeec22afb6b83b3,459,train
+kering,Dried Leaf\Dried Leaf_767.png,1b9698881b23bb3b1040c86df6d4c36e,460,test
+kering,Dried Leaf\Dried Leaf_769.png,4df597287142ea4b670b8dceff3d6b91,461,train
+kering,Dried Leaf\Dried Leaf_773.png,27ad24f81a3015eede02790ca8eb7209,462,train
+kering,Dried Leaf\Dried Leaf_785.png,8388c1fc30bf9c3bd34bda2adb0e6e6d,463,val
+kering,Dried Leaf\Dried Leaf_792.png,5eb42d4f88a06a809badbda2532e4d22,464,train
+kering,Dried Leaf\Dried Leaf_799.png,ccd4387146e6091ab721e61b16765a58,272,train
+kering,Dried Leaf\Dried Leaf_801.png,ceccc6ac5eb047db059035254d48e05b,272,train
+kering,Dried Leaf\Dried Leaf_813.png,8a2eeccd402520de8987fe33fd17014a,465,train
+kering,Dried Leaf\Dried Leaf_816.png,770b892a2a630e399b2df047037b1a97,219,train
+kering,Dried Leaf\Dried Leaf_824.png,78eee7ceab017a7ccfb1bc090d3b0218,211,train
+kering,Dried Leaf\Dried Leaf_827.png,d2f0234979ce587e7ca0bbf34b6e4666,466,test
+kering,Dried Leaf\Dried Leaf_83.png,63efbc6e3a404bd5ffdcb2b01319526f,217,train
+kering,Dried Leaf\Dried Leaf_841.png,0b425f66c340f3a0be015a7d5ae15d31,467,train
+kering,Dried Leaf\Dried Leaf_847.png,f5c988592e77d383981d9f19f5c11713,468,train
+kering,Dried Leaf\Dried Leaf_849.png,adcd19ad1db981fde9167f1e1afb0324,214,train
+kering,Dried Leaf\Dried Leaf_854.png,59f3a14ecb31c99b3863ad46be65ae42,469,train
+kering,Dried Leaf\Dried Leaf_863.png,393248f308f5bc08b2d9895112879891,276,test
+kering,Dried Leaf\Dried Leaf_864.png,47bfed024adc8863506ae2ab13a3fb38,358,train
+kering,Dried Leaf\Dried Leaf_868.png,65ad1333226efc1d19607b462e305ec2,470,train
+kering,Dried Leaf\Dried Leaf_877.png,aafcb47ccfc3b234690f17f515721034,471,train
+kering,Dried Leaf\Dried Leaf_879.png,8826d45132e8db5804263c161e88096d,472,train
+kering,Dried Leaf\Dried Leaf_881.png,f535e98713119a5e924197237c14daa0,204,test
+kering,Dried Leaf\Dried Leaf_890.png,3cc1ebe23d434880605803ba0711ed04,257,val
+kering,Dried Leaf\Dried Leaf_893.png,37546cee4630befeb87dd9d84ced2835,425,train
+kering,Dried Leaf\Dried Leaf_916.png,d6b0627bb31888f17c5d30bacd9d74d4,473,val
+kering,Dried Leaf\Dried Leaf_92.png,cd61e8b9a0ec4e4b87715be08d22e90c,456,train
+sehat,Healthy\Healthy_1.png,ff9e910e29f84c1c394666a81b316324,474,train
+sehat,Healthy\Healthy_10.png,99661b5d64cba5e336f5b0947a00d2af,475,train
+sehat,Healthy\Healthy_100.png,11998fe3aa76abf9577f0f72592d2649,476,test
+sehat,Healthy\Healthy_101.png,d0f72b081c8ead8b82de58a37f6e659d,477,val
+sehat,Healthy\Healthy_102.png,d92cf55d8590a864e45ca86fb7472dec,478,train
+sehat,Healthy\Healthy_103.png,89394266b19b9fc36661ead285ace129,479,val
+sehat,Healthy\Healthy_104.png,a8a24dc26b444427a48321cd171957ae,480,val
+sehat,Healthy\Healthy_105.png,4fc426cd66c7da9474e2679171b5f45f,474,train
+sehat,Healthy\Healthy_106.png,f45d87ba4fb7a3ef1285960b20cad2d4,481,train
+sehat,Healthy\Healthy_107.png,5dfa4b40a4ce9a05206d2908196a310d,482,train
+sehat,Healthy\Healthy_108.png,aa780cc433232e2ad2e37741b6b5658d,483,test
+sehat,Healthy\Healthy_109.png,4b856964032f8d966f5491dc05d80fb4,484,train
+sehat,Healthy\Healthy_11.png,3b3a5036c8715825ccc7e69a2d0421b3,485,val
+sehat,Healthy\Healthy_110.png,16f9bec2f8d605cf706382489cb397ab,486,test
+sehat,Healthy\Healthy_111.png,8bf37dc061914beec84083e7fc16b4ba,487,train
+sehat,Healthy\Healthy_112.png,365190595f77014ff9f4b940aa4af65f,488,test
+sehat,Healthy\Healthy_113.png,b350a51a1371de4eb5097e085da6cf03,489,val
+sehat,Healthy\Healthy_114.png,87e88ba754bb9bf03c4b3abee7330e5f,490,val
+sehat,Healthy\Healthy_115.png,4085dac6a6563deb8a0c89a89c683d3d,474,train
+sehat,Healthy\Healthy_116.png,f29d33bbc566575213db1eaa0cb8c787,491,train
+sehat,Healthy\Healthy_117.png,19d300b701144a4de9bc9f1f22e20faa,492,val
+sehat,Healthy\Healthy_118.png,d82d0836dcb2272edfc4a173a68eb209,493,val
+sehat,Healthy\Healthy_119.png,7d59d0a83b0a32281ceb3f13bf2a0142,494,train
+sehat,Healthy\Healthy_12.png,003bd75bc53ccdb0acec3e23422e1b38,495,train
+sehat,Healthy\Healthy_120.png,7f94f2b2c125057ef881188ed3b402b0,496,test
+sehat,Healthy\Healthy_121.png,9e967bcc2f1037ad2809364486447394,497,test
+sehat,Healthy\Healthy_122.png,3706f063db4bd56c342226f74c00bc60,498,test
+sehat,Healthy\Healthy_123.png,e8700402e3042542e4351ff1228e6ed6,499,train
+sehat,Healthy\Healthy_124.png,df532abfc6cec70b0ada6ac486d52a59,500,train
+sehat,Healthy\Healthy_125.png,437a940e244e77a5a18d306d4ae0f857,501,train
+sehat,Healthy\Healthy_126.png,42baf65ea7a9fd3bd1f3abf812247a6c,502,train
+sehat,Healthy\Healthy_127.png,06ff08207f7d97a76548bb992feb424c,503,train
+sehat,Healthy\Healthy_128.png,716695fdb26bc68ff1ae8f7d67be6ce5,504,train
+sehat,Healthy\Healthy_129.png,9fbf36cf8651242c1970a8467495ad06,505,train
+sehat,Healthy\Healthy_13.png,2c87cc7897681f155c85c7dbeedd13f4,506,val
+sehat,Healthy\Healthy_130.png,dc8eef8c934cdc45c5cc55f4cdc2309e,507,test
+sehat,Healthy\Healthy_131.png,ca8ad38ecd9aa8c057b088123d11b5c2,508,train
+sehat,Healthy\Healthy_132.png,0631afc0c618d9d59474960cf52cbaf2,509,train
+sehat,Healthy\Healthy_133.png,cdc45d560e0cc1fa72f9dba1169780cf,510,train
+sehat,Healthy\Healthy_134.png,340efdd523fcf06a782fd89885e5d894,511,train
+sehat,Healthy\Healthy_136.png,5185a2212e03a1881ee94ab1067febc3,512,train
+sehat,Healthy\Healthy_137.png,c9b4587c2c07de5f7fe53815c571faa4,513,train
+sehat,Healthy\Healthy_138.png,5b1effaade8f4769d6adc037bb7d9d4b,514,train
+sehat,Healthy\Healthy_139.png,b82dbdbd7d6e6ad9d0ebbcd5ef39218c,515,train
+sehat,Healthy\Healthy_14.png,409cfdff68202143cbafc31bed4a98ad,516,train
+sehat,Healthy\Healthy_140.png,003a4effd76ca35d7325de76f2277f11,517,test
+sehat,Healthy\Healthy_141.png,09069442fb91c2bd691a0c92b5791ad3,518,train
+sehat,Healthy\Healthy_143.png,d6cc86fcef8ea629786d446e1fc88149,519,train
+sehat,Healthy\Healthy_144.png,620ecfec55426a491b8b9cbb69b63452,520,train
+sehat,Healthy\Healthy_145.png,455fe252501104bf93ff15edefe83eb6,521,test
+sehat,Healthy\Healthy_146.png,3d62b385c05d1ac137274f5ee43de225,522,train
+sehat,Healthy\Healthy_148.png,581b893f795e8df2168fcb2f4eb08857,523,test
+sehat,Healthy\Healthy_149.png,4e0f712de42266750267be3daaecb026,524,train
+sehat,Healthy\Healthy_15.png,db465337be443c7309a08a508df2d5ec,525,train
+sehat,Healthy\Healthy_150.png,0eb7412486957f5feccd81ef16c07b2f,526,train
+sehat,Healthy\Healthy_151.png,2cad8a321a3149a447025809e63a0fb0,527,train
+sehat,Healthy\Healthy_154.png,5d40d23ad4e16460bb329c90265cce37,528,train
+sehat,Healthy\Healthy_155.png,06cd6d8f890ed8fd92a3aa007d934c26,529,train
+sehat,Healthy\Healthy_156.png,34b35dc0de52409d0c6e6f385b2d81e7,530,train
+sehat,Healthy\Healthy_157.png,d39ce4e6972cb18d7aba849fe49073ed,531,train
+sehat,Healthy\Healthy_158.png,300699fd66d6ed240a6331d3c5825ee6,532,test
+sehat,Healthy\Healthy_159.png,57b5ece4092c4952fc5c7d13b450c785,514,train
+sehat,Healthy\Healthy_16.png,0ef23459952530e58f30e1dbf9844a7e,533,train
+sehat,Healthy\Healthy_160.png,3d1b2487a8f2a7ba7071d76acfafb42a,534,train
+sehat,Healthy\Healthy_161.png,71c559fa4e150e34e3edf180b157d49d,535,val
+sehat,Healthy\Healthy_162.png,844aa21a23b3b11707c61743c0295165,536,train
+sehat,Healthy\Healthy_163.png,842fd80a8e5c43b3b9843f7c8f2467eb,537,train
+sehat,Healthy\Healthy_164.png,f8a0d7e03f51ae7eb10888077c135211,538,train
+sehat,Healthy\Healthy_165.png,2129aff2ac77da990dc3a2fb8bb25f1f,539,train
+sehat,Healthy\Healthy_166.png,c14c3ff40ae6f7933b88e5a7340d3177,540,train
+sehat,Healthy\Healthy_167.png,44194416b7ac0fea4f3de1c6556929cb,490,val
+sehat,Healthy\Healthy_168.png,501fc4406706a4cc25667fc1a267a23e,541,train
+sehat,Healthy\Healthy_169.png,c61f557d199e3e6f7983a04e99cfd635,542,train
+sehat,Healthy\Healthy_17.png,a34691e555ad4350fe62402bbef2c51b,543,train
+sehat,Healthy\Healthy_170.png,deaa37efc8ab20b7ed06d5ed4de657b9,544,train
+sehat,Healthy\Healthy_171.png,8f1bfde799e3a0cc2d7396b904311904,545,train
+sehat,Healthy\Healthy_172.png,c2d9e8965038a682fa498c277e05f5c9,546,train
+sehat,Healthy\Healthy_173.png,3f27fcb0a0151a3474388e219502ad8f,547,train
+sehat,Healthy\Healthy_174.png,9594699a353ea3e6f2aceb9e5a7465e8,548,train
+sehat,Healthy\Healthy_175.png,f3a87cf52bab9f29fe25a620d641ea2a,549,test
+sehat,Healthy\Healthy_176.png,64726dc7d05f4d790b112dceac8ba947,550,val
+sehat,Healthy\Healthy_177.png,6c2b67d1707a76675cf7aeaff3034208,551,val
+sehat,Healthy\Healthy_178.png,8d988873e8eb07ea7a8008edbda40d99,482,train
+sehat,Healthy\Healthy_179.png,428b6506d74ba0c365682a34e19bd29b,552,train
+sehat,Healthy\Healthy_18.png,f72dec332adab1f0abc0e42fa210a183,553,val
+sehat,Healthy\Healthy_181.png,449f168202a51d668a037e97761de82c,554,val
+sehat,Healthy\Healthy_182.png,73a23b766648291df1c300e4a01e4d4d,555,val
+sehat,Healthy\Healthy_183.png,08b3a5a6850c5e9c27b3dd3d85a4598d,556,test
+sehat,Healthy\Healthy_185.png,f428ff4890c5ec37444c540cf54cd4a5,557,test
+sehat,Healthy\Healthy_186.png,6be250ce13c0fb4b0c2a09230c0b9bce,558,train
+sehat,Healthy\Healthy_188.png,6f9bcf9329495bd8ebb9aeefb9219c3d,559,train
+sehat,Healthy\Healthy_189.png,9b4c058eeecddd55110e14f2adaf5fef,560,train
+sehat,Healthy\Healthy_19.png,885fd4841a05b6ae3910fb9971a81cb7,561,train
+sehat,Healthy\Healthy_190.png,1cda1e0acffd2ab6713704e7c6483341,562,test
+sehat,Healthy\Healthy_191.png,2411523a5815d7056eefdcd17033c590,563,val
+sehat,Healthy\Healthy_192.png,e388aa1e1248ae8e4a1f6ba16aa12065,564,train
+sehat,Healthy\Healthy_193.png,12ccbfd87dc8ca0a3f36bd954c324be2,565,train
+sehat,Healthy\Healthy_194.png,b79a3cdaac2383518d2aa0a2bd8c2c14,566,train
+sehat,Healthy\Healthy_195.png,675cc4891bb0faeb26110582a591cfbb,567,train
+sehat,Healthy\Healthy_196.png,5e7c964c147725e0f064bcd3fc4d3224,568,train
+sehat,Healthy\Healthy_197.png,8705890a6b994075895151b3da13ef2a,569,val
+sehat,Healthy\Healthy_198.png,af6a4f96bcd4711281d0934ad7941a01,570,train
+sehat,Healthy\Healthy_199.png,5d18a06f42a2b1aaa0fc8e74ba267c99,571,train
+sehat,Healthy\Healthy_2.png,cf3d0265436337971c503850e05f8307,572,train
+sehat,Healthy\Healthy_20.png,1f7502c1ece92553afca4d6661cc41d4,573,train
+sehat,Healthy\Healthy_200.png,3c83de808b42b92afe94fdd854ce3de1,574,test
+sehat,Healthy\Healthy_201.png,e4719fc0f8fc3579cc9371e9c6a4238f,575,train
+sehat,Healthy\Healthy_202.png,c67ca04878ec511221c879949875e1ce,576,test
+sehat,Healthy\Healthy_203.png,b08ccda5d249d914cd299e7b30f308e7,577,train
+sehat,Healthy\Healthy_204.png,b8c0e61ed82205e290070a98941d8cf1,578,test
+sehat,Healthy\Healthy_205.png,998915074b7e980a4ac0d63bf6eafed5,579,test
+sehat,Healthy\Healthy_206.png,5790d6b81bbbbd1fddba136e4e167977,580,test
+sehat,Healthy\Healthy_207.png,1cc64b46f8809f01dced9f6ce3e129ba,581,train
+sehat,Healthy\Healthy_208.png,81e9244d6977edcc2bffc439c861d0e1,582,train
+sehat,Healthy\Healthy_209.png,ff77a231e89541ac46c72acea457040d,583,train
+sehat,Healthy\Healthy_21.png,3971f9a53c70f43b7c6de60636d8f9fe,584,train
+sehat,Healthy\Healthy_210.png,4dd1574493f5530c9af7476c5ea64e20,585,val
+sehat,Healthy\Healthy_211.png,54ab733ff3837abfd8508be1d0c5927f,586,train
+sehat,Healthy\Healthy_213.png,11cbc36c64609e30faef1e412647d467,587,train
+sehat,Healthy\Healthy_215.png,87de10739e992cd6451f50ff18de678d,588,train
+sehat,Healthy\Healthy_216.png,158f3e1bb9dfaa09658723a873a1c12b,589,val
+sehat,Healthy\Healthy_217.png,341f1f23f8a75a8df4fd24cfb152f48b,590,train
+sehat,Healthy\Healthy_218.png,fc0c570f11a73137f2602d1a35f1399f,591,val
+sehat,Healthy\Healthy_219.png,94910ef2982a8b7983c9bc3461cd6956,592,train
+sehat,Healthy\Healthy_22.png,30c8d5c119af125c65d8bcb559a5c7ca,593,train
+sehat,Healthy\Healthy_220.png,848736ed64e109dbb8833768726be42d,594,val
+sehat,Healthy\Healthy_221.png,cf926f8d948b98778cfe9336680c7dc6,477,val
+sehat,Healthy\Healthy_222.png,5f61d6cbf53f83da58087345ccb25094,595,train
+sehat,Healthy\Healthy_223.png,9e0a00ff059645261c5468df9c1e3d72,596,train
+sehat,Healthy\Healthy_224.png,db2be1f2b7550891e5f6042129297394,597,train
+sehat,Healthy\Healthy_225.png,3ae7922aba5ba286615e2b46b10f5546,598,train
+sehat,Healthy\Healthy_227.png,874e416e0617033ea6033c291cfc40ae,599,test
+sehat,Healthy\Healthy_228.png,8083599e7f895247d1c0ccb927519936,600,train
+sehat,Healthy\Healthy_229.png,2c45bd64c71324c1384dc33530284fba,601,train
+sehat,Healthy\Healthy_23.png,e8c265d6bdcce08babacb3416e994c82,602,train
+sehat,Healthy\Healthy_230.png,74d6491d778b653e7ac09ce264a6d711,603,train
+sehat,Healthy\Healthy_231.png,83e24395377d0ff8141700cf4f730541,604,train
+sehat,Healthy\Healthy_232.png,39ad2e86a0579320ce822e795304c5b3,605,train
+sehat,Healthy\Healthy_233.png,6866e5a2810a47cdcc5a9aa47af52f48,606,train
+sehat,Healthy\Healthy_234.png,27cba99373f3939980358a9ff5e55862,607,train
+sehat,Healthy\Healthy_235.png,47afc4629a3f7724a7db7e8ae689e571,608,test
+sehat,Healthy\Healthy_237.png,1a59cdfe25f93ea84011b09fe9810cf8,609,train
+sehat,Healthy\Healthy_238.png,973db770cc41d178d5da726077c78ebe,610,train
+sehat,Healthy\Healthy_239.png,eb4e51f1213ad802df487b993e76aa1f,611,train
+sehat,Healthy\Healthy_24.png,34a6463b20357e7abba620d624bbd1e1,612,val
+sehat,Healthy\Healthy_240.png,bbd96eeb76fba14d45f1de87939a38fd,613,train
+sehat,Healthy\Healthy_241.png,497091f330c9106a41fbb5ae6752268c,614,train
+sehat,Healthy\Healthy_243.png,bc34d9412d39174ed6d837cda0a46f92,615,train
+sehat,Healthy\Healthy_245.png,807d1ce40c2ad596c6e844a781afa00e,616,test
+sehat,Healthy\Healthy_247.png,6c6838f38d94c56d52643b74bf5231fc,617,val
+sehat,Healthy\Healthy_248.png,119bd95e15cf313b1ada548d4a045dca,618,train
+sehat,Healthy\Healthy_249.png,9014401c33460d6c5f81b5dd1a6559c0,619,val
+sehat,Healthy\Healthy_250.png,18f9878b22c242ff531412a0fb56f19c,620,train
+sehat,Healthy\Healthy_251.png,d1afc5f91ff329a801d822369b53423a,621,test
+sehat,Healthy\Healthy_252.png,458ee6e00a84d6c5dc3a05509ec0a3bd,622,train
+sehat,Healthy\Healthy_254.png,1344d6fb073ea56450300d720afb3d31,623,test
+sehat,Healthy\Healthy_255.png,1d4aaa45071756f9f2439318f1b7996c,624,train
+sehat,Healthy\Healthy_256.png,5cacbe1cd2d65522b8d90ea1533dc041,15,train
+sehat,Healthy\Healthy_259.png,e13edca0f527998039d6574c4293180d,625,test
+sehat,Healthy\Healthy_26.png,e1bf8b83566a47fe0138f08c496f42c5,626,test
+sehat,Healthy\Healthy_260.png,945427f68b2eecac012103c442431ed2,627,test
+sehat,Healthy\Healthy_261.png,0b6ab19fc8e65313f0e544135a799ce6,628,train
+sehat,Healthy\Healthy_262.png,3141b489c0d0b943da882e87fccbcdb2,629,train
+sehat,Healthy\Healthy_263.png,a709850bbf525fbf9cd64d893618b4a9,630,train
+sehat,Healthy\Healthy_264.png,04c169368f052df519c41fb44d5b68b0,631,train
+sehat,Healthy\Healthy_265.png,605cf2fcd32fcbea47817d8fcb473d31,481,train
+sehat,Healthy\Healthy_268.png,e496a88b784d74540ed10ecd8c1ffccf,632,test
+sehat,Healthy\Healthy_269.png,d554b23f5dcc264f14e54388f6ecedac,633,train
+sehat,Healthy\Healthy_27.png,3371171e9699330854d1b2c62d490c01,634,train
+sehat,Healthy\Healthy_271.png,c28349176a65e7dd90e2e10fabb0d6d1,635,train
+sehat,Healthy\Healthy_272.png,fb2c88c8d5dca6b2c98cda97db37f22b,636,train
+sehat,Healthy\Healthy_273.png,dde90b4ffea09c2fa4209db03e5622d6,637,train
+sehat,Healthy\Healthy_274.png,8bd3618052f6c42133142fe6a3595060,638,test
+sehat,Healthy\Healthy_275.png,b08f103f7f9ac875619fea6c9ebe5c62,639,train
+sehat,Healthy\Healthy_276.png,b4f0484a81f0a7e7e3213eb6082aa265,640,train
+sehat,Healthy\Healthy_277.png,ea793b82e258cbb8b612a8ab6cfe55af,641,train
+sehat,Healthy\Healthy_278.png,2914d6675a786fee199fa38f1f46a4c6,642,train
+sehat,Healthy\Healthy_279.png,cf5ca97c8a1da4c6d2ac72657d6ae278,478,train
+sehat,Healthy\Healthy_28.png,48b3f1bb185cfcb386a29a9e7dfcf4fe,643,train
+sehat,Healthy\Healthy_280.png,26515500ebb24d382df33a4a2d20331b,644,train
+sehat,Healthy\Healthy_281.png,64e695ab9f83f447d9bf2adf6222b6af,645,val
+sehat,Healthy\Healthy_282.png,384093b15f602baa59fb2ceeb78f82e9,646,train
+sehat,Healthy\Healthy_283.png,f5b4d6a2eee763c4935e9b18dcd70294,647,train
+sehat,Healthy\Healthy_284.png,d17a6938af82b3b537819d3709178e94,648,val
+sehat,Healthy\Healthy_285.png,591f594c5108b36aaa41bef8f522f0f5,649,train
+sehat,Healthy\Healthy_286.png,c1ce8903481e16ec6a05e23d1019fc89,650,train
+sehat,Healthy\Healthy_287.png,7054ea829d5d6e3192a66e849a7bbaf5,651,train
+sehat,Healthy\Healthy_288.png,676ec356f233b6136be6bdbf91fbfc5b,652,test
+sehat,Healthy\Healthy_289.png,030b476a518489c5523608ae96bcac3f,653,val
+sehat,Healthy\Healthy_29.png,9d0b4869e7cb694f8095e7771823a240,474,train
+sehat,Healthy\Healthy_290.png,374d609d1310e822643b3593c5921d53,654,train
+sehat,Healthy\Healthy_291.png,210dcf4c3fb815c7217074124549b43f,655,train
+sehat,Healthy\Healthy_292.png,38f55c718e59034d9a43c18f2cd57ef6,656,train
+sehat,Healthy\Healthy_293.png,f78770ceaf13067f0b30c903aefde5d7,657,val
+sehat,Healthy\Healthy_294.png,bad537852effc6224bd13b6a8b31cedb,658,train
+sehat,Healthy\Healthy_295.png,844fb153677810c001a86bb7bc52444b,659,train
+sehat,Healthy\Healthy_296.png,6741024f18f96f14df8867d73d0f1bfe,481,train
+sehat,Healthy\Healthy_297.png,623dfdf6c43cc2c0785d49d45831ca1a,660,train
+sehat,Healthy\Healthy_299.png,c644daf561ce9cbe48453a98fe8ce9c8,661,test
+sehat,Healthy\Healthy_3.png,1f1b1b8f632557a63259abd2cca33a33,662,train
+sehat,Healthy\Healthy_30.png,5272120719f1374900299efb3d2fac39,663,train
+sehat,Healthy\Healthy_300.png,4408a627c48a32c9af588a7f7de755fb,664,train
+sehat,Healthy\Healthy_301.png,1e6dbf69ac3e6c03e74f336ecbd293b0,665,train
+sehat,Healthy\Healthy_302.png,1853b90f39706c7e4f4cdf8fec546289,666,train
+sehat,Healthy\Healthy_303.png,63b3a8f8a444dd0e8474ed31d02c2251,667,train
+sehat,Healthy\Healthy_304.png,d3b6926039c5812887f9bb7a8c103b11,668,train
+sehat,Healthy\Healthy_305.png,8c3635744187df97f7214dd45ec1e211,669,train
+sehat,Healthy\Healthy_307.png,0b6a559e08624fb26b75f8e48e49b578,670,train
+sehat,Healthy\Healthy_309.png,3706475dd150ba9b002d3d7166853e76,671,train
+sehat,Healthy\Healthy_31.png,22dc2a7011ba7be9f60d6c2e8f1487e8,672,val
+sehat,Healthy\Healthy_310.png,76117c85186473380d446d74593d17ba,673,train
+sehat,Healthy\Healthy_311.png,92d565b2c345cdedb0cf36d55d44c993,674,test
+sehat,Healthy\Healthy_312.png,7e98baa82606e81cac08eb2abea57c26,675,train
+sehat,Healthy\Healthy_313.png,714cf243a742f17c68249c37abfcfb69,676,train
+sehat,Healthy\Healthy_314.png,bd330a874ce1181a24176d01f502311e,677,val
+sehat,Healthy\Healthy_315.png,24a19140a8d6d76dc71d8f680b467f30,678,val
+sehat,Healthy\Healthy_317.png,67163dbcf135de356b71349745dcf919,679,train
+sehat,Healthy\Healthy_318.png,64c52c3b70ae5c32fed3d8218989c711,680,train
+sehat,Healthy\Healthy_319.png,5cc58b6e8a1d6d9e568189919042f062,681,test
+sehat,Healthy\Healthy_32.png,51852e944abc4b5b48ca8a315c08f8f6,682,val
+sehat,Healthy\Healthy_320.png,475011ac8f9d2d367b947f20a6d337ab,683,train
+sehat,Healthy\Healthy_322.png,1f244397d13438893b4a09ab29eb8a6d,684,train
+sehat,Healthy\Healthy_324.png,1d357f3e38a84415164e09a4510a2488,685,train
+sehat,Healthy\Healthy_325.png,a0761b7e2115459610650e3f147bbb98,686,train
+sehat,Healthy\Healthy_326.png,9f24799fa03b0b208b492f741dfc3995,687,train
+sehat,Healthy\Healthy_327.png,cd7fc015871627aab018cf0d0627e3c1,688,train
+sehat,Healthy\Healthy_328.png,11b722fa0707d195eaf7f836c9642c18,689,train
+sehat,Healthy\Healthy_33.png,9ed3cbb2c112f56ac699541bd264fa8d,690,train
+sehat,Healthy\Healthy_330.png,05cb9a9c4876dd40e51e92ab429f144b,691,test
+sehat,Healthy\Healthy_331.png,3d5f2d761f0439bdf43ec064f5e517fd,692,train
+sehat,Healthy\Healthy_332.png,46e125efd1e27a761e2db29078ace3e1,693,train
+sehat,Healthy\Healthy_333.png,d25467cb6963fed1af087deb36fae79b,694,train
+sehat,Healthy\Healthy_334.png,5b1a169542ecf45039f970463a605181,551,val
+sehat,Healthy\Healthy_335.png,81444979e5ad31e9b94cc0d28e34dce9,695,test
+sehat,Healthy\Healthy_338.png,e69436c6b3da8b4ba2d629006789d2e2,696,train
+sehat,Healthy\Healthy_34.png,89fdaf0650c9e25f788bc62ab43c7294,697,train
+sehat,Healthy\Healthy_340.png,7f46e7742a0b4649eec7f7ff0444f9cc,698,train
+sehat,Healthy\Healthy_341.png,37d06d0082fd125830bbd2e6f096316f,699,train
+sehat,Healthy\Healthy_342.png,04e5912ec1e0c1e017c1a4488e91c8b7,700,train
+sehat,Healthy\Healthy_343.png,ffd721d7cabe3e59a14d0dcb6d2be9aa,560,train
+sehat,Healthy\Healthy_344.png,4ee0967e575c75e20da67f1c5589f8ee,701,train
+sehat,Healthy\Healthy_347.png,c6c81e1146b13ab6389da566f5f93550,702,train
+sehat,Healthy\Healthy_348.png,3b514de332f16f7a99320957e67d404d,474,train
+sehat,Healthy\Healthy_349.png,e31912bc64d035889b746a196d9db7a8,703,test
+sehat,Healthy\Healthy_35.png,fa5edc143bc86aa3263d6b3673bac44f,545,train
+sehat,Healthy\Healthy_350.png,f33c2544f83c5ae597a733e7ffa23886,704,train
+sehat,Healthy\Healthy_352.png,a51455ab12a519b0465b5b62aeb5db6b,705,train
+sehat,Healthy\Healthy_354.png,8e6c1e992c419db9b3b87044358aa8b7,706,train
+sehat,Healthy\Healthy_355.png,d921d83669c672baca3cdebac350c80d,707,test
+sehat,Healthy\Healthy_356.png,f629cc39c4f6e24552348aca122a1b53,476,test
+sehat,Healthy\Healthy_357.png,509765656570563da16f6fcfd158c257,708,train
+sehat,Healthy\Healthy_358.png,d4927b0a0904ec98d674f790eb842ea7,709,train
+sehat,Healthy\Healthy_359.png,e62e37d39a8eb91315be0027294a192c,710,train
+sehat,Healthy\Healthy_36.png,1046aa49ad864b5b4aab22247ec3cab2,711,train
+sehat,Healthy\Healthy_360.png,21705ece086495b9233d45f63b0a39f8,712,test
+sehat,Healthy\Healthy_362.png,55f440a57accce183481147913aa3c95,713,train
+sehat,Healthy\Healthy_365.png,db3490942abb007dcd648f0e61a674be,714,train
+sehat,Healthy\Healthy_366.png,ca8100e15abe38a18538b9cde367d24c,715,test
+sehat,Healthy\Healthy_367.png,b16c88111ac9cddad1d90898b85ef527,716,train
+sehat,Healthy\Healthy_368.png,0fc3c24940a556555108c8eccbb8ae42,717,train
+sehat,Healthy\Healthy_369.png,c4310eec03c39ce5b66407237b12f596,718,train
+sehat,Healthy\Healthy_37.png,0d8ec03547810d27874c40347a947f48,719,train
+sehat,Healthy\Healthy_370.png,e6b674416531f19b1394c323f22d7601,720,train
+sehat,Healthy\Healthy_371.png,7698c9c3fdb8440ea26591b93411aacf,721,train
+sehat,Healthy\Healthy_372.png,59cc4a252017b00a4a56a9f5d5e23b2e,722,test
+sehat,Healthy\Healthy_373.png,6ca86a06ee0255ff81cb3f6ff5eb9317,723,train
+sehat,Healthy\Healthy_374.png,864292f49f57e190826ede7169ad3629,724,test
+sehat,Healthy\Healthy_375.png,5bf36b12c551a0f56067e356ef119a37,725,test
+sehat,Healthy\Healthy_379.png,9f0c66269c575f753c08f55a31df6960,726,train
+sehat,Healthy\Healthy_38.png,07544ad60cdec0ea546f2c36e09df8fb,727,train
+sehat,Healthy\Healthy_380.png,a6b7011124fe1928da87486304e80250,728,val
+sehat,Healthy\Healthy_381.png,a83246cd1c076786404aa0b9800ffd2f,536,train
+sehat,Healthy\Healthy_382.png,bf91b2b74a40e92984ddfa3af8f43f35,729,val
+sehat,Healthy\Healthy_383.png,a6dbb70559fc41805954f43d283cd8d9,730,train
+sehat,Healthy\Healthy_384.png,87ee6944ea3f8122d74795abdb8edbca,731,train
+sehat,Healthy\Healthy_385.png,f7c6195c2e4a01e25f064a5e0c723388,732,train
+sehat,Healthy\Healthy_387.png,b6702c7b2f00589feac0110e947d676c,733,train
+sehat,Healthy\Healthy_388.png,aa6deb937ed024a87c01c26658675f4e,734,train
+sehat,Healthy\Healthy_389.png,8d57f6695126711dafdbb6202a91ede3,735,train
+sehat,Healthy\Healthy_390.png,a531bfd19d36beb64e029c8e016b3377,736,train
+sehat,Healthy\Healthy_391.png,83ebf64fe733714edb06793224bfffc8,737,train
+sehat,Healthy\Healthy_392.png,c0bf8ae2e36c431971498302ae4f1c9b,738,val
+sehat,Healthy\Healthy_393.png,9da186ea6316c7e050d31e7e027eaa91,739,test
+sehat,Healthy\Healthy_394.png,6a5dc7858e981a6b66b80d895ff8176a,740,train
+sehat,Healthy\Healthy_395.png,0e651bd1a764060d41629b2d84272e9e,741,train
+sehat,Healthy\Healthy_397.png,43cbc1955b8e756ae2661b89fadcb41d,742,test
+sehat,Healthy\Healthy_399.png,da593f34b2957ac24f5c7197519ec2a8,743,test
+sehat,Healthy\Healthy_4.png,e85cbc49ba2c63929efe6968201ed927,744,val
+sehat,Healthy\Healthy_40.png,7848246c37aadaa5d70a3d1d3b4711db,745,val
+sehat,Healthy\Healthy_401.png,8da4063b83e0ea7b709ca4f48ff3163b,746,train
+sehat,Healthy\Healthy_402.png,0f5f2b2edf6eb4291045c7c1454da46c,747,train
+sehat,Healthy\Healthy_403.png,a755e240f38ab04562df5e301270a1dd,748,train
+sehat,Healthy\Healthy_404.png,99c7ed75e8a3e4b159a2b8176f7c763e,749,train
+sehat,Healthy\Healthy_405.png,619c3a9d5d31af60978c7211177da871,718,train
+sehat,Healthy\Healthy_406.png,03762dd8db1ea6d5ac8b04e843a40ce3,750,train
+sehat,Healthy\Healthy_409.png,079ede4c48ba38b98414c30959df2dc0,751,test
+sehat,Healthy\Healthy_41.png,d9dd560c21456d941ab35538c11e6f20,752,val
+sehat,Healthy\Healthy_411.png,4ca7185ad037b402b024280d5e62c170,753,train
+sehat,Healthy\Healthy_412.png,d3ae3a217055b3c1919551e83574763a,754,val
+sehat,Healthy\Healthy_413.png,c0f9c6ffa770f5749e68d7d36bc4edf3,755,train
+sehat,Healthy\Healthy_415.png,f6e61f2a29fe12205f8913e605e83fe0,756,train
+sehat,Healthy\Healthy_416.png,8a099491e107c6988b933b720566528e,757,train
+sehat,Healthy\Healthy_417.png,fad7d9d0538664ce3a257768f69f5b02,758,train
+sehat,Healthy\Healthy_418.png,a7875dc678e11bc60e15d5386a0d08e6,759,test
+sehat,Healthy\Healthy_42.png,bd8f1cca1c5d130cd5211aa16a361207,760,train
+sehat,Healthy\Healthy_420.png,d4dab6756582b3070e2c6cd8cd28c8ca,761,train
+sehat,Healthy\Healthy_421.png,3bafc6e92548f85ea8250aff44d6cce9,762,train
+sehat,Healthy\Healthy_422.png,8e2dc40be1ac44bcf796efd82db058a5,763,train
+sehat,Healthy\Healthy_423.png,0e458d7fead924814e85e770775917e9,764,val
+sehat,Healthy\Healthy_424.png,6e95e8574d040280105e7f80394071dc,765,val
+sehat,Healthy\Healthy_425.png,2ff91929e1a0b6ac97c651c727ae430f,766,train
+sehat,Healthy\Healthy_426.png,6f27c4b668377f1a0bb7a24c52b4a220,767,train
+sehat,Healthy\Healthy_427.png,61c5d142beb34c25cfa6c9d127c14187,768,train
+sehat,Healthy\Healthy_428.png,bc16ecddc0a2e04a542ee55d3f867663,749,train
+sehat,Healthy\Healthy_429.png,af493fb6e8d666115d99610c6eee195b,769,test
+sehat,Healthy\Healthy_430.png,4775237d8ac1e44587003245e8827379,770,train
+sehat,Healthy\Healthy_431.png,822d41c60fd1dca6de1d2f20958d37de,771,train
+sehat,Healthy\Healthy_432.png,39da86e58d54412ce98ba28d668ff563,772,test
+sehat,Healthy\Healthy_433.png,b2b49898b9fb7349eaf52625d381c4b7,564,train
+sehat,Healthy\Healthy_434.png,6916b6d886c81e275544d7869ff5575f,773,train
+sehat,Healthy\Healthy_435.png,e00ef40e9ad92d16e0dbc235b1f851fd,774,train
+sehat,Healthy\Healthy_436.png,f5547498db2130936a400336d514121c,775,train
+sehat,Healthy\Healthy_437.png,90c6f9ed09169344dcc645941a4d8f9d,776,test
+sehat,Healthy\Healthy_439.png,bb3f12db4b884014579fdbb3746e85ec,777,train
+sehat,Healthy\Healthy_44.png,94c63accb4ce5a842f6037ff3b85b7a6,778,train
+sehat,Healthy\Healthy_440.png,62f1e660b35221979fcc9ef0d8449e2d,779,train
+sehat,Healthy\Healthy_441.png,08c98ed27f79a6145eaa065c44166007,780,val
+sehat,Healthy\Healthy_442.png,4d6d7f2728cc11359297eceabc2ce4f3,781,train
+sehat,Healthy\Healthy_443.png,1229c2065ced5c807858b3bb0d8a97fd,782,train
+sehat,Healthy\Healthy_445.png,02e19ec2f9273150b86c7889576cbff8,752,val
+sehat,Healthy\Healthy_446.png,10f91b362e6e1f7d54f04d0b1c55b5e1,783,train
+sehat,Healthy\Healthy_447.png,250d9945a2a3597e117511f174bd36b2,784,train
+sehat,Healthy\Healthy_45.png,3191c4cd93563776c76424370d879949,785,val
+sehat,Healthy\Healthy_453.png,651942df893a7d22ed8d4b23882cfe32,786,test
+sehat,Healthy\Healthy_454.png,7e3096f7b938a7cbb814cd6e3b2fd3c1,787,train
+sehat,Healthy\Healthy_455.png,032c8b6023c91c9cb051ef05074d9b56,788,test
+sehat,Healthy\Healthy_456.png,b47d11808603d5ad5fc0848fa878d55f,789,val
+sehat,Healthy\Healthy_458.png,192628e7e7042be01a4f5b68477058ee,790,train
+sehat,Healthy\Healthy_459.png,e24e3b149bac55706d01d57011ee1d44,791,train
+sehat,Healthy\Healthy_46.png,650403d23afaf9d720430dc10280086f,792,test
+sehat,Healthy\Healthy_461.png,933a56b2a7329731499cb5eeb61d4301,793,train
+sehat,Healthy\Healthy_463.png,55447a3a01470a3e7759de8f8ae422b0,794,train
+sehat,Healthy\Healthy_464.png,f9d4078296407c94b748ce741c293ccc,795,train
+sehat,Healthy\Healthy_465.png,fa2f332a612ff623b7aa850af8c3b86a,796,train
+sehat,Healthy\Healthy_466.png,34cf14f8d2adb9c7ab501b227522f308,797,train
+sehat,Healthy\Healthy_467.png,eb648343f3da23eac249dc1bbe72f942,749,train
+sehat,Healthy\Healthy_468.png,7f56dbbf3bc2c49d2d9f4d477b1af3ac,798,train
+sehat,Healthy\Healthy_469.png,a2fff60af1925474a048806b38ea761c,799,train
+sehat,Healthy\Healthy_470.png,d87e257985db661664e249d601b56189,800,train
+sehat,Healthy\Healthy_471.png,0c78b0f8eba4b4df7eac3a4bec1f4263,801,train
+sehat,Healthy\Healthy_473.png,95ca6585d5c4cb107f9a0a150e1cf700,802,train
+sehat,Healthy\Healthy_474.png,839a2d351bd94de74ff26816252e85f9,803,train
+sehat,Healthy\Healthy_475.png,6016a008e4f368e7b70a6cc35b9aff27,804,train
+sehat,Healthy\Healthy_476.png,5d1d606303d53cf99ab54435413bc25c,805,val
+sehat,Healthy\Healthy_477.png,03ed382c760271db6b7221e58fe8b119,806,train
+sehat,Healthy\Healthy_48.png,d641b13bd6a6a4b15c287a8012658acb,807,test
+sehat,Healthy\Healthy_480.png,397269c3a7c1dfa0636a6e9d91b835db,808,train
+sehat,Healthy\Healthy_481.png,dbe4f7290e6196204f5b7ecf5fbdc7da,498,test
+sehat,Healthy\Healthy_482.png,4e225678b382bfcb5ae0e0b26403c93c,809,train
+sehat,Healthy\Healthy_483.png,2f316a4789219e038e069b075e40e25b,810,train
+sehat,Healthy\Healthy_485.png,6dc4fb054c8eb27631995c42f0289e0a,811,train
+sehat,Healthy\Healthy_487.png,7467f4935f94e35b543b820cc79146ed,812,val
+sehat,Healthy\Healthy_489.png,287d06cbb298e5857f278809852f6ea2,813,train
+sehat,Healthy\Healthy_49.png,6355b7cca202a310c1ec232f3b6a9302,814,train
+sehat,Healthy\Healthy_492.png,b51ad6486a30d0191c9db7d499478cde,815,train
+sehat,Healthy\Healthy_493.png,d9441f1105c1b0ad08b2fce664f1741d,816,train
+sehat,Healthy\Healthy_494.png,9b5fc81806484927af446857845f27b0,817,val
+sehat,Healthy\Healthy_495.png,1cd08fbe2bff421b1a3b7a4474095b2c,818,train
+sehat,Healthy\Healthy_496.png,864468550563c1fdb3e95d7f6a42629c,819,train
+sehat,Healthy\Healthy_497.png,185d5c68899dc288cb0c1ba3a26005bd,820,train
+sehat,Healthy\Healthy_498.png,9a3a8f91d23200bc11fe65370c3badf2,821,train
+sehat,Healthy\Healthy_499.png,04b54dc84a6073638f68f2a0f7a232dc,488,test
+sehat,Healthy\Healthy_50.png,1af2859be5d8f60a58ebcf0fba9ead42,822,val
+sehat,Healthy\Healthy_500.png,9c1c8efffdf43a11eb6660e53fd53a09,823,train
+sehat,Healthy\Healthy_504.png,472524209f526ee52b82bd0efba7e0e8,824,train
+sehat,Healthy\Healthy_505.png,38267bb20bfe2a98546ec51585deb1da,825,train
+sehat,Healthy\Healthy_506.png,f38052eefa7297d33629e4f7bebc5926,826,train
+sehat,Healthy\Healthy_510.png,2cace89f0e26208387beaf81d010d631,581,train
+sehat,Healthy\Healthy_512.png,9b3e20f99d746545581fd4ca9f2c70c4,827,train
+sehat,Healthy\Healthy_515.png,0eccb849bbac78d0fa193a8f2a74b22e,828,test
+sehat,Healthy\Healthy_516.png,9ec40be864a94d4b5a8d716db37045d6,829,train
+sehat,Healthy\Healthy_518.png,dce09caa9d906f2214c007595f8417bf,830,train
+sehat,Healthy\Healthy_519.png,dd36d3ce3350356985a59c1017c4d483,831,val
+sehat,Healthy\Healthy_520.png,fa3bd9df7b1b98d8fb08611696b18c26,832,test
+sehat,Healthy\Healthy_521.png,1a5a8bad7b873992d308b37bbb589459,833,test
+sehat,Healthy\Healthy_524.png,fa0083f9b3a7457148be25ce90dd0abe,834,train
+sehat,Healthy\Healthy_526.png,69bcd58a367bea23597778d25057c8fb,835,train
+sehat,Healthy\Healthy_528.png,4d8a2c6759993228d3742c6d5c9c7eef,836,train
+sehat,Healthy\Healthy_529.png,88a484d2075aebe7d6cb2eda33aac9c8,561,train
+sehat,Healthy\Healthy_53.png,2f46520b4d0860868c68a2cff7cea37e,837,train
+sehat,Healthy\Healthy_531.png,6c92bfb669beb7a8972b639d55366f33,498,test
+sehat,Healthy\Healthy_532.png,eda216304f93c7cd738fd3d98c425f37,838,train
+sehat,Healthy\Healthy_534.png,04c7bdfc6f45111a219c2aa2a99ce681,839,train
+sehat,Healthy\Healthy_535.png,8b7f9666af4caa0ce51d8270320a93c0,752,val
+sehat,Healthy\Healthy_536.png,0d8f5b72dbd97830b668fbb1365264db,840,train
+sehat,Healthy\Healthy_537.png,3d3452b360cef06241974185e2955626,841,val
+sehat,Healthy\Healthy_538.png,cd6af745dc0dea284b78ddc50d14aa4c,842,train
+sehat,Healthy\Healthy_540.png,fd4e86603c48e0b5c18b965317aa1596,843,test
+sehat,Healthy\Healthy_542.png,52d11b84f23c5751d10307b0cc39aa3c,557,test
+sehat,Healthy\Healthy_544.png,bc61782555988099f8280721614067ed,844,train
+sehat,Healthy\Healthy_546.png,d4caafa840447eafa2dc504e3a9f3204,546,train
+sehat,Healthy\Healthy_547.png,9633b1bb76558801a1914a4c0e7cc4bc,845,val
+sehat,Healthy\Healthy_548.png,e355fd62115ccd3487d21b2acc464889,846,train
+sehat,Healthy\Healthy_55.png,f6855449ce8f0b944810af3278e46d7b,847,train
+sehat,Healthy\Healthy_551.png,a94dd36e4b14524e7f856d6231d74708,848,train
+sehat,Healthy\Healthy_552.png,ee2762c2afc9aa13acc9a3afed3b19d6,849,train
+sehat,Healthy\Healthy_553.png,7f9c37eaea000aaac04f6f7c1a4cb490,850,train
+sehat,Healthy\Healthy_554.png,f5b184645546106f815efd0c4401dcb0,851,train
+sehat,Healthy\Healthy_556.png,bc902649486cf07fac11d52e5180d908,852,val
+sehat,Healthy\Healthy_557.png,6b205d6df02e87081c822932bcb59e22,853,train
+sehat,Healthy\Healthy_559.png,2748de23b498347682e8640b9d69d675,854,train
+sehat,Healthy\Healthy_56.png,9466d61d52a90055a8ab848c927612a4,855,train
+sehat,Healthy\Healthy_560.png,ad5010980e0d27aef21e84e98d52ff5f,667,train
+sehat,Healthy\Healthy_561.png,1bce0c3532784c0cf7f3555689bded7e,856,train
+sehat,Healthy\Healthy_565.png,1239fd67f4df0350f873e329cf910c08,857,train
+sehat,Healthy\Healthy_566.png,bd5023626cc9a658e410a85b06eeee38,858,train
+sehat,Healthy\Healthy_567.png,8fc4a1da7942df10468af5108086e6e2,859,train
+sehat,Healthy\Healthy_568.png,8180deb08b6f5cfff584be3ad66d127e,860,train
+sehat,Healthy\Healthy_570.png,a94a03be7c0ec7a8c90f6d11b9a13c28,861,train
+sehat,Healthy\Healthy_571.png,6d83728fce87e843b0b15ad9fe328388,546,train
+sehat,Healthy\Healthy_572.png,102553949ae48adbf96e7c78eecff7c1,723,train
+sehat,Healthy\Healthy_573.png,39c78f716946a0d2d0c59db71345a996,862,train
+sehat,Healthy\Healthy_574.png,9e9322011a7ea308d189ddc87be60fdc,863,train
+sehat,Healthy\Healthy_575.png,9e464bd9f2cc7c75a1957676b70ec3c6,864,test
+sehat,Healthy\Healthy_577.png,bbeb4d0e5f4484352c714ced4c445273,865,train
+sehat,Healthy\Healthy_578.png,5bdc9c7f889eb5c679bde1880084226b,866,train
+sehat,Healthy\Healthy_579.png,65cc09da6870c22c56fff32006654754,867,test
+sehat,Healthy\Healthy_58.png,97def78b37aba94b9673943c998cc2d9,868,train
+sehat,Healthy\Healthy_580.png,555a4cdbc82dbd9c3b539f5af95f3a3a,869,test
+sehat,Healthy\Healthy_581.png,da75b2102622d60063a6091d3e297c2c,870,train
+sehat,Healthy\Healthy_582.png,d310c7ce8ca6a51e429a3d680c6ef37e,871,train
+sehat,Healthy\Healthy_583.png,0d460c6c30376de8be531a9d1ac427e0,872,train
+sehat,Healthy\Healthy_585.png,deae063e350570f5c2c47bb1dc3347a4,873,val
+sehat,Healthy\Healthy_586.png,6c935e784a52b87c0ab337a73d2295b1,874,test
+sehat,Healthy\Healthy_588.png,84f6bcdbba0aa96a69a0d80cdbaf0329,875,val
+sehat,Healthy\Healthy_589.png,2063e8c16b3a44418134451a44c66daa,876,train
+sehat,Healthy\Healthy_590.png,fae078d0342fd071188380069d68b4ca,877,train
+sehat,Healthy\Healthy_591.png,6e922655dbc9b6fb94d8d990f47446f7,878,train
+sehat,Healthy\Healthy_593.png,e43b4bcbda16a9db35e98c25de5e6b13,879,test
+sehat,Healthy\Healthy_598.png,5102da985df7389eb11889bea8e0705a,880,train
+sehat,Healthy\Healthy_6.png,4a1a82e1501b618e88496469143ac641,881,train
+sehat,Healthy\Healthy_600.png,b98f490efd89205ba1fadeba123ba1e2,882,val
+sehat,Healthy\Healthy_601.png,58bb7474a22cc1fef53879986fc72ac5,883,train
+sehat,Healthy\Healthy_602.png,b1ad0a7730219d58bc2aea5203767521,884,train
+sehat,Healthy\Healthy_603.png,38a07e1b9cdbc9de717c5b736f302bf3,885,train
+sehat,Healthy\Healthy_604.png,4fd5e64acdf6a4c8fecb8c24a1a42622,886,train
+sehat,Healthy\Healthy_605.png,9eb12188900d6dcc381c92acad8e703c,887,val
+sehat,Healthy\Healthy_610.png,ddb814a1918cb052857d51d3b7526d5b,888,val
+sehat,Healthy\Healthy_614.png,f11459da07e8f1d56509288bf3972d22,889,train
+sehat,Healthy\Healthy_615.png,e1221511bd17966f80e4546958d69bf7,890,train
+sehat,Healthy\Healthy_617.png,804631c8e9c27851a617cd437beb236d,891,train
+sehat,Healthy\Healthy_622.png,1f393973037988ee5f0a67933264a732,892,train
+sehat,Healthy\Healthy_623.png,aadc5a19b7585b88b1fbaa8742c4ea26,497,test
+sehat,Healthy\Healthy_624.png,03dfdfefd4133192a7546fe7df3d917b,893,train
+sehat,Healthy\Healthy_625.png,446ba5fe3c7cd3cfaba0bc083f0f9194,894,train
+sehat,Healthy\Healthy_626.png,0bc40d2351abf5f21f182a291204bd95,895,train
+sehat,Healthy\Healthy_628.png,6c34b2d33a15df41adb999dd8d637b04,896,val
+sehat,Healthy\Healthy_629.png,46e0576c7c33a80717b8a84a8d22f825,897,test
+sehat,Healthy\Healthy_63.png,d8ed45ba20cd34e92181242627baa150,898,train
+sehat,Healthy\Healthy_632.png,a38f0e38935189479a07a8a6f1837f04,899,train
+sehat,Healthy\Healthy_633.png,7c852495570b4207232698e6bafd8080,900,train
+sehat,Healthy\Healthy_634.png,edb339362eb9ee14329dc690c1860424,901,val
+sehat,Healthy\Healthy_635.png,36966f7af870d9926866a2ad57d7622a,663,train
+sehat,Healthy\Healthy_637.png,a1aaa3e4e619896344c3e78a407d39c3,902,test
+sehat,Healthy\Healthy_64.png,fdd56cfec17a4c3f5aa7325ef69abb10,811,train
+sehat,Healthy\Healthy_641.png,84dd8d671918467b7c7db249c962ffe3,903,train
+sehat,Healthy\Healthy_642.png,16da87542005f7ebaf207e1a099d574c,904,train
+sehat,Healthy\Healthy_643.png,3d94ddaa5761d14ee99ee60f84c76f50,905,train
+sehat,Healthy\Healthy_647.png,2cefb59b9172fbc9828fb54e54638b02,906,train
+sehat,Healthy\Healthy_648.png,e1cfc1ec1a5676d9beb2640611500b65,765,val
+sehat,Healthy\Healthy_649.png,9f92faec6caac106d0ab6a842fb759a9,907,val
+sehat,Healthy\Healthy_651.png,8542a0aa89248abbf4ce9c58112e4b1e,908,train
+sehat,Healthy\Healthy_652.png,8a59354f4e1b68ab288d0c30df7edf6c,909,train
+sehat,Healthy\Healthy_654.png,77e790103c53e1f1be170846caa5d20a,910,train
+sehat,Healthy\Healthy_657.png,a8c39e993905b56af07518a9dc541c2d,911,test
+sehat,Healthy\Healthy_658.png,0fa8a7548f0b45b29a0ff84051aab440,912,test
+sehat,Healthy\Healthy_659.png,5a353ec5ccee2188c80cd28089da458b,913,val
+sehat,Healthy\Healthy_66.png,60d605296970b4d8c2a9b424993b531f,914,train
+sehat,Healthy\Healthy_660.png,0688902c0864e6ab2101c3685078ca9c,915,train
+sehat,Healthy\Healthy_663.png,06dbece788d42fe17f9d2123459a66ae,916,train
+sehat,Healthy\Healthy_664.png,a48425e1bfa1aafeb95fe015f7acd91f,561,train
+sehat,Healthy\Healthy_666.png,3db5633e6026bdb55392b10cb61faf97,917,train
+sehat,Healthy\Healthy_668.png,210b7af8f3d6417e7823f8606b73d9f9,918,train
+sehat,Healthy\Healthy_669.png,bcfa7817bde6199b24eb8fe92ba9ba8d,919,train
+sehat,Healthy\Healthy_67.png,333642f83b965288fdfd20bddce1b6f8,474,train
+sehat,Healthy\Healthy_673.png,ddf9ff75ab017e0594922733e952aeb3,920,val
+sehat,Healthy\Healthy_676.png,27c8472cb6a466fc01f96b8c78e1c5f0,921,train
+sehat,Healthy\Healthy_678.png,7072a2bdfc6246413091165a7e329c34,922,test
+sehat,Healthy\Healthy_679.png,a33e78d917690e155372c8d9a03fa75e,923,train
+sehat,Healthy\Healthy_68.png,d0e9e47ccd36afdedfea4e04c6e21b40,924,train
+sehat,Healthy\Healthy_680.png,0b8158c97235ad70ca81307d5dffafa0,925,val
+sehat,Healthy\Healthy_685.png,b1563d43a82cf648254b0061ffe7cc0f,926,test
+sehat,Healthy\Healthy_688.png,b57c18e37219d2f11269ad10f3b78afa,927,test
+sehat,Healthy\Healthy_689.png,91764952dd305924dbb72fcddc1f0cfa,928,val
+sehat,Healthy\Healthy_69.png,1778145b9698fddc44c7fa9cae46f50a,929,val
+sehat,Healthy\Healthy_690.png,c78b1840ab2f70d619b93d2bd1830bce,930,train
+sehat,Healthy\Healthy_692.png,58585c7108d033b83103bde480dd2fcf,931,train
+sehat,Healthy\Healthy_694.png,25c77c36d43510e1caed00646f5f5182,932,train
+sehat,Healthy\Healthy_696.png,899ad349f7fa99eba2f20b1349829b6b,933,train
+sehat,Healthy\Healthy_698.png,0b37ba6d3cc9fa0b45f698db47996d9b,934,train
+sehat,Healthy\Healthy_699.png,3683e8ea90b72cab4a91779a28f97a71,935,test
+sehat,Healthy\Healthy_7.png,7d495b238636e2bd5d19fd573c85ff11,936,test
+sehat,Healthy\Healthy_70.png,f0722aa270020b2d1af75a38b73e8203,937,train
+sehat,Healthy\Healthy_700.png,bf21a26f37cdc7c1ad5a3ed352a856d2,938,val
+sehat,Healthy\Healthy_702.png,e0746299853e88a7116836f8bf7ea34a,939,train
+sehat,Healthy\Healthy_705.png,3f61d3438f3736198098f2f8c8c70934,940,test
+sehat,Healthy\Healthy_707.png,37d3170036fca55e4872274178e442bb,662,train
+sehat,Healthy\Healthy_708.png,1054d7ee15c65971bb7bd1564a5bed2f,941,train
+sehat,Healthy\Healthy_710.png,27e5d253a3ac6e66febcb207f26dfab4,942,train
+sehat,Healthy\Healthy_713.png,4acabe6d8d8d2175954ed2fa2130f37c,943,train
+sehat,Healthy\Healthy_714.png,f9358604c0528247f7e716fb6d855112,921,train
+sehat,Healthy\Healthy_716.png,d583025ad3adf0bdbdc7d7d589ff444c,944,val
+sehat,Healthy\Healthy_718.png,efca5db03ca7dd258fff1c4f43fb72ae,497,test
+sehat,Healthy\Healthy_719.png,7181698cbb82f9a1fa722c59068718a2,945,train
+sehat,Healthy\Healthy_721.png,53e7fe7b6f6229b8196d55790174e230,946,train
+sehat,Healthy\Healthy_726.png,277c3fe4c8acc53de47ca7ae7f6f5323,947,train
+sehat,Healthy\Healthy_727.png,47270d5ab6e48f5340bd542c20f9a1a8,948,test
+sehat,Healthy\Healthy_728.png,fbd726c0db1b04089e0127d96d0e072f,498,test
+sehat,Healthy\Healthy_729.png,a39693286756a4b0d7b7010f5bc3329f,949,train
+sehat,Healthy\Healthy_73.png,373b6c8c7af26f555725c7148b6264c5,950,test
+sehat,Healthy\Healthy_732.png,0d0ee805ec277968fcbcb7afe8901817,951,train
+sehat,Healthy\Healthy_734.png,cd635871912ed7df82e4ae48023f1755,952,train
+sehat,Healthy\Healthy_736.png,2d443d45490dda679573d80d4db689a4,646,train
+sehat,Healthy\Healthy_737.png,5e69dc2eda66e698afb339dc22131223,566,train
+sehat,Healthy\Healthy_738.png,cb4a2747f4d5d9437bb60da087548de7,953,train
+sehat,Healthy\Healthy_74.png,297171636f2a94697cd38b7b801f45e5,954,train
+sehat,Healthy\Healthy_741.png,1d4db5cc3c11f147f69c146ecbd0ff28,955,train
+sehat,Healthy\Healthy_743.png,630081e1bdc222cd893dd91584845d74,956,train
+sehat,Healthy\Healthy_744.png,6e87d71a85633d4bdf589c7e7e0a9e71,957,train
+sehat,Healthy\Healthy_745.png,9987a7acf411df6253c588724f9a8a8d,958,train
+sehat,Healthy\Healthy_746.png,c0dca4f20d5acab6f25d3be653be07a7,959,val
+sehat,Healthy\Healthy_748.png,e0d605ae88b57a55ee75281776f7ec88,960,val
+sehat,Healthy\Healthy_749.png,ff21b9f878dfb90a2967db69880694fe,961,train
+sehat,Healthy\Healthy_75.png,715386e6181bd4bd71402492b814c3b5,501,train
+sehat,Healthy\Healthy_754.png,86eb1ea25b4bb51728ff43f922913475,962,train
+sehat,Healthy\Healthy_755.png,f2fb7d7581cd24ee4f9e97d57536a2f7,477,val
+sehat,Healthy\Healthy_756.png,d5f1ed57d96748bd342a36170dad07ae,963,val
+sehat,Healthy\Healthy_757.png,624d0dfa1812c8fcbe85c06cdd212e10,964,train
+sehat,Healthy\Healthy_758.png,7c82670c60aed3528a829fc17cafb22d,965,train
+sehat,Healthy\Healthy_76.png,0f735fcc60706c77e8dff84ada07db82,966,train
+sehat,Healthy\Healthy_762.png,e0f31fb1a47435b9b33224ca5d31b41d,967,val
+sehat,Healthy\Healthy_765.png,98c3dee299fb7ebfaa9a4d0e63ec0f02,968,train
+sehat,Healthy\Healthy_767.png,469b99425723b7672443a635fb29a8a8,969,test
+sehat,Healthy\Healthy_770.png,73444a480d68a2f18c72270f2c04220c,970,train
+sehat,Healthy\Healthy_772.png,f3eee9b55a144a5e46efbeef337539f2,971,train
+sehat,Healthy\Healthy_773.png,05bc817729b87d13bae6b3be472ac3a3,972,train
+sehat,Healthy\Healthy_777.png,c43f62f1a7fa00374fde1a8802da2b8d,973,val
+sehat,Healthy\Healthy_782.png,a6d6fbebdd4dc4251642fcb7df92ccf4,974,train
+sehat,Healthy\Healthy_783.png,89d41df5b57cb08e6efeb74009f7bc0e,975,train
+sehat,Healthy\Healthy_784.png,ac0151f21bc2f530d79b6e736e739cf8,976,train
+sehat,Healthy\Healthy_785.png,88a42bd70bfa53b8d13c221cca7a10c4,977,val
+sehat,Healthy\Healthy_789.png,1492ec6b6467e22b142d931c4981ec01,978,train
+sehat,Healthy\Healthy_791.png,d29c49ac93e0e5a33c44bd24fbf0468f,890,train
+sehat,Healthy\Healthy_792.png,3c676278663d721afaeee30755d24d29,564,train
+sehat,Healthy\Healthy_794.png,53db17979feb9bd74fc6108f7905652a,979,test
+sehat,Healthy\Healthy_795.png,1c79bf3ad0e45a16e5dd1f7b19815a1b,605,train
+sehat,Healthy\Healthy_80.png,cb290c408e95609aefbb7d641c06c474,980,train
+sehat,Healthy\Healthy_803.png,40be5ff3d075bab9efe72d2b87cf13f3,981,test
+sehat,Healthy\Healthy_806.png,e2e7490367c5b94ae164f0783afd251a,982,train
+sehat,Healthy\Healthy_809.png,f9df2bdd4fe8f4d99fc258fad77e1113,983,train
+sehat,Healthy\Healthy_81.png,61dd11bc3d7c1e27d337936bc81fe7db,810,train
+sehat,Healthy\Healthy_810.png,423070939fef446474f062b4ecf05364,984,train
+sehat,Healthy\Healthy_811.png,b05b974443d26c39e2d77813d27267be,985,val
+sehat,Healthy\Healthy_812.png,b9b5efa261855eb3c9837e9bf0b1cdd9,986,test
+sehat,Healthy\Healthy_814.png,c9a3be7051ecbb6ce4195f33c86280fb,987,train
+sehat,Healthy\Healthy_818.png,cc043170ef77d0998e7c2d119eae22fc,988,train
+sehat,Healthy\Healthy_82.png,4d346a42339dbb13fa7904d95c9a9e03,989,train
+sehat,Healthy\Healthy_821.png,8ff4ba2c90cb24ebd23bb084d75e57be,682,val
+sehat,Healthy\Healthy_822.png,a85f3b13fa8b63023cebd3dc91ceb595,990,val
+sehat,Healthy\Healthy_827.png,3490117b5cebd476ad39d9356461d0a4,991,train
+sehat,Healthy\Healthy_83.png,7a8b438980f0cf12e6d714b998b52242,749,train
+sehat,Healthy\Healthy_831.png,79eff8baa270ea0fcc21a1df4256c51d,992,train
+sehat,Healthy\Healthy_836.png,ed15d4337008f1357b20805f8ea63427,868,train
+sehat,Healthy\Healthy_838.png,9204e91ea6236b4c7efc5be6f3ea9a95,993,test
+sehat,Healthy\Healthy_840.png,0c5bbfdc92701eccd5658cf72acc3265,994,train
+sehat,Healthy\Healthy_841.png,aeeb433a1268a48f1420b4a9e043c850,995,train
+sehat,Healthy\Healthy_842.png,decd525969322cccf8a33975936515ba,996,test
+sehat,Healthy\Healthy_843.png,6cf94627057a9b634f4b9f57f12b8cdc,997,train
+sehat,Healthy\Healthy_844.png,e0091d4cc183b0536096a31c60833bc4,557,test
+sehat,Healthy\Healthy_845.png,ce93b1e383cbbcdefb7bf8431b6946a3,998,train
+sehat,Healthy\Healthy_846.png,b429a0ed2da224619967575b90b12204,999,train
+sehat,Healthy\Healthy_848.png,654c85819ebbaa27e93db188f60546f9,850,train
+sehat,Healthy\Healthy_85.png,00c290c44ec1aba7875b1382188e3053,474,train
+sehat,Healthy\Healthy_850.png,b3e0a0a7c2311c1cad9e11e851dbab6f,1000,train
+sehat,Healthy\Healthy_854.png,00a7e405f488e4e430d0f7a3533794af,1001,train
+sehat,Healthy\Healthy_856.png,ec529e83ff049f9765e5c81e2a9ad927,1002,train
+sehat,Healthy\Healthy_857.png,d3646ac1bb3f1c72fdad006c1c0ae873,747,train
+sehat,Healthy\Healthy_859.png,9ef2ca26ef5cc2e1a665896317371fd0,1003,train
+sehat,Healthy\Healthy_86.png,5f0a0ab0473a0daff58911e6aff5e780,649,train
+sehat,Healthy\Healthy_860.png,b7c78c2e4562df1c632edad106134388,1004,val
+sehat,Healthy\Healthy_863.png,0808f6f4197b3bd4c4b0dba3cee785cc,1005,train
+sehat,Healthy\Healthy_864.png,8fa5b9cc77c1bed08e0078184571d7c5,1006,train
+sehat,Healthy\Healthy_866.png,aefcea1db076a4aa00b53e413e02812a,1007,val
+sehat,Healthy\Healthy_867.png,dde5757a3aafe2f186acbc75233bd786,1008,train
+sehat,Healthy\Healthy_873.png,dcc54b5f8012583b7636d86a6221e8ac,1009,val
+sehat,Healthy\Healthy_874.png,46166de1842f9bd2a9759f154d55b13a,1010,train
+sehat,Healthy\Healthy_877.png,d0b044c2d874754f4d9399f5edf3a066,1011,train
+sehat,Healthy\Healthy_878.png,a8dcf575a88ce74bca3c8a2fc3c05db7,623,test
+sehat,Healthy\Healthy_88.png,90ef6988fb5b6c88a515de19630be25f,1012,train
+sehat,Healthy\Healthy_880.png,8e13001fe47765683b2d1dcd9258b3c4,915,train
+sehat,Healthy\Healthy_882.png,3c10df85fe378264d5ec8fbe5fba6ea4,1013,val
+sehat,Healthy\Healthy_883.png,7cbe40854a2a13798a3f257510d814e4,555,val
+sehat,Healthy\Healthy_884.png,8c6a7cae46cc567cc406106b41da25cd,1014,train
+sehat,Healthy\Healthy_885.png,e5587c1f64bdee0920d1371842bdf04f,1015,train
+sehat,Healthy\Healthy_889.png,ae781340e3410f6577b690c3350f89c6,1016,train
+sehat,Healthy\Healthy_89.png,4e64082bfc29f6387981e1380d0e4029,1017,train
+sehat,Healthy\Healthy_890.png,80a965d1ad5cc0328ddbad81ec392e85,1018,val
+sehat,Healthy\Healthy_892.png,8395d791eff5b4d6ef1a0affd0c2b26c,1019,val
+sehat,Healthy\Healthy_895.png,94b698185661154a4f1784ef207b0e3b,1020,train
+sehat,Healthy\Healthy_898.png,08037f6609ad51f7daf97b4b1c34ed61,1021,val
+sehat,Healthy\Healthy_9.png,82b5459d4b4cf3e1e41c7c8aa858896a,1022,train
+sehat,Healthy\Healthy_90.png,dc6bb10a6c87269549203ade34c425a9,1023,test
+sehat,Healthy\Healthy_900.png,6287f88d1bf998780ae7913f52f19f54,1024,val
+sehat,Healthy\Healthy_901.png,24f6e94913c49f36c5103b86d3cdd8b8,1025,train
+sehat,Healthy\Healthy_906.png,b3a9010937116494e52b801756b333e7,1026,train
+sehat,Healthy\Healthy_908.png,9339712927d960f7b1505ec8c08d07cd,1027,train
+sehat,Healthy\Healthy_909.png,4b2445c6f803fa49a04745799c4222e8,706,train
+sehat,Healthy\Healthy_91.png,ce696d3b6ca27e2e75abf9e02020ba12,1028,train
+sehat,Healthy\Healthy_910.png,73a761ae62720b17d50fdcfa73af00a1,1029,train
+sehat,Healthy\Healthy_911.png,2b80b8e6c556456e6750d41139c640f9,1030,train
+sehat,Healthy\Healthy_912.png,8ea664754b471d6e00bcdab2fe847cc3,1031,train
+sehat,Healthy\Healthy_913.png,f349db0cb6aa20d6bbfddf278b5a5e39,1032,train
+sehat,Healthy\Healthy_916.png,5649474404da34f0184dd80e6ab711bc,1033,val
+sehat,Healthy\Healthy_917.png,3b603e82c51ee3d0104bf251b150af92,1034,train
+sehat,Healthy\Healthy_918.png,85f9655d3a8650fc7aa94bcb44046850,1035,train
+sehat,Healthy\Healthy_923.png,2650c00bff3bf678b628feca523f8ea5,1036,train
+sehat,Healthy\Healthy_924.png,595c5f76582c697a05d97720dba832c1,1037,val
+sehat,Healthy\Healthy_926.png,383fb31f105866a7fe365dc5777da157,1038,test
+sehat,Healthy\Healthy_927.png,acc3c814c7e6fff28b398c75ec42b917,1039,train
+sehat,Healthy\Healthy_932.png,4e6f671893e19e4e26c7a4a26efefbb3,1040,train
+sehat,Healthy\Healthy_935.png,0a0aec41b375e22004ffa08825334021,1041,train
+sehat,Healthy\Healthy_937.png,77b98e826758e5a11823d1c44bd82d67,1042,train
+sehat,Healthy\Healthy_938.png,6a492855a8a5e3f4c910fd10bee25454,1043,train
+sehat,Healthy\Healthy_94.png,fc3ef9edcb929588b46a2ca02e0d3bea,1044,test
+sehat,Healthy\Healthy_942.png,0e11d11b8167ff5c18084dcf1e2b7ffa,1045,train
+sehat,Healthy\Healthy_949.png,eecfd3eccac59aa029ff68454bef638b,1046,train
+sehat,Healthy\Healthy_951.png,1d257541e506be9275133244d3ed47fa,1047,train
+sehat,Healthy\Healthy_952.png,3dc7fa5f234c8d4d490287910d00163f,1048,val
+sehat,Healthy\Healthy_954.png,02856eb56c466283ae874d9cc0908f22,1049,train
+sehat,Healthy\Healthy_955.png,b16b496eeebf0b72dabfa12b43db6804,1050,val
+sehat,Healthy\Healthy_97.png,c606669389512e2ee91026f8add67f86,482,train
