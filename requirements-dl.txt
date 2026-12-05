@@ -1,0 +1,21 @@
+# ============================================================
+# Ketergantungan TAMBAHAN untuk pembanding deep learning
+# ============================================================
+# Berkas ini terpisah dari requirements.txt dengan sengaja: paket torch
+# berakhiran "+cpu" hanya tersedia di indeks PyTorch, bukan PyPI, sehingga
+# memasukkannya ke requirements.txt akan menggagalkan pemasangan biasa.
+#
+# Pasang dengan:
+#     uv pip install --python .venv/Scripts/python.exe -r requirements-dl.txt \
+#         --index-url https://download.pytorch.org/whl/cpu
+#
+# atau tanpa berkas ini:
+#     uv pip install --python .venv/Scripts/python.exe torch torchvision \
+#         --index-url https://download.pytorch.org/whl/cpu
+#
+# Yang memerlukan: src/notebook/09_deep_learning.ipynb dan
+# src/latih_mobilenetv3.py. Notebook 01-08 dan aplikasi demo TIDAK perlu.
+#
+# Versi dipatok karena angka di results/09_* dibuat dengan versi ini.
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu

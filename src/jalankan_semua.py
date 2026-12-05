@@ -42,6 +42,11 @@ URUTAN = [
     "08_ringkasan_kelengkapan",
 ]
 
+# Notebook 09 (pembanding deep learning) TIDAK dijalankan secara bawaan:
+# butuh PyTorch dan sekitar belasan menit pelatihan di CPU. Ia juga tidak
+# menjadi prasyarat notebook lain. Jalankan dengan --dengan-dl atau --hanya 09.
+OPSIONAL = ["09_deep_learning"]
+
 
 def jalankan(nama: str) -> bool:
     """Jalankan satu notebook; kembalikan True bila selesai tanpa galat."""
@@ -71,17 +76,23 @@ def main() -> int:
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--mulai", default=None, help="mulai dari notebook ini (contoh: 03)")
     p.add_argument("--hanya", nargs="*", default=None, help="jalankan hanya notebook ini")
+    p.add_argument("--dengan-dl", action="store_true",
+                   help="ikutkan notebook 09 (pembanding MobileNetV3, butuh PyTorch)")
     args = p.parse_args()
 
     daftar = list(URUTAN)
     if args.hanya:
-        daftar = [n for n in URUTAN if n.split("_")[0] in set(args.hanya)]
+        daftar = [n for n in URUTAN + OPSIONAL if n.split("_")[0] in set(args.hanya)]
     elif args.mulai:
         awal = next((i for i, n in enumerate(daftar) if n.startswith(args.mulai)), None)
         if awal is None:
             print(f"notebook yang diawali '{args.mulai}' tidak ditemukan")
             return 1
         daftar = daftar[awal:]
+        if args.dengan_dl:
+            daftar += OPSIONAL
+    elif args.dengan_dl:
+        daftar += OPSIONAL
 
     if not (AKAR / "data" / "raw").is_dir():
         print(f"PERINGATAN: {AKAR/'data'/'raw'} belum ada.")

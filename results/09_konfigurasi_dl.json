@@ -1,0 +1,54 @@
+{
+  "paket_versi": "2.1.0",
+  "torch": "2.15.0+cpu",
+  "seed": 42,
+  "perangkat": "CPU",
+  "ukuran_masukan": 224,
+  "setelan": [
+    {
+      "seed": 42,
+      "epoch_warmup": 3,
+      "epoch_finetune": 12,
+      "epoch_terbaik": 10,
+      "lr_head": 0.001,
+      "lr_finetune": 0.0001,
+      "weight_decay": 0.0001,
+      "batch": 32,
+      "optimizer": "AdamW",
+      "augmentasi": "RandomResizedCrop 0.85-1.0, flip horizontal, ColorJitter 0.15",
+      "bobot_awal": "ImageNet (transfer learning)",
+      "metrik_pemilih": "macro-F1 data validasi",
+      "jumlah_citra": {
+        "train": 871,
+        "val": 186,
+        "test": 187
+      },
+      "varian": "large"
+    },
+    {
+      "seed": 42,
+      "epoch_warmup": 3,
+      "epoch_finetune": 12,
+      "epoch_terbaik": 12,
+      "lr_head": 0.001,
+      "lr_finetune": 0.0001,
+      "weight_decay": 0.0001,
+      "batch": 32,
+      "optimizer": "AdamW",
+      "augmentasi": "RandomResizedCrop 0.85-1.0, flip horizontal, ColorJitter 0.15",
+      "bobot_awal": "ImageNet (transfer learning)",
+      "metrik_pemilih": "macro-F1 data validasi",
+      "jumlah_citra": {
+        "train": 871,
+        "val": 186,
+        "test": 187
+      },
+      "varian": "small"
+    }
+  ],
+  "waktu_latih_detik": {
+    "MobileNetV3-large": 1158.3,
+    "MobileNetV3-small": 585.8
+  },
+  "catatan": "FLOPs = 2 x MAC. Angka uji dihitung sekali, tidak dipakai menyetel apa pun."
+}

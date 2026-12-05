@@ -36,6 +36,7 @@ Angka di bawah dihasilkan notebook 01-08 dan tersimpan di `results/`. Semua dapa
 | Selisih usulan - baseline | +0,3046 | ≥ +0,05 | tercapai |
 | Akurasi metode usulan | 0,9733 | - | - |
 | Macro-F1 pembanding SVM RBF | 0,9586 | - | - |
+| Macro-F1 pembanding MobileNetV3 (notebook 09) | _lihat `results/09_hasil_deep_learning.csv`_ | - | pembanding deep learning |
 | Skenario ablasi terlaporkan | 5 skenario | 5 skenario | tercapai |
 | Kecepatan pemrosesan | 45,2 fps | ≥ 10 fps | tercapai |
 | IoU segmentasi (30 citra bermask) | **belum diukur** | ≥ 0,85 | **belum** - mask manual belum dibuat |
@@ -92,7 +93,9 @@ Data **tidak disertakan** di repositori (2,2 GB). Unduh dari tautan di atas, lal
 ├── reports/                 laporan ringkas per notebook (.md)
 ├── src/
 │   ├── pipeline/            paket pipeline (satu modul per tahap)
-│   ├── notebook/            notebook 01 sampai 08, dijalankan berurutan
+│   ├── notebook/            notebook 01 sampai 08 (wajib, berurutan) + 09 (pembanding DL, opsional)
+│   ├── latih_mobilenetv3.py pembanding MobileNetV3 dari baris perintah
+│   ├── buat_nb_09.py        pembangun berkas notebook 09 (dijalankan sekali)
 │   ├── tools_buat_mask.py   perkakas pembuat mask manual
 │   ├── jalankan_semua.py    menjalankan notebook 01-08 dari baris perintah
 │   └── periksa_hasil.py     pemeriksaan kelengkapan hasil
@@ -136,7 +139,17 @@ hasil = pl.analyze_frame(frame_bgr, bundle)     # konfigurasi terbaik sudah terb
 print(hasil["label"], hasil["proba"], hasil["ms"])
 ```
 
-Bila nanti ditambahkan pembanding deep learning (MobileNetV3, opsional), berkas bobotnya (mis. `models/*.pth`) juga **jangan** diabaikan, dengan alasan yang sama.
+Pembanding deep learning (notebook 09) menyimpan bobotnya sebagai `models/mobilenetv3_large_pcd.pth` dan `models/mobilenetv3_small_pcd.pth` (sekitar 17 MB dan 6 MB). Keduanya **tidak** diabaikan git, sama seperti `model_bundle.joblib`, supaya bisa dipakai tanpa melatih ulang.
+
+Cara memakainya:
+
+```python
+import sys; sys.path.insert(0, "src")
+import pipeline as pl
+
+m = pl.muat_model("models/mobilenetv3_large_pcd.pth")
+kelas, proba = pl.prediksi_bgr(m.model, frame_bgr)   # frame BGR dari OpenCV
+```
 
 Folder `app/` berisi aplikasi demo kamera dan **diabaikan git** (kesepakatan tim, lihat `.gitignore`). Kode demonya tidak ikut terunggah, sehingga pada klon baru folder itu kosong. Contoh pemakaian paket `pipeline` di atas cukup untuk membangun ulang antarmuka sendiri.
 
@@ -158,6 +171,7 @@ Seluruh logika pipeline berada di satu paket, dipakai bersama oleh notebook dan 
 | `robustness.py` | uji ketahanan pencahayaan |
 | `demo.py` | pemrosesan satu frame untuk aplikasi kamera |
 | `reporting.py` | penulisan tabel (.csv) dan laporan ringkas (.md) |
+| `cnn.py` | pembanding deep learning: MobileNetV3, transformasi citra, pelatihan dua tahap, hitung MAC |
 
 ## Instalasi
 
@@ -179,6 +193,15 @@ Untuk aplikasi demo kamera, pasang Gradio (opsional, tidak diperlukan notebook):
 ```bash
 pip install gradio
 ```
+
+Untuk pembanding deep learning (notebook 09), pasang PyTorch versi CPU (opsional, tidak diperlukan notebook 01-08):
+
+```bash
+uv pip install --python .venv/Scripts/python.exe -r requirements-dl.txt \
+    --index-url https://download.pytorch.org/whl/cpu
+```
+
+Tanpa `--index-url` di atas, paket `torch==...+cpu` tidak akan ditemukan karena hanya tersedia di indeks PyTorch. Ukuran unduhannya sekitar 250 MB. Bila PyTorch belum terpasang, notebook 09 berhenti dengan pesan yang menyebutkan perintah persis di atas, sedangkan notebook 01-08 tetap berjalan normal.
 
 ## Cara Menjalankan
 
@@ -209,6 +232,7 @@ python src/jalankan_semua.py        # jalankan 01-08 berurutan
 | 06 segmentasi & kecepatan | persiapan 30 citra bermask, IoU/Dice, pengukuran fps |
 | 07 analisis kesalahan | pola kesalahan, keyakinan model, contoh visual |
 | 08 ringkasan kelengkapan | pemeriksaan otomatis terhadap ketentuan Panduan dan target proposal |
+| 09 deep learning (opsional) | pembanding MobileNetV3 (large + small) dengan transfer learning, 1.244 citra yang sama |
 
 ### Membuat mask manual (untuk angka IoU)
 
@@ -239,6 +263,7 @@ Skenario yang dibandingkan:
 | Ablasi 3 | Tanpa region labeling |
 | Ablasi 4 | Ruang warna HSV diganti RGB |
 | Ablasi 5 | Random Forest diganti SVM RBF |
+| Pembanding deep learning | MobileNetV3 `large` dan `small` (transfer learning ImageNet), notebook 09 |
 | Uji ketahanan pencahayaan | Kecerahan (kanal V × 0,6 sampai 1,4) dan pergeseran white balance sintetis |
 
 Kelompok tidak mengumpulkan data primer. Demo kamera bersifat kualitatif, memakai kertas putih sebagai latar dan slider kalibrasi ambang HSV pada aplikasi.

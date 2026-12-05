@@ -1,0 +1,5 @@
+model,split,akurasi,macro_F1,presisi_menguning,presisi_kering,presisi_sehat,recall_menguning,recall_kering,recall_sehat,F1_menguning,F1_kering,F1_sehat
+MobileNetV3-large,val,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+MobileNetV3-large,uji,0.9625668449197861,0.9534488362209054,1.0,1.0,0.9320388349514563,0.8108108108108109,1.0,1.0,0.8955223880597015,1.0,0.964824120603015
+MobileNetV3-small,val,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+MobileNetV3-small,uji,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0

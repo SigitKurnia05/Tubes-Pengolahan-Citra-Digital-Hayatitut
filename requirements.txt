@@ -29,6 +29,18 @@ joblib==1.6.0
 # --- gambar ---------------------------------------------------------------
 matplotlib==3.11.2
 
+# --- OPSIONAL: pembanding deep learning (notebook 09, src/latih_mobilenetv3.py)
+# Seluruh notebook 01-08 dan aplikasi demo TIDAK memerlukan PyTorch. Pasang
+# hanya bila ingin menjalankan pembanding MobileNetV3. Versi CPU dipilih
+# karena perangkat proyek tidak punya memori grafis yang memadai.
+#     uv pip install --python .venv/Scripts/python.exe torch torchvision \
+#         --index-url https://download.pytorch.org/whl/cpu
+# Versi yang dipakai saat hasil di results/09_* dibuat (dicatat agar bisa
+# diulang): torch 2.15.0+cpu, torchvision 0.29.2+cpu. Keduanya TIDAK dipatok
+# di berkas ini karena "+cpu" hanya tersedia di indeks PyTorch, bukan PyPI;
+# memasukkannya membuat `pip install -r requirements.txt` gagal. Daftar
+# terpisah untuk keperluan itu ada di requirements-dl.txt.
+
 # --- menjalankan notebook -------------------------------------------------
 # ipykernel : mesin notebook (kernel "Python (pipeline .venv)")
 # nbformat  : membaca/menulis berkas .ipynb

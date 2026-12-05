@@ -165,3 +165,21 @@ def load_split(csv_path: str | os.PathLike, data_root: str | os.PathLike, worker
     )
     y = df.kelas.map({c: i for i, c in enumerate(CLASSES)}).values
     return df, images, y
+
+
+def split_index(df):
+    """Peta nama bagian -> larik indeks posisi untuk `splits.csv`.
+
+    Mengapa perlu: :func:`load_split` mengembalikan citra sebagai **list**,
+    dan list tidak bisa disaring dengan topeng boolean (`images[mask]` akan
+    melempar TypeError). Fungsi ini menyiapkan indeks posisi sekali saja,
+    sehingga pemanggil cukup menulis::
+
+        idx = split_index(df)
+        x_latih = [images[i] for i in idx["train"]]
+        y_latih = y[idx["train"]]
+    """
+    import numpy as _np
+
+    kolom = df.split.values
+    return {nama: _np.flatnonzero(kolom == nama) for nama in ("train", "val", "test")}

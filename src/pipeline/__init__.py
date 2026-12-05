@@ -71,6 +71,7 @@ from .io_utils import (
     pmap,
     read_image,
     resize_long_side,
+    split_index,
 )
 
 # -- tahap pengolahan citra -------------------------------------------------
@@ -88,9 +89,35 @@ from .robustness import BRIGHTNESS_LEVELS, WB_SCENARIOS, lighting_scenarios, per
 from .demo import analyze_frame
 from .reporting import CLASS_EN, class_palette, save_figure, save_table, table_to_md, write_report
 
+# -- pembanding deep learning (opsional) ------------------------------------
+# PyTorch adalah ketergantungan TAMBAHAN. Notebook 01-08 dan aplikasi demo
+# tidak membutuhkannya, jadi impor di bawah ini tidak boleh menggagalkan paket
+# bila PyTorch belum terpasang. Modul `cnn` juga menunda impor torch, sehingga
+# aman diimpor sekarang; nama-namanya tetap diekspor agar bisa dipakai sebagai
+# `pl.bangun_model(...)`.
+from .cnn import (  # noqa: E402
+    IMG_SIZE_CNN,
+    IMAGENET_MEAN,
+    IMAGENET_STD,
+    ModelCNN,
+    bangun_model,
+    buat_loader,
+    buat_transform,
+    daun_dataset_class,
+    evaluasi,
+    hitung_macs,
+    jumlah_parameter,
+    latih,
+    makro_f1,
+    muat_model,
+    prediksi_bgr,
+    simpan_model,
+    set_seed,
+)
+
 # Versi paket: dinaikkan saat isi pipeline berubah, supaya berkas hasil bisa
 # dilacak berasal dari kode versi mana.
-__version__ = "2.0.0"
+__version__ = "2.1.0"
 
 # Daftar publik, memudahkan `from leaf import *` dan dokumentasi otomatis.
 __all__ = [
@@ -103,7 +130,7 @@ __all__ = [
     "find_dataset", "save_json", "load_json", "structure_doc",
     # masukan
     "list_images", "read_image", "resize_long_side", "dhash", "pmap", "load_split",
-    "file_md5",
+    "file_md5", "split_index",
     # tahap 1-4
     "preprocess", "leaf_mask", "zones", "clean_leaf_mask", "clean_zones",
     "analyze", "compute_regions", "feature_matrix", "render_overlay",
@@ -115,4 +142,9 @@ __all__ = [
     # demo & laporan
     "analyze_frame", "save_table", "save_figure", "write_report", "table_to_md",
     "class_palette", "CLASS_EN",
+    # pembanding deep learning
+    "IMG_SIZE_CNN", "IMAGENET_MEAN", "IMAGENET_STD", "ModelCNN",
+    "bangun_model", "buat_loader", "buat_transform", "daun_dataset_class", "jumlah_parameter",
+    "hitung_macs", "prediksi_bgr", "simpan_model", "muat_model",
+    "set_seed", "latih", "evaluasi", "makro_f1",
 ]

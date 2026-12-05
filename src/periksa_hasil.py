@@ -141,6 +141,21 @@ def main() -> int:
           f"{len(salah)} kesalahan dianalisis" if salah is not None else "belum ada",
           salah is not None, "reports/07_analisis_kesalahan.md")
 
+    # --- pembanding deep learning (opsional) --------------------------------
+    dl = baca_csv("09_hasil_deep_learning.csv")
+    if dl is not None and "uji" in set(dl.split):
+        uji_dl = dl[dl.split == "uji"]
+        ringkas = "; ".join(
+            f"{r.model} {r.macro_F1:.4f}" for _, r in uji_dl.iterrows()
+        )
+        catat("Pembanding deep learning (MobileNetV3)", "informasi",
+              f"{len(uji_dl)} model: {ringkas}", None,
+              "results/09_hasil_deep_learning.csv")
+    else:
+        catat("Pembanding deep learning (MobileNetV3)", "opsional",
+              "belum dilatih", None,
+              "jalankan: python src/latih_mobilenetv3.py")
+
     # --- ketentuan lain -----------------------------------------------------
     catat("Minimal 3 konsep pengolahan citra", ">= 3",
           "5 tahap: praproses, segmentasi, morfologi, region labeling, klasifikasi",

@@ -1,0 +1,3 @@
+model,parameter_total,parameter_dilatih,perkiraan_MB_float32,macs,flops
+MobileNetV3-large,4205875,4205875,16.82,215313600,430627200
+MobileNetV3-small,1520931,1520931,6.08,55489472,110978944
