@@ -16,15 +16,33 @@ Tugas Besar Pengolahan Citra Digital (IF25-40410), Program Studi Teknik Informat
 
 Dosen pengampu: Mohamad Idris, S.Si., M.Sc. (Kelas RB)
 
-- **Kelompok:** Hayatitut Citra Vision (Kelas RB)
 - **Topik:** 7 Deteksi kondisi daun tanaman hias atau sayuran
 - **Proposal:** [Google Docs](https://docs.google.com/document/d/1Xjy4mrjELiYlMW_zxPInEZwVWHCmU7W0a5cAKL31-zI/edit?usp=sharing) | [PDF (`docs/`)](docs/Proposal%20Tubes%20PCD%202026_2027%20-%20Hayatitut%20Citra%20Vision.pdf)
 
 ## Deskripsi
 
-Proyek ini mengklasifikasikan kondisi daun melati (*Jasminum sambac*) ke dalam tiga kelas: **sehat**, **kering**, dan **menguning**, memakai pipeline pengolahan citra klasik. Satu citra daun diproses melalui pra-pemrosesan, segmentasi HSV, morphological filtering, region labeling dengan ekstraksi fitur warna dan bentuk region, lalu klasifikasi. Hasilnya dapat dicoba lewat aplikasi demo berbasis kamera (demo bersifat kualitatif).
+Proyek ini mengklasifikasikan kondisi daun melati (*Jasminum sambac*) ke dalam tiga kelas: **sehat**, **kering**, dan **menguning**, memakai pipeline pengolahan citra klasik. Satu citra daun diproses melalui pra-pemrosesan, segmentasi HSV, morphological filtering, region labeling dengan ekstraksi fitur warna dan bentuk region, lalu klasifikasi.
 
 Kontribusi proyek ada pada pipeline yang transparan dan terukur (termasuk ablasi tiap tahap), bukan pada arsitektur model yang paling canggih.
+
+## Ringkasan hasil (data uji, 187 citra)
+
+Angka di bawah dihasilkan notebook 01-08 dan tersimpan di `results/`. Semua dapat diperiksa ulang dengan menjalankan notebook secara berurutan (benih acak tetap 42).
+
+| Ukuran | Hasil | Target proposal | Status |
+|---|---|---|---|
+| Macro-F1 metode usulan (Random Forest) | 0,9691 | ≥ 0,85 | tercapai |
+| Macro-F1 baseline (aturan ambang HSV) | 0,6645 | - | pembanding |
+| Selisih usulan - baseline | +0,3046 | ≥ +0,05 | tercapai |
+| Akurasi metode usulan | 0,9733 | - | - |
+| Macro-F1 pembanding SVM RBF | 0,9586 | - | - |
+| Skenario ablasi terlaporkan | 5 skenario | 5 skenario | tercapai |
+| Kecepatan pemrosesan | 45,2 fps | ≥ 10 fps | tercapai |
+| IoU segmentasi (30 citra bermask) | **belum diukur** | ≥ 0,85 | **belum** - mask manual belum dibuat |
+
+Catatan penting mengenai ablasi: tiga tahap **tidak menurunkan** macro-F1 ketika dihilangkan pada dataset ini — A1 tanpa pra-pemrosesan (0,9875), A2 tanpa morfologi (0,9754), dan A4 ruang warna RGB (0,9750) semuanya masih di atas metode usulan penuh (0,9691). Sebaliknya A3 tanpa region labeling turun jelas (0,8911) dan A5 penggantian klasifier ke SVM juga turun (0,9586). Semua dilaporkan apa adanya di `results/04_hasil_ablasi.csv` dan dibahas di notebook 04, karena hasil yang tidak sesuai dugaan tetap harus disajikan.
+
+Titik terlemah metode usulan adalah **pergeseran white balance** (`results/05_uji_ketahanan.csv`): macro-F1 turun menjadi 0,2560 pada WB hangat, bahkan lebih rendah daripada baseline. Ini diuji secara sintetis dan dibahas pada notebook 05.
 
 ## Dataset
 
@@ -33,51 +51,117 @@ Data sekunder dari satu sumber: **Arabian Jasmine Leaf Condition Dataset (AJLCD-
 - Penulis: Rokonozzaman Ayon dkk.
 - Mendeley Data, Versi 1, 21 Juli 2025
 - DOI: [10.17632/nwdzwk89zs.1](https://doi.org/10.17632/nwdzwk89zs.1)
-- Tautan: https://data.mendeley.com/datasets/nwdzwk89zs/1
 - Lisensi: CC BY 4.0
 
-Kelas yang dipakai:
+Tiga kelas yang dipakai:
 
-| Kelas proyek | Folder dataset | Jumlah berkas | Citra unik |
-|---|---|---|---|
-| Sehat | `Healthy` | 955 | 641 |
-| Kering | `Dried Leaf` | 916 | 354 |
-| Menguning | `Cholorosis` (ejaan folder asli) | 699 | 249 |
+| Indeks label | Kelas proyek | Folder dataset | Berkas | Citra unik |
+|---|---|---|---|---|
+| 0 | Menguning | `Cholorosis` (ejaan asli) | 699 | 249 |
+| 1 | Kering | `Dried Leaf` | 916 | 354 |
+| 2 | Sehat | `Healthy` | 955 | 641 |
 
-Total 2.570 berkas, tetapi hanya 1.244 citra unik: 1.326 berkas adalah salinan persis (dicek dengan hash MD5, tidak ada duplikat lintas kelas). Duplikat dibuang **sebelum** pembagian data agar tidak terjadi kebocoran data, dan citra yang sangat mirip ditempatkan pada bagian yang sama. Kelas menjadi tidak seimbang setelah dedup, sehingga macro-F1 dipakai sebagai metrik utama.
+Indeks label mengikuti urutan alfabetis folder dataset (Cholorosis < Dried Leaf < Healthy), supaya angka di kode bisa langsung dicocokkan dengan dokumentasi dataset. Urutan ini tetap dipakai konsisten di seluruh notebook, berkas hasil, dan label confusion matrix.
 
-Format berkas PNG (RGBA, kanal alpha penuh), umumnya 1440×1080 piksel, berlatar kanvas putih.
+Total 2.570 berkas, hanya 1.244 citra unik: 1.326 berkas adalah salinan persis (diperiksa dengan MD5, tidak ada duplikat lintas kelas). Duplikat dibuang **sebelum** pembagian data agar tidak terjadi kebocoran data, dan citra yang sangat mirip (jarak Hamming dHash ≤ 6 dari 256 bit) ditempatkan pada bagian yang sama. Kelas menjadi tidak seimbang setelah dedup, sehingga macro-F1 dipakai sebagai metrik utama.
 
-Data **tidak disertakan** di repositori. Unduh sendiri dari tautan di atas, lalu taruh tiga folder kelas di `data/raw/`. Lihat `data/README.md` bila sudah tersedia.
+Data **tidak disertakan** di repositori (2,2 GB). Unduh dari tautan di atas, lalu taruh folder kelasnya di `data/raw/`, sehingga menjadi `data/raw/AJLCD-2025/Healthy/...`.
 
 ## Pipeline
 
-1. Pra-pemrosesan: resize (sisi terpanjang 512 px), Gaussian blur 5×5, CLAHE pada kanal V
-2. Segmentasi HSV: thresholding S dan V (daun vs kanvas putih), thresholding hue untuk zona hijau, kuning, cokelat
-3. Morphological filtering: opening elips 3×3 lalu closing elips 5×5
-4. Region labeling dan ekstraksi fitur: connected components 8-tetangga; fitur berupa persentase piksel hijau, kuning, cokelat, histogram hue, jumlah region, area region terbesar, dan solidity
-5. Klasifikasi: Random Forest (metode usulan), SVM RBF (pembanding klasifier), aturan ambang HSV (baseline)
-6. Evaluasi: akurasi, presisi, recall, F1 per kelas, macro-F1, confusion matrix, IoU dan Dice segmentasi, kecepatan (fps)
-
-Pembanding deep learning (opsional, bila waktu memungkinkan): MobileNetV3-Small pretrained, hanya sebagai pembanding terhadap baseline.
+| Tahap | Konsep pengolahan citra | Teknik | Modul |
+|---|---|---|---|
+| 1 | Perbaikan kualitas citra | Resize (sisi terpanjang 512 px), Gaussian blur 5×5, CLAHE kanal V | `src/pipeline/preprocess.py` |
+| 2 | Segmentasi | Konversi HSV; threshold Otsu S/V untuk daun vs kanvas; ambang hue untuk zona hijau/kuning/cokelat | `src/pipeline/segment.py` |
+| 3 | Morfologi | Opening elips 3×3 lalu closing elips 5×5 | `src/pipeline/morphology.py` |
+| 4 | Region labeling & ekstraksi fitur | Connected components 8-tetangga; 26 fitur (3 warna + 18 histogram + 5 bentuk region) | `src/pipeline/features.py` |
+| 5 | Klasifikasi | Random Forest (usulan), SVM RBF (pembanding), aturan ambang HSV (baseline) | `src/pipeline/rules.py` |
 
 ## Struktur Repositori
 
 ```
 .
-├── app/        # aplikasi demo (situs berbasis kamera)
-├── data/       # data mentah/olahan (tidak di-commit) dan splits/*.csv
-├── docs/       # proposal, laporan akhir, slide
-├── models/     # model terlatih dan scaler
-├── results/    # metrik, confusion matrix, hasil ablasi
-├── src/        # kode: praproses, segmentasi, fitur, model, evaluasi
-├── LICENSE
+├── data/
+│   ├── raw/                 dataset AJLCD-2025 (tidak di-commit)
+│   └── processed/
+│       ├── splits.csv       daftar 1.244 citra unik + pembagian train/val/test
+│       └── masking_set/     30 citra uji + mask manual untuk IoU
+├── results/                 tabel dan ringkasan hasil (.csv, .json)
+├── figures/                 gambar hasil (.png)
+├── models/                  model terlatih (model_bundle.joblib)
+├── reports/                 laporan ringkas per notebook (.md)
+├── src/
+│   ├── pipeline/            paket pipeline (satu modul per tahap)
+│   ├── notebook/            notebook 01 sampai 08, dijalankan berurutan
+│   ├── tools_buat_mask.py   perkakas pembuat mask manual
+│   ├── jalankan_semua.py    menjalankan notebook 01-08 dari baris perintah
+│   └── periksa_hasil.py     pemeriksaan kelengkapan hasil
+├── app/                     aplikasi demo kamera (lokal, diabaikan git)
+├── docs/                    proposal, laporan akhir, slide
+├── requirements.txt
 └── README.md
 ```
 
+Aturan pemisahan folder: **`data/` berisi bahan** (masukan), **`results/` berisi bukti hasil**, **`figures/` gambar**, **`models/` model**, **`reports/` laporan ringkas. Pemisahan ini mencegah berkas hasil tercampur dengan data mentah.
+
+### Model terlatih untuk rekan aplikasi web
+
+Berkas bobot model **tidak diabaikan git**, supaya rekan yang mengerjakan aplikasi web bisa langsung mengunduhnya tanpa melatih ulang:
+
+```bash
+git clone <repo>
+# berkas bobot sudah ikut terunduh:
+#   models/model_bundle.joblib   (1,5 MB)
+```
+
+Isi `models/model_bundle.joblib` (format `joblib`, bukan `.pth` PyTorch - proyek ini memakai Random Forest, bukan jaringan saraf):
+
+| Kunci | Isi |
+|---|---|
+| `model` | Random Forest terlatih (200 pohon) - metode usulan |
+| `svm` | pipeline StandardScaler + SVC RBF - pembanding |
+| `feature_names` | urutan 26 nama fitur; **wajib** dipakai apa adanya saat menghitung fitur |
+| `cfg`, `bounds` | konfigurasi pipeline dan batas hue hasil pelatihan |
+| `classes` | daftar kelas: `["menguning", "kering", "sehat"]` |
+
+Cara memakainya (satu frame BGR → label, probabilitas, citra overlay):
+
+```python
+import sys; sys.path.insert(0, "src")
+import joblib
+import pipeline as pl
+
+bundle = joblib.load("models/model_bundle.joblib")
+hasil = pl.analyze_frame(frame_bgr, bundle)     # konfigurasi terbaik sudah terbaca di sini
+print(hasil["label"], hasil["proba"], hasil["ms"])
+```
+
+Bila nanti ditambahkan pembanding deep learning (MobileNetV3, opsional), berkas bobotnya (mis. `models/*.pth`) juga **jangan** diabaikan, dengan alasan yang sama.
+
+Folder `app/` berisi aplikasi demo kamera dan **diabaikan git** (kesepakatan tim, lihat `.gitignore`). Kode demonya tidak ikut terunggah, sehingga pada klon baru folder itu kosong. Contoh pemakaian paket `pipeline` di atas cukup untuk membangun ulang antarmuka sendiri.
+
+## Kode: paket `src/pipeline/`
+
+Seluruh logika pipeline berada di satu paket, dipakai bersama oleh notebook dan aplikasi demo, sehingga tidak ada kode yang diduplikasi.
+
+| Modul | Isi |
+|---|---|
+| `config.py` | konstanta, saklar tahap (`Cfg`), batas hue (`Bounds`), `SEED = 42` |
+| `paths.py` | penentuan akar repo dan penataan folder luaran |
+| `io_utils.py` | baca citra, daftar berkas, dHash, MD5, muat `splits.csv` |
+| `preprocess.py` | tahap 1 |
+| `segment.py` | tahap 2 |
+| `morphology.py` | tahap 3 |
+| `features.py` | tahap 4 (26 fitur) |
+| `rules.py` | baseline aturan ambang + penyetelan batas hue |
+| `metrics.py` | akurasi, macro-F1, F1/presisi/recall per kelas, IoU, Dice |
+| `robustness.py` | uji ketahanan pencahayaan |
+| `demo.py` | pemrosesan satu frame untuk aplikasi kamera |
+| `reporting.py` | penulisan tabel (.csv) dan laporan ringkas (.md) |
+
 ## Instalasi
 
-Prasyarat: Python 3.10 atau lebih baru (sesuaikan dengan versi yang dipakai tim).
+Prasyarat: Python 3.10 atau lebih baru (diuji pada Python 3.12).
 
 ```bash
 python -m venv .venv
@@ -86,32 +170,65 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-> `requirements.txt` akan ditambahkan setelah daftar library tim ditetapkan.
+Versi pustaka dipatok **persis** pada `requirements.txt` karena angka hasil sudah diverifikasi dapat direproduksi dengan versi tersebut. Menaikkan versi `scikit-learn` atau `opencv-python` dapat menggeser angka, jadi lakukan dengan sadar dan jalankan ulang seluruh notebook.
+
+Catatan: gunakan `opencv-python` (bukan `-headless`) karena `src/tools_buat_mask.py` memerlukan jendela GUI.
+
+Untuk aplikasi demo kamera, pasang Gradio (opsional, tidak diperlukan notebook):
+
+```bash
+pip install gradio
+```
 
 ## Cara Menjalankan
 
-> Bagian ini diisi setelah kode tersedia. Rencana urutannya:
+1. Unduh dataset ke `data/raw/` sehingga menjadi `data/raw/AJLCD-2025/Healthy/...`
+2. Buka folder repo di VS Code atau Jupyter, pilih kernel **Python (.venv PCD daun)**. Kernel ini menunjuk ke `.venv` repo ini. Bila belum terdaftar di mesin lain, daftarkan sendiri:
 
-1. Unduh dataset ke `data/raw/`.
-2. Buat pembagian data terstratifikasi 70/15/15 (dengan pemeriksaan duplikat), simpan ke `data/splits/`.
-3. Latih dan evaluasi model.
-4. Jalankan aplikasi demo dari folder `app/`.
+   ```bash
+   python -m ipykernel install --user --name pcd-daun --display-name "Python (.venv PCD daun)"
+   ```
+
+   Definisi kernel portabel juga tersedia di `.jupyter/kernels/pipeline-venv/` (dipakai bila menjalankan notebook lewat `src/jalankan_semua.py`).
+3. Jalankan notebook berurutan **01 → 08**. Setiap notebook membaca hasil notebook sebelumnya, dan berhenti dengan pesan jelas bila prasyaratnya belum ada.
+4. Hasil muncul di `results/`, `figures/`, `reports/`, dan `models/`
+
+Menjalankan seluruh notebook dari baris perintah:
+
+```bash
+python src/jalankan_semua.py        # jalankan 01-08 berurutan
+```
+
+| Notebook | Isi |
+|---|---|
+| 01 persiapan data | buang duplikat MD5, kelompokkan citra mirip, pembagian 70/15/15, QC visual |
+| 02 baseline | aturan ambang HSV, penyetelan 2 ambang, confusion matrix |
+| 03 metode usulan | penyetelan batas hue, 26 fitur, Random Forest + SVM, feature importance |
+| 04 ablasi | 5 skenario ablasi (satu tahap diubah) + validasi silang berulang |
+| 05 uji ketahanan | gangguan kecerahan dan white balance sintetis |
+| 06 segmentasi & kecepatan | persiapan 30 citra bermask, IoU/Dice, pengukuran fps |
+| 07 analisis kesalahan | pola kesalahan, keyakinan model, contoh visual |
+| 08 ringkasan kelengkapan | pemeriksaan otomatis terhadap ketentuan Panduan dan target proposal |
+
+### Membuat mask manual (untuk angka IoU)
+
+angka IoU/Dice belum bisa dihitung sebelum mask manual tersedia.
+
+```bash
+python src/tools_buat_mask.py
+```
+
+Kontrol jendela: seret dengan tombol kiri untuk menandai daun, roda tetikus untuk mengubah besar kuas, `r` menghapus, `s` menyimpan, `n` lanjut, `p` kembali, `q` keluar. Setelah selesai, jalankan ulang notebook 06.
 
 ## Evaluasi
 
-Pembagian data terstratifikasi 70% latih, 15% validasi, 15% uji dari citra unik (seed tetap), dengan data uji hanya dipakai sekali di akhir. Validasi silang 5-fold dilakukan pada data latih. Perkiraan jumlah (latih/validasi/uji): sehat 449/96/96, kering 248/53/53, menguning 174/37/38; total 871/186/187.
+Pembagian data terstratifikasi 70% latih, 15% validasi, 15% uji dari citra unik (benih tetap 42), dengan data uji hanya dipakai sekali untuk pelaporan. Validasi silang berkelompok 5 lipatan dilakukan pada data latih.
 
-Target kinerja (target awal sebelum eksperimen, bukan hasil):
+Jumlah (latih/validasi/uji): menguning 175/37/37, kering 247/53/54, sehat 449/96/96; total 871/186/187.
 
-| Ukuran | Target |
-|---|---|
-| IoU segmentasi daun (30 citra uji bermask manual) | ≥ 0,85 |
-| Macro-F1 metode usulan pada data uji | ≥ 0,85 |
-| Selisih macro-F1 metode usulan terhadap baseline | ≥ +0,05 |
-| Ablasi 1 sampai 5 | Seluruhnya dilaporkan dengan tabel dan confusion matrix |
-| Kecepatan pada demo kamera | ≥ 10 fps pada CPU laptop |
+Catatan teknis: pembagian memakai **StratifiedGroupKFold** yang menstratifikasi menurut nilai label. Karena itu angka hasil terikat pada penomoran label yang dipakai (0 = menguning, 1 = kering, 2 = sehat, mengikuti urutan alfabetis folder dataset). Mengubah penomoran label akan menggeser isi pembagian data — 54 citra dapat berpindah masuk/keluar data uji — sehingga seluruh metrik perlu dihitung ulang. Ini bersifat wajar dan tetap sah: proporsi kelas tetap terjaga dan tidak ada kebocoran data.
 
-Skenario pengujian:
+Skenario yang dibandingkan:
 
 | Skenario | Deskripsi |
 |---|---|
@@ -122,7 +239,7 @@ Skenario pengujian:
 | Ablasi 3 | Tanpa region labeling |
 | Ablasi 4 | Ruang warna HSV diganti RGB |
 | Ablasi 5 | Random Forest diganti SVM RBF |
-| Uji ketahanan pencahayaan | Perubahan kecerahan (kanal V × 0,6 sampai 1,4) dan pergeseran white balance sintetis |
+| Uji ketahanan pencahayaan | Kecerahan (kanal V × 0,6 sampai 1,4) dan pergeseran white balance sintetis |
 
 Kelompok tidak mengumpulkan data primer. Demo kamera bersifat kualitatif, memakai kertas putih sebagai latar dan slider kalibrasi ambang HSV pada aplikasi.
 
@@ -132,6 +249,8 @@ Kelompok tidak mengumpulkan data primer. Demo kamera bersifat kualitatif, memaka
 - Latar belakang dataset adalah kanvas putih, sehingga hasil evaluasi belum tentu berlaku pada latar nyata. Demo kamera tidak dievaluasi secara kuantitatif.
 - Aplikasi demo hanya ditujukan untuk daun melati.
 - Kelas menguning dipetakan dari kelas *Chlorosis* pada dataset; kriteria pelabelannya tidak dijelaskan oleh pembuat dataset.
+- Uji ketahanan pencahayaan bersifat sintetis, jadi hanya menunjukkan arah kerentanan.
+- Segmen citra yang ukuran pikselnya tidak sesuai dengan berkas XML anotasinya tidak dibahas; dataset hanya dipakai pada resolusi terseragamkan (1440×1080).
 
 ## Progress Pengerjaan
 
@@ -141,12 +260,21 @@ Kelompok tidak mengumpulkan data primer. Demo kamera bersifat kualitatif, memaka
 | 12 | 16–20 Nov 2026 | Implementasi tahapan pengolahan citra | Computer Vision Engineer (implementasi tahap 1 sampai 5); Data Engineer & Annotator (mask 30 citra); Application Engineer (kerangka aplikasi demo) |
 | 13 | 23–27 Nov 2026 | Evaluasi dan ablasi | Evaluation & QA Analyst (evaluasi, ablasi, uji ketahanan); Computer Vision Engineer (penyetelan parameter) |
 | 14 | 30 Nov–4 Des 2026 | Aplikasi demo, penyempurnaan, penyusunan laporan | Application Engineer (aplikasi dan video demo); Project Lead (laporan); seluruh anggota (penulisan bagian masing-masing) |
-| 15 | 7–11 Des 2026 | Presentasi dan demo (sesuai jadwal) | Seluruh anggota |
-| 16 | 14–18 Des 2026 | Presentasi dan demo (sesuai jadwal) | Seluruh anggota |
+| 15 | 7–11 Des 2026 | Presentasi dan demo | Seluruh anggota |
+| 16 | 14–18 Des 2026 | Presentasi dan demo | Seluruh anggota |
 
+## Yang Belum Selesai
+
+Diperiksa otomatis oleh notebook 08 (`results/08_kelengkapan.csv`). Yang masih terbuka:
+
+- **Mask manual 30 citra** sehingga IoU/Dice segmentasi belum terukur (target ≥ 0,85).
+- **Aplikasi demo kamera** (kode ada di mesin penyusun, folder `app/` diabaikan git) - Application Engineer.
+- **Video demo dan slide** presentasi.
+- **Laporan akhir 5 bab** dan lampiran catatan progres.
+- **Minimal 3 sesi asistensi terverifikasi** (Minggu 11-14) di tab Progres.
 
 ## Sitasi dan Lisensi
 
-Kode dalam repositori ini berlisensi MIT (lihat `LICENSE`). Dataset AJLCD-2025 berlisensi CC BY 4.0 dan dimiliki pembuatnya; mohon sitasi sumber aslinya bila menggunakan data.
+Kode dalam repositori ini berlisensi MIT (lihat `LICENSE`). Dataset AJLCD-2025 berlisensi CC BY 4.0 dan dimiliki pembuatnya.
 
 R. Ayon et al., "Arabian jasmine leaf condition dataset (AJLCD-2025)," Mendeley Data, V1, 2025, doi: 10.17632/nwdzwk89zs.1.

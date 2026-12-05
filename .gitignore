@@ -1,24 +1,55 @@
-# ==========================================================
-# Dataset citra - 2,2 GB, tidak diunggah ke GitHub
-# ==========================================================
+# ============================================================
+# Aturan git untuk proyek Tugas Besar PCD - Hayatitut Citra Vision
+# ============================================================
+# Prinsipnya: YANG DIKOMIT adalah yang tidak bisa dibuat ulang secara instan
+# (kode, berkas hasil terukur, laporan, gambar) dan yang bisa diperiksa
+# langsung oleh dosen. YANG DIABAIKAN adalah yang besar atau bisa
+# diregenerasi sendiri (dataset, virtualenv, model terlatih).
+
+# --- dataset: 2,2 GB, tidak diunggah ke GitHub ------------------------------
+data/raw/
 src/AJLCD-2025/
 
-# Data mentah & hasil olahan
-data/raw/
-data/processed/
-
-# Virtualenv & cache Python
+# --- lingkungan Python -----------------------------------------------------
 .venv/
 venv/
 __pycache__/
 *.pyc
+.ipynb_checkpoints/
 
-# Bobot model hasil latih
-*.pt
-*.pth
-*.onnx
-*.h5
-*.ckpt
+# --- pengaturan Jupyter yang khusus mesin ini ------------------------------
+# Berisi jalur absolut laptop penyusun, jadi tidak boleh ikut dibagikan.
+.jupyter/
 
-# Aplikasi web
+# --- model terlatih: SENGAJA DIIKUTKAN GIT ---------------------------------
+# Berkas bobot model TIDAK diabaikan, supaya rekan yang mengerjakan aplikasi
+# web bisa langsung mengunduh dan memakainya tanpa melatih ulang.
+#   models/model_bundle.joblib -> Random Forest (metode usulan) + SVM pembanding
+# Bila nanti ditambahkan pembanding deep learning (mis. MobileNetV3), berkas
+# bobotnya (mis. models/*.pth) JUGA jangan diabaikan, dengan alasan yang sama.
+# Ukurannya kecil (1,5 MB) sehingga tidak membebani repositori.
+
+# --- aplikasi demo: diabaikan atas kesepakatan tim --------------------------
+# Rekan tim memutuskan folder app/ tidak diikutkan git (commit 014c954).
+# Kode demo (app_demo.py, uji_demo.py) tetap ada di mesin penyusun, tidak
+# diunggah. Berkas bobot model tetap disertakan agar rekan aplikasi web
+# bisa memakainya tanpa melatih ulang.
 /app/
+
+# --- data turunan: buang semuanya KECUALI daftar pembagian data ------------
+# splits.csv (96 KB) WAJIB diikutkan karena menjadi masukan notebook 02-07
+# dan tidak bisa dibuat ulang tanpa dataset lengkap.
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/splits.csv
+
+# masking_set/ (30 citra + mask manual) diabalkan karena citranya salinan
+# dari dataset dan bisa dibuat ulang oleh notebook 06 dengan seed yang sama.
+# Catatan: mask manual yang dikerjakan manual akan hilang dari git. Bila
+# masknya sudah selesai dan ingin diabadikan, hapus baris di bawah ini.
+data/processed/masking_set/
+
+# --- berkas sementara sistem ----------------------------------------------
+Thumbs.db
+desktop.ini
+*.tmp
