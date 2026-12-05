@@ -29,13 +29,6 @@ __pycache__/
 # bobotnya (mis. models/*.pth) JUGA jangan diabaikan, dengan alasan yang sama.
 # Ukurannya kecil (1,5 MB) sehingga tidak membebani repositori.
 
-# --- aplikasi demo: diabaikan atas kesepakatan tim --------------------------
-# Rekan tim memutuskan folder app/ tidak diikutkan git (commit 014c954).
-# Kode demo (app_demo.py, uji_demo.py) tetap ada di mesin penyusun, tidak
-# diunggah. Berkas bobot model tetap disertakan agar rekan aplikasi web
-# bisa memakainya tanpa melatih ulang.
-/app/
-
 # --- data turunan: buang semuanya KECUALI daftar pembagian data ------------
 # splits.csv (96 KB) WAJIB diikutkan karena menjadi masukan notebook 02-07
 # dan tidak bisa dibuat ulang tanpa dataset lengkap.
