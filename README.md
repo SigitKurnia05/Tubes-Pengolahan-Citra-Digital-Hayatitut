@@ -99,7 +99,10 @@ Data **tidak disertakan** di repositori (2,2 GB). Unduh dari tautan di atas, lal
 │   ├── tools_buat_mask.py   perkakas pembuat mask manual
 │   ├── jalankan_semua.py    menjalankan notebook 01-08 dari baris perintah
 │   └── periksa_hasil.py     pemeriksaan kelengkapan hasil
-├── app/                     aplikasi demo kamera (lokal, diabaikan git)
+├── app/                     aplikasi web demo (backend FastAPI + frontend React/Vite)
+│   ├── backend/             API inferensi FastAPI (port 8000)
+│   ├── frontend/            antarmuka web React + Vite (port 5173)
+│   └── start-dev.ps1        skrip cepat jalankan backend + frontend (Windows)
 ├── docs/                    proposal, laporan akhir, slide
 ├── requirements.txt
 └── README.md
@@ -151,7 +154,7 @@ m = pl.muat_model("models/mobilenetv3_large_pcd.pth")
 kelas, proba = pl.prediksi_bgr(m.model, frame_bgr)   # frame BGR dari OpenCV
 ```
 
-Folder `app/` berisi aplikasi demo kamera dan **diabaikan git** (kesepakatan tim, lihat `.gitignore`). Kode demonya tidak ikut terunggah, sehingga pada klon baru folder itu kosong. Contoh pemakaian paket `pipeline` di atas cukup untuk membangun ulang antarmuka sendiri.
+Folder `app/` berisi aplikasi web lengkap (`app/backend/` + `app/frontend/`) yang langsung siap dijalankan setelah clone tanpa perlu melatih ulang model — lihat bagian **[Menjalankan Aplikasi Web (Setelah Clone)](#menjalankan-aplikasi-web-setelah-clone)** di bawah atau [`app/README.md`](app/README.md).
 
 ## Kode: paket `src/pipeline/`
 
@@ -172,6 +175,69 @@ Seluruh logika pipeline berada di satu paket, dipakai bersama oleh notebook dan 
 | `demo.py` | pemrosesan satu frame untuk aplikasi kamera |
 | `reporting.py` | penulisan tabel (.csv) dan laporan ringkas (.md) |
 | `cnn.py` | pembanding deep learning: MobileNetV3, transformasi citra, pelatihan dua tahap, hitung MAC |
+
+## Menjalankan Aplikasi Web (Setelah Clone)
+
+Bagian ini untuk langsung menjalankan website deteksi daun melati (`app/backend` + `app/frontend`). Untuk sekadar menjalankan aplikasi web, Anda **tidak perlu mengunduh dataset AJLCD-2025** karena berkas bobot model di folder `models/` (`model_bundle.joblib`, `mobilenetv3_small_pcd.pth`, `mobilenetv3_large_pcd.pth`) sudah ikut terunduh saat clone.
+
+**Prasyarat:**
+- Git
+- Python 3.10 atau lebih baru (diuji pada Python 3.12)
+- Node.js 18+ dan `npm`
+
+### 1. Clone Repositori
+
+```bash
+git clone https://github.com/SigitKurnia05/Tubes-Pengolahan-Citra-Digital-Hayatitut.git
+cd Tubes-Pengolahan-Citra-Digital-Hayatitut
+```
+
+### 2. Cara Cepat (Windows PowerShell)
+
+Dari folder akar repositori, jalankan:
+
+```powershell
+.\app\start-dev.ps1
+```
+
+Skrip ini akan otomatis membuat virtual environment `app/backend/.venv` (memakai `py -3.12`), memasang dependensi backend & frontend bila belum ada, lalu membuka dua jendela PowerShell untuk server backend (`http://localhost:8000`) dan frontend (`http://localhost:5173`).
+
+### 3. Cara Manual (Windows / macOS / Linux)
+
+Buka **2 terminal terpisah** dari folder akar repositori.
+
+**Terminal 1 — Backend (FastAPI, port `8000`):**
+
+```bash
+cd app/backend
+python -m venv .venv
+# Windows (PowerShell): .\.venv\Scripts\Activate.ps1
+# macOS/Linux:          source .venv/bin/activate
+pip install -r requirements.txt
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
+```
+
+> Catatan: di Windows tanpa GPU NVIDIA, bila ingin unduhan PyTorch lebih ringan (versi CPU), jalankan `pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu` sebelum atau bersama `pip install -r requirements.txt`. Tunggu hingga muncul `Application startup complete` (dapat dicek di `http://localhost:8000/api/health`).
+
+**Terminal 2 — Frontend (React + Vite, port `5173`):**
+
+```bash
+cd app/frontend
+npm install
+npm run dev
+```
+
+### 4. Membuka Aplikasi
+
+Buka **`http://localhost:5173`** di browser:
+- **`/` (Beranda):** pengenalan sistem, daftar kondisi daun melati, ringkasan model, dan alur kerja.
+- **`/deteksi` (Pemeriksaan):** unggah foto daun (atau uji pola sintetis) maupun deteksi langsung lewat kamera/webcam serta kalibrasi ambang HSV.
+- **`/panduan` (Panduan):** ringkasan 4 tahap pipeline pengolahan citra dan status model yang terdeteksi di `models/`.
+
+**Tips kendala umum:**
+- **Status di navbar bertuliskan `Offline`:** pastikan terminal backend di port `8000` sudah selesai *startup* (pemuatan PyTorch pertama kali memakan beberapa detik), lalu klik tombol muat ulang (**↻**) di sebelah indikator status.
+- **Gunakan `npm run dev` (bukan `npm run preview`):** proxy `/api` ke `http://localhost:8000` aktif otomatis di mode `vite` dev server.
+- **Izin kamera:** saat memakai mode kamera langsung, izinkan akses kamera di browser ketika diminta (berjalan otomatis di `localhost`).
 
 ## Instalasi
 
