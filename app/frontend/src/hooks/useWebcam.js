@@ -17,7 +17,7 @@ function mapCameraError(err) {
   return err?.message || 'Gagal membuka kamera pada browser.';
 }
 
-// Custom hook untuk mengelola stream webcam MediaDevices, pemilihan kamera, dan capture frame cepat
+// Custom hook untuk mengelola stream webcam MediaDevices, pemilihan kamera, dan satu jepretan foto
 export function useWebcam() {
   const videoRef = useRef(null);
   const streamRef = useRef(null);

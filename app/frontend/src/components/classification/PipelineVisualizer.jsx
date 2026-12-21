@@ -3,8 +3,6 @@ import { PIPELINE_STAGES_INFO } from '../../utils/constants.js';
 // Visualisasi hasil pipeline pengolahan citra: proporsi warna HSV, statistik region, dan 4 tahap citra
 export default function PipelineVisualizer({
   result,
-  includeStagesInLive,
-  onToggleIncludeStages,
 }) {
   if (!result) return null;
 
@@ -29,14 +27,6 @@ export default function PipelineVisualizer({
           </p>
         </div>
 
-        <label className="checkbox-pill">
-          <input
-            type="checkbox"
-            checked={includeStagesInLive}
-            onChange={(e) => onToggleIncludeStages(e.target.checked)}
-          />
-          <span>Render 4 tahap saat live</span>
-        </label>
       </div>
 
       <div className="metrics-grid">
@@ -132,9 +122,8 @@ export default function PipelineVisualizer({
             <div>
               <h4>Overlay segmentasi aktif</h4>
               <p>
-                Tekan <strong>Ambil foto &amp; analisis</strong> atau aktifkan{' '}
-                <strong>Render 4 tahap saat live</strong> untuk menampilkan seluruh gambar tahapan
-                pra-pemrosesan hingga morfologi.
+                Hasil ini dibuat dari foto yang sudah diambil. Setiap tahap pra-pemrosesan hingga
+                morfologi ditampilkan ketika tersedia dari server.
               </p>
             </div>
           </div>

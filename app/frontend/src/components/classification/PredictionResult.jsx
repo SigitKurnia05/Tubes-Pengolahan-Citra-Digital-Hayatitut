@@ -5,8 +5,6 @@ const PROB_ORDER = ['sehat', 'menguning', 'kering'];
 // Laporan hasil pemeriksaan kondisi daun melati dengan tipografi editorial tenang
 export default function PredictionResult({
   result,
-  liveFps,
-  isLiveDetecting,
   history,
   onResetResult,
 }) {
@@ -30,10 +28,7 @@ export default function PredictionResult({
           {result.processing_time_ms != null && (
             <span className="mono-badge">{result.processing_time_ms} ms</span>
           )}
-          {isLiveDetecting && (
-            <span className="mono-badge">{liveFps.toFixed(1)} FPS</span>
-          )}
-          {!isLiveDetecting && onResetResult && (
+          {onResetResult && (
             <button
               type="button"
               className="btn-pill btn-pill-ghost btn-pill-sm"

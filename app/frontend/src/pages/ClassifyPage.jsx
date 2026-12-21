@@ -22,7 +22,7 @@ function isDefaultHsv(hsv) {
   );
 }
 
-// Halaman utama pemeriksaan kondisi daun melati (Ref 1 editorial canvas + progressive disclosure)
+// Halaman pemeriksaan kondisi daun melati dari unggahan atau satu foto kamera.
 export default function ClassifyPage({
   healthStatus,
   onReloadModel,
@@ -39,16 +39,12 @@ export default function ClassifyPage({
   const [method, setMethod] = useState(DEFAULT_METHOD);
   const [hsvParams, setHsvParams] = useState({ ...DEFAULT_HSV_THRESHOLDS });
   const [showSettings, setShowSettings] = useState(false);
-
-  const [isLiveDetecting, setIsLiveDetecting] = useState(false);
-  const [captureIntervalMs, setCaptureIntervalMs] = useState(200);
   const [showOverlaySplit, setShowOverlaySplit] = useState(true);
-  const [includeStagesInLive, setIncludeStagesInLive] = useState(false);
+  const [capturedPhoto, setCapturedPhoto] = useState(null);
 
   const [isProcessingSingle, setIsProcessingSingle] = useState(false);
   const [latestResult, setLatestResult] = useState(null);
   const [apiError, setApiError] = useState(null);
-  const [liveFps, setLiveFps] = useState(0);
 
   const userSelectedMethodRef = useRef(false);
   const resultsAnchorRef = useRef(null);
@@ -56,13 +52,11 @@ export default function ClassifyPage({
   const apiOnline = healthStatus?.status === 'ok';
   const hasCustomHsv = !isDefaultHsv(hsvParams);
 
-  // Sinkronkan mode dari query param ?mode=camera bila berubah dari navigasi luar
   useEffect(() => {
     const queryMode = searchParams.get('mode') === 'camera' ? 'camera' : 'upload';
     setInputTab(queryMode);
   }, [searchParams]);
 
-  // Otomatis pakai mobilenet bila berkas .pth tersedia dan pengguna belum memilih manual
   useEffect(() => {
     if (!userSelectedMethodRef.current && healthStatus?.pth_ready) {
       setMethod('mobilenet');
@@ -74,121 +68,47 @@ export default function ClassifyPage({
     setMethod(nextMethod);
   };
 
-  // Ref agar loop live detection selalu memakai parameter terbaru tanpa restart loop
-  const liveConfigRef = useRef({
-    method,
-    hsvParams,
-    captureIntervalMs,
-    includeStagesInLive,
-  });
-  liveConfigRef.current = {
-    method,
-    hsvParams,
-    captureIntervalMs,
-    includeStagesInLive,
-  };
-
-  // Hentikan mode live otomatis jika kamera ditutup atau backend offline
-  useEffect(() => {
-    if (!webcam.isStreaming || !apiOnline) {
-      setIsLiveDetecting(false);
-    }
-  }, [webcam.isStreaming, apiOnline]);
-
-  // Loop deteksi kamera real-time non-overlapping
-  useEffect(() => {
-    if (!isLiveDetecting || !webcam.isStreaming || !apiOnline) {
-      setLiveFps(0);
-      return;
-    }
-
-    let cancelled = false;
-    let timerId = null;
-    const controller = new AbortController();
-    let lastTimestamp = performance.now();
-
-    const runStep = async () => {
-      if (cancelled) return;
-
-      const frameStart = performance.now();
-      const frameBase64 = webcam.captureFrame({ maxWidth: 640, quality: 0.82 });
-
-      if (frameBase64) {
-        try {
-          const cfg = liveConfigRef.current;
-          const result = await predictCameraFrame(
-            {
-              image_base64: frameBase64,
-              method: cfg.method,
-              hsv_params: cfg.hsvParams,
-              include_stages: cfg.includeStagesInLive,
-            },
-            controller.signal
-          );
-
-          if (!cancelled) {
-            setLatestResult(result);
-            setApiError(null);
-            const now = performance.now();
-            const delta = Math.max(1, now - lastTimestamp);
-            lastTimestamp = now;
-            setLiveFps((prev) => {
-              const instantFps = 1000 / delta;
-              return prev === 0 ? instantFps : prev * 0.65 + instantFps * 0.35;
-            });
-          }
-        } catch (err) {
-          if (!cancelled && err.name !== 'AbortError') {
-            setApiError(err.message || 'Gagal memproses frame kamera.');
-          }
-        }
-      }
-
-      if (!cancelled) {
-        const elapsed = performance.now() - frameStart;
-        const waitMs = Math.max(20, liveConfigRef.current.captureIntervalMs - elapsed);
-        timerId = window.setTimeout(runStep, waitMs);
-      }
-    };
-
-    runStep();
-
-    return () => {
-      cancelled = true;
-      controller.abort();
-      if (timerId !== null) window.clearTimeout(timerId);
-    };
-  }, [isLiveDetecting, webcam.isStreaming, apiOnline, webcam.captureFrame]);
-
   const scrollToResults = () => {
     window.requestAnimationFrame(() => {
       resultsAnchorRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     });
   };
 
-  const handleToggleLive = () => {
-    setApiError(null);
-    setIsLiveDetecting((prev) => !prev);
-  };
-
-  const handleCaptureSnapshot = async () => {
+  const handleCapturePhoto = () => {
     const frameBase64 = webcam.captureFrame({ maxWidth: 800, quality: 0.9 });
     if (!frameBase64) return;
+
+    setApiError(null);
+    setLatestResult(null);
+    setCapturedPhoto(frameBase64);
+    webcam.stopCamera();
+  };
+
+  const handleRetakePhoto = () => {
+    setApiError(null);
+    setLatestResult(null);
+    setCapturedPhoto(null);
+    // Tunggu sampai elemen video dirender kembali sebelum memasang stream baru.
+    window.setTimeout(() => webcam.startCamera(), 0);
+  };
+
+  const handleAnalyzePhoto = async () => {
+    if (!capturedPhoto) return;
 
     setApiError(null);
     setIsProcessingSingle(true);
     try {
       const result = await predictCameraFrame({
-        image_base64: frameBase64,
+        image_base64: capturedPhoto,
         method,
         hsv_params: hsvParams,
         include_stages: true,
       });
       setLatestResult(result);
-      onRecordHistory?.(result, 'Snapshot Kamera');
+      onRecordHistory?.(result, 'Foto Kamera');
       scrollToResults();
     } catch (err) {
-      setApiError(err.message || 'Gagal menganalisis tangkapan kamera.');
+      setApiError(err.message || 'Gagal menganalisis foto kamera.');
     } finally {
       setIsProcessingSingle(false);
     }
@@ -214,8 +134,9 @@ export default function ClassifyPage({
   };
 
   const handleTabChange = (tab) => {
-    if (tab !== 'camera' && isLiveDetecting) {
-      setIsLiveDetecting(false);
+    if (tab !== 'camera') {
+      webcam.stopCamera();
+      setCapturedPhoto(null);
     }
     setInputTab(tab);
     if (tab === 'camera') {
@@ -236,8 +157,8 @@ export default function ClassifyPage({
           Pemeriksaan <em>baru</em>
         </h1>
         <p className="editorial-subtitle">
-          Unggah foto atau arahkan kamera ke daun melati. Sistem membaca warna, tekstur, dan
-          segmentasi HSV untuk mendeteksi kondisi sehat, menguning, atau kering.
+          Unggah foto atau buka kamera untuk mengambil satu foto daun melati. Sistem membaca warna,
+          tekstur, dan segmentasi HSV untuk mendeteksi kondisi sehat, menguning, atau kering.
         </p>
       </header>
 
@@ -294,7 +215,7 @@ export default function ClassifyPage({
               <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
               <circle cx="12" cy="13" r="4" />
             </svg>
-            Kamera Langsung
+            Kamera Foto
           </button>
         </div>
 
@@ -330,16 +251,14 @@ export default function ClassifyPage({
       ) : (
         <CameraCapture
           webcam={webcam}
-          isLiveDetecting={isLiveDetecting}
-          onToggleLiveDetect={handleToggleLive}
-          captureIntervalMs={captureIntervalMs}
-          onChangeIntervalMs={setCaptureIntervalMs}
-          onCaptureSnapshot={handleCaptureSnapshot}
+          capturedPhoto={capturedPhoto}
+          onCapturePhoto={handleCapturePhoto}
+          onRetakePhoto={handleRetakePhoto}
+          onAnalyzePhoto={handleAnalyzePhoto}
           isProcessingSnapshot={isProcessingSingle}
           showOverlaySplit={showOverlaySplit}
           onToggleOverlaySplit={setShowOverlaySplit}
           latestResult={latestResult}
-          liveFps={liveFps}
           apiOnline={apiOnline}
         />
       )}
@@ -348,16 +267,10 @@ export default function ClassifyPage({
         <div ref={resultsAnchorRef} style={{ display: 'flex', flexDirection: 'column', gap: '1.35rem' }}>
           <PredictionResult
             result={latestResult}
-            liveFps={liveFps}
-            isLiveDetecting={isLiveDetecting}
             history={history}
             onResetResult={() => setLatestResult(null)}
           />
-          <PipelineVisualizer
-            result={latestResult}
-            includeStagesInLive={includeStagesInLive}
-            onToggleIncludeStages={setIncludeStagesInLive}
-          />
+          <PipelineVisualizer result={latestResult} />
         </div>
       )}
     </div>

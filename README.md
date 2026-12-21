@@ -237,7 +237,7 @@ Buka **`http://localhost:5173`** di browser:
 **Tips kendala umum:**
 - **Status di navbar bertuliskan `Offline`:** pastikan terminal backend di port `8000` sudah selesai *startup* (pemuatan PyTorch pertama kali memakan beberapa detik), lalu klik tombol muat ulang (**↻**) di sebelah indikator status.
 - **Gunakan `npm run dev` (bukan `npm run preview`):** proxy `/api` ke `http://localhost:8000` aktif otomatis di mode `vite` dev server.
-- **Izin kamera:** saat memakai mode kamera langsung, izinkan akses kamera di browser ketika diminta (berjalan otomatis di `localhost`).
+- **Izin kamera:** saat memakai mode kamera foto, izinkan akses kamera di browser ketika diminta (tersedia di `localhost`).
 
 ## Instalasi
 

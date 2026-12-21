@@ -497,11 +497,6 @@ code {
   background: #FEE4E2;
 }
 
-.btn-pill-live-active {
-  background: var(--forest-deep);
-  color: #FFFFFF;
-}
-
 /* Editorial Typography Headings */
 .page-header {
   display: flex;
@@ -1431,43 +1426,6 @@ code {
   background: rgba(16, 26, 20, 0.72);
   color: #F4F7F4;
   backdrop-filter: blur(6px);
-}
-
-.hud-live .live-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #EF4444;
-  animation: pulse 1.3s ease-in-out infinite;
-}
-
-@keyframes pulse {
-  0%,
-  100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.35;
-  }
-}
-
-.hud-fps {
-  color: var(--mint-on-dark);
-}
-
-.hud-top-right {
-  position: absolute;
-  top: 0.75rem;
-  right: 0.75rem;
-}
-
-.hud-prediction {
-  display: inline-block;
-  padding: 0.3rem 0.75rem;
-  border-radius: var(--radius-pill);
-  font-size: 0.77rem;
-  font-weight: 600;
-  box-shadow: var(--shadow-card);
 }
 
 .hud-bottom-hint {

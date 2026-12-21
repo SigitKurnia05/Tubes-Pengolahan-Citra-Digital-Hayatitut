@@ -1,24 +1,14 @@
-import { CLASS_METADATA } from '../../utils/constants.js';
-
-const RATE_OPTIONS = [
-  { ms: 500, label: '2 FPS (Hemat CPU)' },
-  { ms: 200, label: '5 FPS (Seimbang)' },
-  { ms: 100, label: '10 FPS (Cepat)' },
-];
-
-// Komponen kamera real-time untuk pemeriksaan langsung kondisi daun melati
+// Komponen kamera foto satu kali untuk mengambil citra daun melati.
 export default function CameraCapture({
   webcam,
-  isLiveDetecting,
-  onToggleLiveDetect,
-  captureIntervalMs,
-  onChangeIntervalMs,
-  onCaptureSnapshot,
+  capturedPhoto,
+  onCapturePhoto,
+  onRetakePhoto,
+  onAnalyzePhoto,
   isProcessingSnapshot,
   showOverlaySplit,
   onToggleOverlaySplit,
   latestResult,
-  liveFps,
   apiOnline,
 }) {
   const {
@@ -36,20 +26,21 @@ export default function CameraCapture({
     changeCamera,
   } = webcam;
 
-  const predMeta = latestResult ? CLASS_METADATA[latestResult.predicted_class] : null;
+  const hasPhoto = Boolean(capturedPhoto);
 
   return (
     <section className="camera-card">
       <div className="camera-header">
         <div>
-          <h2 className="camera-title">Kamera langsung</h2>
+          <h2 className="camera-title">Kamera foto</h2>
           <p className="camera-subtitle">
-            Posisikan daun melati di atas latar putih atau permukaan terang agar segmentasi akurat.
+            Buka kamera, ambil satu foto daun melati, lalu jalankan deteksi penyakit dari foto
+            tersebut.
           </p>
         </div>
 
         <div>
-          {!isStreaming ? (
+          {!isStreaming && !hasPhoto ? (
             <button
               type="button"
               className="btn-pill btn-pill-primary btn-pill-sm"
@@ -58,7 +49,7 @@ export default function CameraCapture({
             >
               {isStarting ? 'Membuka kamera...' : 'Buka kamera'}
             </button>
-          ) : (
+          ) : isStreaming ? (
             <button
               type="button"
               className="btn-pill btn-pill-danger btn-pill-sm"
@@ -66,7 +57,7 @@ export default function CameraCapture({
             >
               Tutup kamera
             </button>
-          )}
+          ) : null}
         </div>
       </div>
 
@@ -84,17 +75,21 @@ export default function CameraCapture({
         }`}
       >
         <div className="video-stage">
-          <video
-            ref={videoRef}
-            autoPlay
-            playsInline
-            muted
-            className={`video-element ${isMirrored ? 'mirrored' : ''} ${
-              isStreaming ? 'visible' : 'hidden'
-            }`}
-          />
+          {hasPhoto ? (
+            <img src={capturedPhoto} alt="Foto daun melati yang diambil" className="video-element" />
+          ) : (
+            <video
+              ref={videoRef}
+              autoPlay
+              playsInline
+              muted
+              className={`video-element ${isMirrored ? 'mirrored' : ''} ${
+                isStreaming ? 'visible' : 'hidden'
+              }`}
+            />
+          )}
 
-          {!isStreaming && (
+          {!isStreaming && !hasPhoto && (
             <div className="camera-placeholder">
               <div className="placeholder-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7">
@@ -102,10 +97,10 @@ export default function CameraCapture({
                   <circle cx="12" cy="13" r="3.5" />
                 </svg>
               </div>
-              <h3>Kamera belum aktif</h3>
+              <h3>Kamera siap mengambil foto</h3>
               <p>
-                Aktifkan kamera untuk deteksi otomatis secara langsung atau mengambil foto daun
-                untuk pemeriksaan detail.
+                Aktifkan kamera untuk mengatur posisi daun, kemudian tekan Ambil foto. Deteksi
+                dilakukan setelah foto dipilih.
               </p>
               <button
                 type="button"
@@ -118,7 +113,7 @@ export default function CameraCapture({
             </div>
           )}
 
-          {isStreaming && (
+          {isStreaming && !hasPhoto && (
             <>
               <div className="reticle" aria-hidden="true">
                 <span className="corner tl" />
@@ -128,36 +123,22 @@ export default function CameraCapture({
               </div>
 
               <div className="hud-top-left">
-                <span className="hud-pill hud-live">
-                  <span className="live-dot" />
-                  LIVE
-                </span>
+                <span className="hud-pill">SIAP FOTO</span>
                 {resolution && (
                   <span className="hud-pill">
                     {resolution.width}×{resolution.height}
                   </span>
                 )}
-                {isLiveDetecting && (
-                  <span className="hud-pill hud-fps">{liveFps.toFixed(1)} FPS</span>
-                )}
               </div>
 
-              {latestResult && (
-                <div className="hud-top-right">
-                  {latestResult.leaf_detected ? (
-                    <span className={`hud-prediction ${predMeta?.badgeClass || ''}`}>
-                      {predMeta?.title} · {Math.round((latestResult.confidence || 0) * 100)}%
-                    </span>
-                  ) : (
-                    <span className="hud-prediction badge-muted">Arahkan daun ke kamera</span>
-                  )}
-                </div>
-              )}
-
-              <div className="hud-bottom-hint">
-                Posisikan daun melati di tengah bingkai berlatar terang
-              </div>
+              <div className="hud-bottom-hint">Posisikan daun melati di tengah bingkai berlatar terang</div>
             </>
+          )}
+
+          {hasPhoto && (
+            <div className="hud-top-left">
+              <span className="hud-pill">FOTO TERSIMPAN</span>
+            </div>
           )}
         </div>
 
@@ -177,46 +158,41 @@ export default function CameraCapture({
 
       <div className="camera-controls-bar">
         <div className="control-group">
-          <button
-            type="button"
-            className={`btn-pill btn-pill-sm ${
-              isLiveDetecting ? 'btn-pill-live-active' : 'btn-pill-primary'
-            }`}
-            onClick={onToggleLiveDetect}
-            disabled={!isStreaming || !apiOnline}
-            title={!apiOnline ? 'Nyalakan backend API terlebih dahulu' : ''}
-          >
-            <span className={`toggle-dot ${isLiveDetecting ? 'on' : ''}`} />
-            {isLiveDetecting ? 'Hentikan live' : 'Mulai deteksi live'}
-          </button>
+          {isStreaming && !hasPhoto && (
+            <button
+              type="button"
+              className="btn-pill btn-pill-primary btn-pill-sm"
+              onClick={onCapturePhoto}
+            >
+              Ambil foto
+            </button>
+          )}
 
-          <button
-            type="button"
-            className="btn-pill btn-pill-outline btn-pill-sm"
-            onClick={onCaptureSnapshot}
-            disabled={!isStreaming || isProcessingSnapshot || !apiOnline}
-          >
-            {isProcessingSnapshot ? 'Memproses...' : 'Ambil foto & analisis'}
-          </button>
+          {hasPhoto && (
+            <>
+              <button
+                type="button"
+                className="btn-pill btn-pill-outline btn-pill-sm"
+                onClick={onRetakePhoto}
+                disabled={isProcessingSnapshot}
+              >
+                Ambil ulang
+              </button>
+              <button
+                type="button"
+                className="btn-pill btn-pill-primary btn-pill-sm"
+                onClick={onAnalyzePhoto}
+                disabled={isProcessingSnapshot || !apiOnline}
+                title={!apiOnline ? 'Nyalakan backend API terlebih dahulu' : ''}
+              >
+                {isProcessingSnapshot ? 'Mendeteksi...' : 'Deteksi penyakit'}
+              </button>
+            </>
+          )}
         </div>
 
         <div className="control-group">
-          <label className="inline-control">
-            <span>Laju</span>
-            <select
-              value={captureIntervalMs}
-              onChange={(e) => onChangeIntervalMs(Number(e.target.value))}
-              aria-label="Laju deteksi live"
-            >
-              {RATE_OPTIONS.map((opt) => (
-                <option key={opt.ms} value={opt.ms}>
-                  {opt.label}
-                </option>
-              ))}
-            </select>
-          </label>
-
-          {devices.length > 1 && (
+          {devices.length > 1 && !hasPhoto && (
             <label className="inline-control">
               <span>Kamera</span>
               <select
@@ -233,14 +209,16 @@ export default function CameraCapture({
             </label>
           )}
 
-          <label className="checkbox-pill">
-            <input
-              type="checkbox"
-              checked={isMirrored}
-              onChange={(e) => setIsMirrored(e.target.checked)}
-            />
-            <span>Mirror</span>
-          </label>
+          {!hasPhoto && (
+            <label className="checkbox-pill">
+              <input
+                type="checkbox"
+                checked={isMirrored}
+                onChange={(e) => setIsMirrored(e.target.checked)}
+              />
+              <span>Mirror</span>
+            </label>
+          )}
 
           <label className="checkbox-pill">
             <input

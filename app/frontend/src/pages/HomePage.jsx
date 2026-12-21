@@ -137,22 +137,22 @@ export default function HomePage({ healthStatus, history = [] }) {
 
         <div className="landing-hero-inner">
           <span className="landing-hero-kicker">
-            HAYATITUT · SISTEM DETEKSI PENYAKIT TANAMAN MELATI
+            HAYATITUT Â· SISTEM DETEKSI PENYAKIT TANAMAN MELATI
           </span>
           <h1 className="landing-hero-title">
             Deteksi Penyakit <em>Tanaman Jasmine</em>
           </h1>
           <p className="landing-hero-desc">
             Website deteksi kondisi dan penyakit daun tanaman melati (<em>Jasminum sambac</em>)
-            berbasis pengolahan citra digital — mengenali daun sehat, menguning (klorosis), hingga
-            kering secara cepat lewat unggah foto maupun kamera langsung.
+            berbasis pengolahan citra digital â€” mengenali daun sehat, menguning (klorosis), hingga
+            kering secara cepat lewat unggah foto maupun kamera foto.
           </p>
           <div className="landing-hero-actions">
             <Link to="/deteksi" className="btn-pill btn-pill-white">
-              Mulai pemeriksaan →
+              Mulai pemeriksaan â†’
             </Link>
             <a href="#discover-conditions" className="btn-pill btn-pill-glass">
-              Jelajahi kondisi daun ↓
+              Jelajahi kondisi daun â†“
             </a>
           </div>
           <span className="landing-scroll-cue" aria-hidden="true">
@@ -200,7 +200,7 @@ export default function HomePage({ healthStatus, history = [] }) {
             </h2>
             <p className="discover-subtitle">
               Dari helai daun yang hijau segar hingga gejala klorosis menguning dan jaringan
-              mengering — pahami tanda visual setiap kondisi tanaman jasmine sebelum menyebar.
+              mengering â€” pahami tanda visual setiap kondisi tanaman jasmine sebelum menyebar.
             </p>
           </header>
 
@@ -229,7 +229,7 @@ export default function HomePage({ healthStatus, history = [] }) {
           </div>
 
           <p className="discover-swipe-hint" aria-hidden="true">
-            Geser ke samping untuk melihat kondisi lainnya →
+            Geser ke samping untuk melihat kondisi lainnya â†’
           </p>
         </div>
       </section>
@@ -258,7 +258,7 @@ export default function HomePage({ healthStatus, history = [] }) {
         <div className="landing-workspace-container page-section home-workspace-inner">
           <header className="page-header">
             <h2 className="editorial-title">
-              {greeting} — siap memeriksa <em>daun melati Anda?</em>
+              {greeting} â€” siap memeriksa <em>daun melati Anda?</em>
             </h2>
           </header>
 
@@ -268,15 +268,15 @@ export default function HomePage({ healthStatus, history = [] }) {
                 Daun melati tampak berubah? <em>Periksa kondisinya.</em>
               </h3>
               <p className="hero-copy">
-                Unggah foto atau gunakan kamera langsung untuk membaca proporsi warna, segmentasi
+                Unggah foto atau gunakan kamera untuk mengambil satu foto dan membaca proporsi warna, segmentasi
                 HSV, serta status kesehatan daun <em>Jasminum sambac</em> dalam hitungan detik.
               </p>
               <div className="hero-actions">
                 <Link to="/deteksi" className="btn-pill btn-pill-white">
-                  Mulai pemeriksaan →
+                  Mulai pemeriksaan â†’
                 </Link>
                 <Link to="/deteksi?mode=camera" className="hero-text-link">
-                  atau buka kamera langsung
+                  atau buka kamera foto
                 </Link>
               </div>
             </div>
@@ -296,7 +296,7 @@ export default function HomePage({ healthStatus, history = [] }) {
             <article className="stat-card">
               <span className="stat-kicker">KONDISI TARGET</span>
               <strong className="stat-value">3</strong>
-              <span className="stat-caption">Sehat · Menguning · Kering</span>
+              <span className="stat-caption">Sehat Â· Menguning Â· Kering</span>
             </article>
 
             <article className="stat-card">
@@ -319,7 +319,7 @@ export default function HomePage({ healthStatus, history = [] }) {
               <div className="section-heading-row">
                 <h3 className="section-heading">Pemeriksaan terakhir</h3>
                 <Link to="/deteksi" className="section-link">
-                  Periksa lagi →
+                  Periksa lagi â†’
                 </Link>
               </div>
               <div className="history-list">
@@ -332,7 +332,7 @@ export default function HomePage({ healthStatus, history = [] }) {
                         {item.leaf_detected ? hMeta?.title : 'Daun belum terdeteksi'}
                       </span>
                       <span className="history-meta">
-                        {item.source} · {Math.round((item.confidence || 0) * 100)}%
+                        {item.source} Â· {Math.round((item.confidence || 0) * 100)}%
                       </span>
                     </div>
                   );
@@ -382,7 +382,7 @@ export default function HomePage({ healthStatus, history = [] }) {
                 </li>
               </ol>
               <Link to="/panduan" className="section-link">
-                Pelajari alur lengkap →
+                Pelajari alur lengkap â†’
               </Link>
             </div>
           </section>
