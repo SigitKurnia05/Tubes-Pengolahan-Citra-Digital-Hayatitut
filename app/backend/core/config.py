@@ -102,6 +102,9 @@ class Settings:
     MODEL_ARCH: str = os.getenv("MODEL_ARCH", "mobilenet_v3_small")
     MODEL_INPUT_SIZE: int = int(os.getenv("MODEL_INPUT_SIZE", "224"))
     SRC_DIR: Path = REPO_ROOT / "src"
+    # Normalisasi white balance klasik: "none" (bawaan) atau "whitepatch".
+    # Hanya cocok bila latar foto putih (kertas putih); lihat notebook 05 / results/05b.
+    WHITE_BALANCE: str = os.getenv("WHITE_BALANCE", "none").strip().lower()
 
 
 settings = Settings()

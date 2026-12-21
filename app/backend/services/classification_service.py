@@ -2,13 +2,14 @@
 
 from __future__ import annotations
 
+import dataclasses
 import time
 from typing import Any, Optional
 
 import cv2
 import numpy as np
 
-from core.config import BASELINE_THRESHOLDS, DEFAULT_HSV_THRESHOLDS
+from core.config import BASELINE_THRESHOLDS, DEFAULT_HSV_THRESHOLDS, settings
 from schemas.prediction import HsvThresholdParams, PredictionResponse
 from services.model_loader import (
     ensure_pipeline_package,
@@ -332,6 +333,8 @@ def _run_classic_bundle_pipeline(
 ) -> dict[str, Any]:
     """Jalankan pipeline resmi src/pipeline dalam 1 lintasan agar 26 fitur identik dengan training."""
     ensure_pipeline_package()
+    if settings.WHITE_BALANCE == "whitepatch":
+        cfg = dataclasses.replace(cfg, wb="whitepatch")
     from pipeline.config import IMG_SIZE, N_HUE_BINS
     from pipeline.features import _count_abnormal_regions, _hist_names, compute_regions
     from pipeline.io_utils import resize_long_side
@@ -447,7 +450,7 @@ def run_classification_pipeline(
     image_bytes: bytes | None = None,
     *,
     image_base64: str | None = None,
-    method: str = "mobilenet",
+    method: str = "random_forest",
     hsv_params: dict[str, Any] | HsvThresholdParams | None = None,
     include_stages: bool = False,
 ) -> PredictionResponse:
