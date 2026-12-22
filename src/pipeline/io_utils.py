@@ -11,7 +11,7 @@ Catatan teknis
 --------------
 1. `cv2.imread` gagal pada jalur yang memuat huruf non-ASCII di Windows
    (contoh: "Muhammad Fadhilah Akbar"). Karena itu berkas dibaca dengan
-   `np.fromfile` lalu diterjemahkan `cv2.imdecode` — cara ini selalu aman.
+   `np.fromfile` lalu diterjemahkan `cv2.imdecode`; cara ini selalu aman.
 2. Pembacaan citra memakai *thread* (bukan proses). OpenCV melepas GIL saat
    melakukan operasi citra, jadi beberapa berkas bisa dibaca bersamaan tanpa
    harus menyalin citra antar-proses (hemat memori).
@@ -46,7 +46,7 @@ def list_images(root: str | os.PathLike):
     Melempar
     --------
     FileNotFoundError
-        Bila salah satu folder kelas tidak ada — lebih baik berhenti daripada
+        Bila salah satu folder kelas tidak ada; lebih baik berhenti daripada
         diam-diam kehilangan satu kelas.
     """
     rows = []
@@ -104,7 +104,7 @@ def dhash(bgr: np.ndarray, hash_size: int = 16) -> np.ndarray:
     Cara kerja: citra diubah ke skala kelabu, diperkecil menjadi
     (hash_size+1) x hash_size, lalu tiap piksel dibandingkan dengan tetangganya
     di sebelah kanan. Hasilnya deretan bit yang tahan terhadap perubahan
-    kecerahan kecil — dua citra yang hampir sama akan punya hash yang hampir
+    kecerahan kecil: dua citra yang hampir sama akan punya hash yang hampir
     sama pula.
 
     Dipakai notebook 01 untuk mengelompokkan citra kembar/kembar-hampir

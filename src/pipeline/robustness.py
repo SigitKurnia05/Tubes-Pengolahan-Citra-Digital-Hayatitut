@@ -35,7 +35,7 @@ def perturb(bgr: np.ndarray, kind: str, value):
 
     Mengembalikan citra BGR baru (citra masukan tidak diubah).
 
-    Melempar ValueError bila `kind` tidak dikenal — lebih baik gagal jelas
+    Melempar ValueError bila `kind` tidak dikenal; lebih baik gagal jelas
     daripada diam-diam mengembalikan citra tanpa gangguan.
     """
     if kind == "brightness":

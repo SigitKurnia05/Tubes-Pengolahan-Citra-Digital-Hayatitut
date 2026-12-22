@@ -78,10 +78,10 @@ export default function HsvCalibrationPanel({
   let methodHint = CLASSIFIER_METHODS.find((m) => m.id === method)?.note || '';
   if (method === 'mobilenet' && !pthReady) {
     methodHint = bundleReady
-      ? 'Berkas .pth belum tersedia di models/ — memakai Random Forest terlatih otomatis.'
-      : 'Berkas .pth belum tersedia di models/ — memakai aturan HSV sebagai cadangan.';
+      ? 'Berkas .pth belum tersedia di models/, memakai Random Forest terlatih otomatis.'
+      : 'Berkas .pth belum tersedia di models/, memakai aturan HSV sebagai cadangan.';
   } else if ((method === 'random_forest' || method === 'svm_rbf') && !bundleReady) {
-    methodHint = 'model_bundle.joblib belum tersedia — memakai aturan HSV sebagai cadangan.';
+    methodHint = 'model_bundle.joblib belum tersedia, memakai aturan HSV sebagai cadangan.';
   }
 
   return (

@@ -144,7 +144,7 @@ export default function HomePage({ healthStatus, history = [] }) {
           </h1>
           <p className="landing-hero-desc">
             Website deteksi kondisi dan penyakit daun tanaman melati (<em>Jasminum sambac</em>)
-            berbasis pengolahan citra digital — mengenali daun sehat, menguning (klorosis), hingga
+            berbasis pengolahan citra digital untuk mengenali daun sehat, menguning (klorosis), hingga
             kering secara cepat lewat unggah foto maupun kamera foto.
           </p>
           <div className="landing-hero-actions">
@@ -200,7 +200,7 @@ export default function HomePage({ healthStatus, history = [] }) {
             </h2>
             <p className="discover-subtitle">
               Dari helai daun yang hijau segar hingga gejala klorosis menguning dan jaringan
-              mengering — pahami tanda visual setiap kondisi tanaman jasmine sebelum menyebar.
+              mengering. Pahami tanda visual setiap kondisi tanaman jasmine sebelum menyebar.
             </p>
           </header>
 
@@ -258,7 +258,7 @@ export default function HomePage({ healthStatus, history = [] }) {
         <div className="landing-workspace-container page-section home-workspace-inner">
           <header className="page-header">
             <h2 className="editorial-title">
-              {greeting} — siap memeriksa <em>daun melati Anda?</em>
+              {greeting}, siap memeriksa <em>daun melati Anda?</em>
             </h2>
           </header>
 

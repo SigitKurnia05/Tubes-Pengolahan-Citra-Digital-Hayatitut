@@ -5,7 +5,7 @@ Dua operasi berurutan pada masker biner (1 = daun, 0 = latar):
 1. **Opening (erosi lalu dilasi), kernel elips 3x3.**
    Erosi menggerus tepi objek; dilasi mengembalikannya. Digabung, opening
    **membuang bintik-bintik kecil** yang bukan daun (derau) tanpa banyak
-   mengubah ukuran objek besar. Karena itu kernelnya kecil (3x3) — kalau
+   mengubah ukuran objek besar. Karena itu kernelnya kecil (3x3); kalau
    terlalu besar, bagian daun yang tipis bisa ikut terhapus.
 
 2. **Closing (dilasi lalu erosi), kernel elips 5x5.**
