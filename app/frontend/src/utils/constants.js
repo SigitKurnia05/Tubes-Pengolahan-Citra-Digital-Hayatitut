@@ -57,7 +57,7 @@ export const CLASSIFIER_METHODS = [
     id: 'random_forest',
     label: 'Random Forest (Pipeline Klasik)',
     shortLabel: 'Random Forest',
-    note: 'Menggunakan fitur warna HSV, tekstur GLCM, dan morfologi daun.',
+    note: 'Metode usulan: 26 fitur (persentase warna, histogram hue, dan bentuk region) dari pipeline 5 tahap.',
   },
   {
     id: 'svm_rbf',
@@ -69,7 +69,7 @@ export const CLASSIFIER_METHODS = [
     id: 'mobilenet',
     label: 'MobileNetV3 (PyTorch .pth)',
     shortLabel: 'MobileNetV3',
-    note: 'Aktif otomatis saat berkas .pth tersedia di folder models/.',
+    note: 'Pembanding deep learning (bukan metode utama). Tersedia bila berkas .pth ada di folder models/.',
   },
   {
     id: 'baseline_hsv',

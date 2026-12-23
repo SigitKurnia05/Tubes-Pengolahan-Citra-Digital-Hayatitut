@@ -36,13 +36,14 @@ data/processed/*
 !data/processed/.gitkeep
 !data/processed/splits.csv
 
-# masking_set/ (30 citra + mask manual) diabalkan karena citranya salinan
-# dari dataset dan bisa dibuat ulang oleh notebook 06 dengan seed yang sama.
-# Catatan: mask manual yang dikerjakan manual akan hilang dari git. Bila
-# masknya sudah selesai dan ingin diabadikan, hapus baris di bawah ini.
-data/processed/masking_set/
+# masking_set/: mask 30 citra (masks/, 248 KB) dan daftar.csv DIKOMIT supaya IoU bisa
+# direproduksi tanpa membuat mask ulang. Citranya (images/, 21 MB) hanya salinan
+# dataset dan dibuat ulang oleh notebook 06, jadi diabaikan.
+!data/processed/masking_set/
+data/processed/masking_set/images/
 
 # --- berkas sementara sistem ----------------------------------------------
 Thumbs.db
+~$*
 desktop.ini
 *.tmp

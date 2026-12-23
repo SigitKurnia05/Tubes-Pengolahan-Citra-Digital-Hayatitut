@@ -3,9 +3,9 @@
 Website demo kamera foto dan klasifikasi citra kondisi daun melati (*Sehat*, *Menguning/Klorosis*, *Kering*).
 
 ## Struktur
-- `app/backend/` — FastAPI + OpenCV pipeline (pra-pemrosesan, segmentasi HSV, morfologi, region labeling, dan pemuat model `.pth`)
-- `app/frontend/` — React + Vite (ambil satu foto dari kamera, unggah citra, panel kalibrasi HSV, visualisasi tahapan pipeline)
-- `app/MODEL_SYNC_GUIDE.md` — Panduan sinkronisasi file `.pth` dari rekan tim
+- `app/backend/`: FastAPI + OpenCV pipeline (pra-pemrosesan, segmentasi HSV, morfologi, region labeling, dan pemuat model `.pth`)
+- `app/frontend/`: React + Vite (ambil satu foto dari kamera, unggah citra, panel kalibrasi HSV, visualisasi tahapan pipeline)
+- `app/MODEL_SYNC_GUIDE.md`: Panduan sinkronisasi file `.pth` dari rekan tim
 
 ## Cara Menjalankan Manual
 

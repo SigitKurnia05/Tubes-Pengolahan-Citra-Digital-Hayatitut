@@ -26,6 +26,23 @@ import numpy as np
 from .config import CLAHE_CLIP, CLAHE_TILE, Cfg
 
 
+def white_patch(bgr: np.ndarray, pct: float = 99.0) -> np.ndarray:
+    """Normalisasi white balance cara white-patch.
+
+    Tiap kanal B, G, R dikalikan faktor sehingga persentil ke-`pct` kanal itu
+    menjadi 255. Dengan latar kertas putih sebagai acuan, warna cahaya (lampu
+    hangat/dingin) yang memberi tint pada latar ikut dikoreksi. Gray-world
+    sengaja tidak dipakai: daun didominasi satu warna sehingga asumsi "rata-rata
+    = abu-abu" justru menghapus sinyal warna (macro-F1 jatuh ke ~0,33).
+
+    Keterbatasan: bila latar sudah jenuh (terpotong di 255) pada satu kanal,
+    faktor koreksi kanal itu tidak dapat dipulihkan.
+    """
+    x = bgr.astype(np.float32)
+    ref = np.percentile(x.reshape(-1, 3), pct, axis=0)
+    return np.clip(x * (255.0 / np.maximum(ref, 1.0)), 0, 255).astype(np.uint8)
+
+
 def preprocess(bgr: np.ndarray, cfg: Cfg) -> np.ndarray:
     """Jalankan tahap 1 pada citra BGR.
 
@@ -41,6 +58,9 @@ def preprocess(bgr: np.ndarray, cfg: Cfg) -> np.ndarray:
     -------------
     np.ndarray citra BGR yang sudah dihaluskan dan diperbaiki kontrasnya.
     """
+    if getattr(cfg, "wb", "none") == "whitepatch":
+        bgr = white_patch(bgr)
+
     if not cfg.use_pre:
         return bgr
 

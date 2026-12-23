@@ -30,7 +30,7 @@ class FramePredictionRequest(BaseModel):
     """Skema input untuk pemrosesan satu frame dari webcam."""
 
     image_base64: str
-    method: ClassifierMethod = "mobilenet"
+    method: ClassifierMethod = "random_forest"
     hsv_params: Optional[HsvThresholdParams] = None
     include_stages: bool = False
 
@@ -47,7 +47,7 @@ class PredictionResponse(BaseModel):
     overlay_image_base64: Optional[str] = None
     pipeline_stages: dict[str, str] = Field(default_factory=dict)
     leaf_detected: bool = True
-    method_requested: str = "mobilenet"
+    method_requested: str = "random_forest"
     method_used: str = "baseline_hsv_fallback"
     model_loaded: bool = False
     model_filename: Optional[str] = None

@@ -94,6 +94,12 @@ class Cfg:
     space : str
         Ruang warna untuk segmentasi dan fitur: "hsv" (bawaan) atau "rgb"
         (dipakai ablasi 4). Pengaruhnya hanya di tahap segmentasi dan fitur.
+    wb : str
+        Normalisasi white balance sebelum tahap 1: "none" (bawaan, perilaku
+        lama tidak berubah) atau "whitepatch" (tiap kanal diskalakan agar
+        persentil ke-99 menjadi 255; mengandalkan latar putih/terang pada
+        citra). Dipakai untuk memperbaiki kerentanan pergeseran white balance
+        (lihat notebook 05 dan `src/uji_white_patch.py`).
     min_leaf_region_frac : float
         Luas minimum sebuah region daun, dinyatakan sebagai fraksi luas citra.
     min_zone_region_frac : float
@@ -104,6 +110,7 @@ class Cfg:
     use_morph: bool = True
     use_region: bool = True
     space: str = "hsv"
+    wb: str = "none"
     min_leaf_region_frac: float = 0.005
     min_zone_region_frac: float = 0.002
 
@@ -146,6 +153,9 @@ CFG_A1 = Cfg(use_pre=False)      # ablasi 1: tanpa pra-pemrosesan
 CFG_A2 = Cfg(use_morph=False)    # ablasi 2: tanpa morphological filtering
 CFG_A3 = Cfg(use_region=False)   # ablasi 3: tanpa region labeling
 CFG_A4 = Cfg(space="rgb")        # ablasi 4: HSV diganti RGB
+# Metode usulan + normalisasi white balance white-patch (opsional, perilaku
+# bawaan CFG_FULL tidak berubah). Model yang sama dapat dipakai tanpa dilatih ulang.
+CFG_FULL_WB = Cfg(wb="whitepatch")
 # Ablasi 5 bukan soal Cfg, melainkan mengganti klasifier Random Forest
 # dengan SVM RBF (dilakukan di notebook 03 dan 04).
 

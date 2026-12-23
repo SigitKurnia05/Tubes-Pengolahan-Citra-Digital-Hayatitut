@@ -19,7 +19,7 @@ router = APIRouter()
 @router.post("/image", response_model=PredictionResponse)
 async def predict_uploaded_image(
     file: UploadFile = File(...),
-    method: ClassifierMethod = Form("mobilenet"),
+    method: ClassifierMethod = Form("random_forest"),
     hsv_params: Optional[str] = Form(None),
     include_stages: bool = Form(True),
 ):

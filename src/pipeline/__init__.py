@@ -41,6 +41,7 @@ from .config import (
     CFG_A4,
     CFG_BASELINE,
     CFG_FULL,
+    CFG_FULL_WB,
     IMG_SIZE,
     K3,
     K5,
@@ -75,7 +76,7 @@ from .io_utils import (
 )
 
 # -- tahap pengolahan citra -------------------------------------------------
-from .preprocess import preprocess
+from .preprocess import preprocess, white_patch
 from .segment import leaf_mask, zones
 from .morphology import clean_leaf_mask, clean_zones
 from .features import analyze, compute_regions, feature_matrix, render_overlay
@@ -123,7 +124,7 @@ __version__ = "2.1.0"
 __all__ = [
     # konfigurasi
     "CLASSES", "CLASS_FOLDERS", "IMG_SIZE", "N_HUE_BINS", "SEED",
-    "Cfg", "Bounds", "CFG_FULL", "CFG_BASELINE", "ABLATION_CONFIGS",
+    "Cfg", "Bounds", "CFG_FULL", "CFG_FULL_WB", "CFG_BASELINE", "ABLATION_CONFIGS",
     "CFG_A1", "CFG_A2", "CFG_A3", "CFG_A4", "K3", "K5",
     # jalur
     "ProjectPaths", "FOLDER_LAYOUT", "resolve_paths", "find_repo_root",
@@ -132,7 +133,7 @@ __all__ = [
     "list_images", "read_image", "resize_long_side", "dhash", "pmap", "load_split",
     "file_md5", "split_index",
     # tahap 1-4
-    "preprocess", "leaf_mask", "zones", "clean_leaf_mask", "clean_zones",
+    "preprocess", "white_patch", "leaf_mask", "zones", "clean_leaf_mask", "clean_zones",
     "analyze", "compute_regions", "feature_matrix", "render_overlay",
     # klasifikasi & evaluasi
     "macro_f1", "rule_predict", "rule_fit", "pct_from_hist", "tune_bounds",

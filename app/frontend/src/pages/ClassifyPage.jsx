@@ -57,12 +57,6 @@ export default function ClassifyPage({
     setInputTab(queryMode);
   }, [searchParams]);
 
-  useEffect(() => {
-    if (!userSelectedMethodRef.current && healthStatus?.pth_ready) {
-      setMethod('mobilenet');
-    }
-  }, [healthStatus?.pth_ready]);
-
   const handleMethodChange = (nextMethod) => {
     userSelectedMethodRef.current = true;
     setMethod(nextMethod);

@@ -4,10 +4,10 @@ Catatan tentang dua cara menghitung macro-F1
 --------------------------------------------
 Ada dua fungsi macro-F1 di paket ini, dan keduanya disengaja:
 
-* `rules.macro_f1` — dihitung manual dari matriks konfusi. Dipakai di dalam
+* `rules.macro_f1`: dihitung manual dari matriks konfusi. Dipakai di dalam
   penyetelan ambang yang memanggilnya ribuan kali (`rule_fit` menelusuri 6.400
   kombinasi x 36 batas hue), jadi harus seringan mungkin.
-* `metrics.score` — memakai scikit-learn. Dipakai untuk **pelaporan resmi**
+* `metrics.score`: memakai scikit-learn. Dipakai untuk **pelaporan resmi**
   karena juga menghasilkan F1 per kelas yang dicatat di tabel hasil.
 
 Keduanya memberi angka yang sama; yang berbeda hanya keperluan dan beban.

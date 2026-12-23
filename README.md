@@ -36,14 +36,14 @@ Angka di bawah dihasilkan notebook 01-08 dan tersimpan di `results/`. Semua dapa
 | Selisih usulan - baseline | +0,3046 | ≥ +0,05 | tercapai |
 | Akurasi metode usulan | 0,9733 | - | - |
 | Macro-F1 pembanding SVM RBF | 0,9586 | - | - |
-| Macro-F1 pembanding MobileNetV3 (notebook 09) | _lihat `results/09_hasil_deep_learning.csv`_ | - | pembanding deep learning |
+| Macro-F1 pembanding MobileNetV3 (notebook 09) | large 0,9534; small 1,0000 (4,2 juta dan 1,5 juta parameter) | - | pembanding deep learning |
 | Skenario ablasi terlaporkan | 5 skenario | 5 skenario | tercapai |
-| Kecepatan pemrosesan | 45,2 fps | ≥ 10 fps | tercapai |
-| IoU segmentasi (30 citra bermask) | **belum diukur** | ≥ 0,85 | **belum** - mask manual belum dibuat |
+| Kecepatan pemrosesan (CPU 12 inti, sisi terpanjang 512 px) | 34,9 fps (28,6 ms/frame) | ≥ 10 fps | tercapai |
+| IoU segmentasi (30 citra bermask) | 0,9092 (Dice 0,9518; 27 dari 30 citra ≥ 0,85) | ≥ 0,85 | tercapai |
 
-Catatan penting mengenai ablasi: tiga tahap **tidak menurunkan** macro-F1 ketika dihilangkan pada dataset ini — A1 tanpa pra-pemrosesan (0,9875), A2 tanpa morfologi (0,9754), dan A4 ruang warna RGB (0,9750) semuanya masih di atas metode usulan penuh (0,9691). Sebaliknya A3 tanpa region labeling turun jelas (0,8911) dan A5 penggantian klasifier ke SVM juga turun (0,9586). Semua dilaporkan apa adanya di `results/04_hasil_ablasi.csv` dan dibahas di notebook 04, karena hasil yang tidak sesuai dugaan tetap harus disajikan.
+Catatan penting mengenai ablasi: tiga tahap **tidak menurunkan** macro-F1 ketika dihilangkan pada dataset ini: A1 tanpa pra-pemrosesan (0,9875), A2 tanpa morfologi (0,9754), dan A4 ruang warna RGB (0,9750) semuanya masih di atas metode usulan penuh (0,9691). Sebaliknya A3 tanpa region labeling turun jelas (0,8911) dan A5 penggantian klasifier ke SVM juga turun (0,9586). Semua dilaporkan apa adanya di `results/04_hasil_ablasi.csv` dan dibahas di notebook 04, karena hasil yang tidak sesuai dugaan tetap harus disajikan.
 
-Titik terlemah metode usulan adalah **pergeseran white balance** (`results/05_uji_ketahanan.csv`): macro-F1 turun menjadi 0,2560 pada WB hangat, bahkan lebih rendah daripada baseline. Ini diuji secara sintetis dan dibahas pada notebook 05.
+Titik terlemah metode usulan adalah **pergeseran white balance** (`results/05_uji_ketahanan.csv`): macro-F1 turun menjadi 0,2560 pada WB hangat, bahkan lebih rendah daripada baseline. Ini diuji secara sintetis dan dibahas pada notebook 05. Normalisasi white-patch (tanpa melatih ulang model, `src/uji_white_patch.py`, hasil di `results/05b_ketahanan_white_patch.csv`) memulihkan WB dingin dari 0,6070 ke 0,9404, tetapi WB hangat tetap gagal (0,2560 menjadi 0,2901).
 
 ## Dataset
 
@@ -86,7 +86,7 @@ Data **tidak disertakan** di repositori (2,2 GB). Unduh dari tautan di atas, lal
 │   ├── raw/                 dataset AJLCD-2025 (tidak di-commit)
 │   └── processed/
 │       ├── splits.csv       daftar 1.244 citra unik + pembagian train/val/test
-│       └── masking_set/     30 citra uji + mask manual untuk IoU
+│       └── masking_set/     mask 30 citra (masks/) untuk IoU; images/ tidak di-commit
 ├── results/                 tabel dan ringkasan hasil (.csv, .json)
 ├── figures/                 gambar hasil (.png)
 ├── models/                  model terlatih (model_bundle.joblib)
@@ -96,7 +96,8 @@ Data **tidak disertakan** di repositori (2,2 GB). Unduh dari tautan di atas, lal
 │   ├── notebook/            notebook 01 sampai 08 (wajib, berurutan) + 09 (pembanding DL, opsional)
 │   ├── latih_mobilenetv3.py pembanding MobileNetV3 dari baris perintah
 │   ├── buat_nb_09.py        pembangun berkas notebook 09 (dijalankan sekali)
-│   ├── tools_buat_mask.py   perkakas pembuat mask manual
+│   ├── tools_buat_mask.py   perkakas pembuat mask (anotasi interaktif)
+│   ├── uji_white_patch.py   uji ketahanan white-patch (pelengkap notebook 05)
 │   ├── jalankan_semua.py    menjalankan notebook 01-08 dari baris perintah
 │   └── periksa_hasil.py     pemeriksaan kelengkapan hasil
 ├── app/                     aplikasi web demo (backend FastAPI + frontend React/Vite)
@@ -154,7 +155,7 @@ m = pl.muat_model("models/mobilenetv3_large_pcd.pth")
 kelas, proba = pl.prediksi_bgr(m.model, frame_bgr)   # frame BGR dari OpenCV
 ```
 
-Folder `app/` berisi aplikasi web lengkap (`app/backend/` + `app/frontend/`) yang langsung siap dijalankan setelah clone tanpa perlu melatih ulang model — lihat bagian **[Menjalankan Aplikasi Web (Setelah Clone)](#menjalankan-aplikasi-web-setelah-clone)** di bawah atau [`app/README.md`](app/README.md).
+Folder `app/` berisi aplikasi web lengkap (`app/backend/` + `app/frontend/`) yang langsung siap dijalankan setelah clone tanpa perlu melatih ulang model. Lihat bagian **[Menjalankan Aplikasi Web (Setelah Clone)](#menjalankan-aplikasi-web-setelah-clone)** di bawah atau [`app/README.md`](app/README.md).
 
 ## Kode: paket `src/pipeline/`
 
@@ -206,7 +207,7 @@ Skrip ini akan otomatis membuat virtual environment `app/backend/.venv` (memakai
 
 Buka **2 terminal terpisah** dari folder akar repositori.
 
-**Terminal 1 — Backend (FastAPI, port `8000`):**
+**Terminal 1: Backend (FastAPI, port `8000`):**
 
 ```bash
 cd app/backend
@@ -219,7 +220,7 @@ uvicorn main:app --reload --host 0.0.0.0 --port 8000
 
 > Catatan: di Windows tanpa GPU NVIDIA, bila ingin unduhan PyTorch lebih ringan (versi CPU), jalankan `pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu` sebelum atau bersama `pip install -r requirements.txt`. Tunggu hingga muncul `Application startup complete` (dapat dicek di `http://localhost:8000/api/health`).
 
-**Terminal 2 — Frontend (React + Vite, port `5173`):**
+**Terminal 2: Frontend (React + Vite, port `5173`):**
 
 ```bash
 cd app/frontend
@@ -253,12 +254,6 @@ pip install -r requirements.txt
 Versi pustaka dipatok **persis** pada `requirements.txt` karena angka hasil sudah diverifikasi dapat direproduksi dengan versi tersebut. Menaikkan versi `scikit-learn` atau `opencv-python` dapat menggeser angka, jadi lakukan dengan sadar dan jalankan ulang seluruh notebook.
 
 Catatan: gunakan `opencv-python` (bukan `-headless`) karena `src/tools_buat_mask.py` memerlukan jendela GUI.
-
-Untuk aplikasi demo kamera, pasang Gradio (opsional, tidak diperlukan notebook):
-
-```bash
-pip install gradio
-```
 
 Untuk pembanding deep learning (notebook 09), pasang PyTorch versi CPU (opsional, tidak diperlukan notebook 01-08):
 
@@ -300,15 +295,15 @@ python src/jalankan_semua.py        # jalankan 01-08 berurutan
 | 08 ringkasan kelengkapan | pemeriksaan otomatis terhadap ketentuan Panduan dan target proposal |
 | 09 deep learning (opsional) | pembanding MobileNetV3 (large + small) dengan transfer learning, 1.244 citra yang sama |
 
-### Membuat mask manual (untuk angka IoU)
+### Membuat mask (untuk angka IoU)
 
-angka IoU/Dice belum bisa dihitung sebelum mask manual tersedia.
+Mask 30 citra sudah tersedia di `data/processed/masking_set/masks/` dan dipakai notebook 06 untuk IoU/Dice. Bila ingin membuat atau memperbaiki mask, pakai perkakas berikut.
 
 ```bash
 python src/tools_buat_mask.py
 ```
 
-Kontrol jendela: seret dengan tombol kiri untuk menandai daun, roda tetikus untuk mengubah besar kuas, `r` menghapus, `s` menyimpan, `n` lanjut, `p` kembali, `q` keluar. Setelah selesai, jalankan ulang notebook 06.
+Kontrol jendela: seret dengan tombol kiri untuk menandai daun, roda tetikus untuk mengubah besar kuas, `r` menghapus, `s` menyimpan, `n` lanjut, `p` kembali, `q` keluar. Setelah selesai, jalankan ulang notebook 06 dan 08.
 
 ## Evaluasi
 
@@ -316,7 +311,7 @@ Pembagian data terstratifikasi 70% latih, 15% validasi, 15% uji dari citra unik 
 
 Jumlah (latih/validasi/uji): menguning 175/37/37, kering 247/53/54, sehat 449/96/96; total 871/186/187.
 
-Catatan teknis: pembagian memakai **StratifiedGroupKFold** yang menstratifikasi menurut nilai label. Karena itu angka hasil terikat pada penomoran label yang dipakai (0 = menguning, 1 = kering, 2 = sehat, mengikuti urutan alfabetis folder dataset). Mengubah penomoran label akan menggeser isi pembagian data — 54 citra dapat berpindah masuk/keluar data uji — sehingga seluruh metrik perlu dihitung ulang. Ini bersifat wajar dan tetap sah: proporsi kelas tetap terjaga dan tidak ada kebocoran data.
+Catatan teknis: pembagian memakai **StratifiedGroupKFold** yang menstratifikasi menurut nilai label. Karena itu angka hasil terikat pada penomoran label yang dipakai (0 = menguning, 1 = kering, 2 = sehat, mengikuti urutan alfabetis folder dataset). Mengubah penomoran label akan menggeser isi pembagian data (54 citra dapat berpindah masuk/keluar data uji), sehingga seluruh metrik perlu dihitung ulang. Ini bersifat wajar dan tetap sah: proporsi kelas tetap terjaga dan tidak ada kebocoran data.
 
 Skenario yang dibandingkan:
 
@@ -340,6 +335,7 @@ Kelompok tidak mengumpulkan data primer. Demo kamera bersifat kualitatif, memaka
 - Latar belakang dataset adalah kanvas putih, sehingga hasil evaluasi belum tentu berlaku pada latar nyata. Demo kamera tidak dievaluasi secara kuantitatif.
 - Aplikasi demo hanya ditujukan untuk daun melati.
 - Kelas menguning dipetakan dari kelas *Chlorosis* pada dataset; kriteria pelabelannya tidak dijelaskan oleh pembuat dataset.
+- Mask acuan IoU hanya 30 citra dan bukan anotasi ahli, jadi IoU 0,909 bersifat indikatif.
 - Uji ketahanan pencahayaan bersifat sintetis, jadi hanya menunjukkan arah kerentanan.
 - Segmen citra yang ukuran pikselnya tidak sesuai dengan berkas XML anotasinya tidak dibahas; dataset hanya dipakai pada resolusi terseragamkan (1440×1080).
 
@@ -358,8 +354,6 @@ Kelompok tidak mengumpulkan data primer. Demo kamera bersifat kualitatif, memaka
 
 Diperiksa otomatis oleh notebook 08 (`results/08_kelengkapan.csv`). Yang masih terbuka:
 
-- **Mask manual 30 citra** sehingga IoU/Dice segmentasi belum terukur (target ≥ 0,85).
-- **Aplikasi demo kamera** (kode ada di mesin penyusun, folder `app/` diabaikan git) - Application Engineer.
 - **Video demo dan slide** presentasi.
 - **Laporan akhir 5 bab** dan lampiran catatan progres.
 - **Minimal 3 sesi asistensi terverifikasi** (Minggu 11-14) di tab Progres.
